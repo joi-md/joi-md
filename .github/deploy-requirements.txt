@@ -1,0 +1,12 @@
+# Deployment wheels for CPython 3.13 on Ubuntu x86_64, including transitive dependencies.
+# Review alongside joi-md-private changes. Regenerate hashes with pip download and pip hash.
+beautifulsoup4==4.13.5 --hash=sha256:642085eaa22233aceadff9c69651bc51e8bf3f874fb6d7104ece2beb24b47c4a
+certifi==2026.11.20 --hash=sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f
+charset-normalizer==3.5.3 --hash=sha256:656b9744bac4493561d28b56d7d646afd7a8471254ef7004d849aa8368020037
+idna==3.22 --hash=sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4
+Markdown==3.8.2 --hash=sha256:5c83764dbd4e00bdd94d85a19b8d55ccca20fe35b2e678a1422b380324dd5f24
+PyYAML==6.0.5 --hash=sha256:7ff4001d34d9ff63ad938638843db68848258d6c7f5d3590b2fd95ace847002e
+requests==2.34.2 --hash=sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0
+soupsieve==4.1.5 --hash=sha256:dc826c879da19a5f4bac5bc326dbf02972eaae9fb63da33737ffa176112e073e
+typing_extensions==4.16.0 --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8
+urllib3==2.8.1 --hash=sha256:12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435

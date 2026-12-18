@@ -2,47 +2,103 @@ name: Deploy to AtCoder
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   workflow_dispatch:
+
+permissions: {}
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    name: Deploy statements and commit HTML
+    if: github.repository == 'joi-md/joi-md' && github.ref == 'refs/heads/main'
+    environment: atcoder
+    concurrency:
+      group: deploy-to-atcoder
+      cancel-in-progress: false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
     permissions:
-      contents: write
+      contents: write # Push the generated HTML back to main.
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-      - name: Checkout submodule
-        uses: actions/checkout@v4
+          persist-credentials: false
+
+      - name: Read the pinned submodule commit
+        id: submodule
+        shell: bash
+        run: |
+          read -r mode type sha _ < <(git ls-tree HEAD -- joi-md-private)
+          [[ "$mode" == 160000 && "$type" == commit && "$sha" =~ ^[0-9a-f]{40}$ ]]
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout private deployment scripts
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: joi-md/joi-md-private
-          token: ${{ secrets.GH_PAT }}
+          ref: ${{ steps.submodule.outputs.sha }}
           path: joi-md-private
+          ssh-key: ${{ secrets.DEPLOY_KEY }} # Read-only ECDSA P-384 key for joi-md-private
+          persist-credentials: false
+
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.13'
-          cache: 'pip'
-          cache-dependency-path: './joi-md-private/requirements.txt'
+
       - name: Install Python dependencies
         run: |
-          python -m pip install --upgrade pip
-          python -m pip install -U -r ./joi-md-private/requirements.txt
-      - name: Run a deploy script
-        run: python3 ./joi-md-private/deploy.py ${{ secrets.USERNAME }} ${{ secrets.REVEL_SESSION }} tasks.yaml
-      - name: Commit changes
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add --force */*.html
+          python -I -m venv "$RUNNER_TEMP/atcoder-venv"
+          "$RUNNER_TEMP/atcoder-venv/bin/python" -I -m pip install \
+            --disable-pip-version-check --require-hashes --only-binary=:all: \
+            -r .github/deploy-requirements.txt
+          echo "$RUNNER_TEMP/atcoder-venv/bin" >> "$GITHUB_PATH"
 
+      - name: Verify deployment inputs
+        shell: bash
+        run: |
+          test "$(git -C joi-md-private rev-parse HEAD)" = "$(git rev-parse HEAD:joi-md-private)"
+          test "$(git ls-remote --exit-code origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          python -I .github/validate_tasks.py > "$RUNNER_TEMP/html-paths"
+
+      - name: Deploy to AtCoder
+        env:
+          ATCODER_USERNAME: ${{ secrets.USERNAME }}
+          REVEL_SESSION: ${{ secrets.REVEL_SESSION }}
+        shell: python -I {0}
+        run: |
+          import os
+          import sys
+
+          # Keep credentials out of the command line and compiler subprocesses.
+          username = os.environ.pop("ATCODER_USERNAME")
+          session = os.environ.pop("REVEL_SESSION")
+          if not username or not session:
+              sys.exit("Set USERNAME and REVEL_SESSION in the atcoder environment.")
+
+          sys.path.insert(0, "joi-md-private")
+          import deploy
+          deploy.main(username, session, "tasks.yaml")
+
+      - name: Commit generated HTML
+        id: commit
+        run: |
+          git add --force --pathspec-from-file="$RUNNER_TEMP/html-paths"
           if git diff --cached --quiet; then
             echo 'No HTML changes to commit'
             exit 0
           fi
 
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
           git commit -m 'Auto update HTML by workflow'
-          git push origin HEAD:${{ github.ref_name }}
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+
+      - name: Push generated HTML
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git -c 'credential.https://github.com.helper=!gh auth git-credential' \
+            push origin HEAD:refs/heads/main

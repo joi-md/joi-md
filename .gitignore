@@ -5,3 +5,5 @@
 !LICENSE
 !*.md
 !tasks.yaml
+!/.github/deploy-requirements.txt
+!/.github/validate_tasks.py
