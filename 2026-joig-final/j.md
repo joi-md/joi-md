@@ -39,7 +39,7 @@ $B_1$ $B_2$ $\cdots$ $B_M$
 ### 小課題
 
 <ol>
-<li> ($6$ 点) $A_i = 1$ ($1 \leqq i \leqq N$), $B_j = 1$ ($1 \leqq j \leqq M$)．
+<li> ($6$ 点) $A_i = 1$ ($1 \leqq i \leqq N$)，$B_j = 1$ ($1 \leqq j \leqq M$)．
 <li> ($7$ 点) $N = M = 2$．
 <li> ($12$ 点) $N = 2$．
 <li> ($14$ 点) $A_1 = A_2 = \dots = A_N$．

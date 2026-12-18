@@ -80,8 +80,8 @@ $B_1$ $B_2$ $\cdots$ $B_Q$
 <li> ($10$ 点) $Q= 1$．
 <li> ($7$ 点) $M\leqq 1000$，$U_j=j$ ($1\leqq j\leqq N-1$)，$V_j=j+1$ ($1\leqq j\leqq N-1$)．
 <li> ($12$ 点) $M\leqq 1000$．
-<li> ($10$ 点) $N\leqq 50\,000$, $M\leqq 50\,000$，$U_j=j$ ($1\leqq j\leqq N-1$)，$V_j=j+1$ ($1\leqq j\leqq N-1$)．
-<li> ($15$ 点) $N\leqq 50\,000$, $M\leqq 50\,000$．
+<li> ($10$ 点) $N\leqq 50\,000$，$M\leqq 50\,000$，$U_j=j$ ($1\leqq j\leqq N-1$)，$V_j=j+1$ ($1\leqq j\leqq N-1$)．
+<li> ($15$ 点) $N\leqq 50\,000$，$M\leqq 50\,000$．
 <li> ($11$ 点) $U_j=j$ ($1\leqq j\leqq N-1$)，$V_j=j+1$ ($1\leqq j\leqq N-1$)．
 <li> ($17$ 点) 追加の制約はない．
 </ol>

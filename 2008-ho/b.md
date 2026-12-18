@@ -8,7 +8,7 @@ $2$ 個の文字列が与えられたとき，両方の文字列に含まれる�
 
 ### 例
 
-例 1: 文字列として `ABRACADABRA` と `ECADADABRBCRDARA` が与えられた場合,両方に含まれる文字列には `CA` や `CADA` や `ADABR` や空文字列などがある. そのうち最も長いのは `ADABR` であり，その長さは $5$ である. $2$ 個の文字列の中に含まれる `ADABR` の位置を図 2-1 に示す.
+例 1: 文字列として `ABRACADABRA` と `ECADADABRBCRDARA` が与えられた場合，両方に含まれる文字列には `CA` や `CADA` や `ADABR` や空文字列などがある. そのうち最も長いのは `ADABR` であり，その長さは $5$ である. $2$ 個の文字列の中に含まれる `ADABR` の位置を図 2-1 に示す.
 
 ![図 2-1 例 1 の文字列の中に現れる $\texttt{ADABR}$ の位置 width:200](https://img.atcoder.jp/joi2008ho/d4e7adc205f60d55a3bccf7db589f961.png)
 
