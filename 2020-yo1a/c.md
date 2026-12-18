@@ -2,7 +2,7 @@
 
 ### 問題文
 
-長さ $N$ の正整数列 $A = (A_1, A_2, \ldots, A_N)$ と，長さ $M$ の正整数列 $B = (B_1, B_2, \ldots, B_M)$ が与えられる．これらの数列は，共に広義単調増加数列である．つまり，$A_1 \leqq A_2 \leqq \cdots \leqq A_N$, $B_1 \leqq B_2 \leqq \cdots \leqq B_M$ を満たす．
+長さ $N$ の正整数列 $A = (A_1, A_2, \ldots, A_N)$ と，長さ $M$ の正整数列 $B = (B_1, B_2, \ldots, B_M)$ が与えられる．これらの数列は，共に広義単調増加数列である．つまり，$A_1 \leqq A_2 \leqq \cdots \leqq A_N$，$B_1 \leqq B_2 \leqq \cdots \leqq B_M$ を満たす．
 
 以下のアルゴリズムを用いて，これらの数列から，長さ $N + M$ の正整数列 $C = (C_1, C_2, \ldots, C_{N + M})$ を生成する．
 
