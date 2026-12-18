@@ -476,13 +476,13 @@ Here, <var>N</var> is the integer value specified by <code>InitMap</code>.</li>
 <p><code>void MakeG( int pos, int C, int D )</code>
     この関数は，<var>G</var> の辺を設定する．</p>
 <ul>
-<li>引数 <code>pos</code> は設定する辺の番号を表す．<code>pos</code> は <var>0</var> 以上 <var>U - 1</var> 以下の整数値でなければならない．この範囲外の値を指定して呼び出した場合，不正解 <var>[3]</var> と判定される．また, 同じ引数 <code>pos</code> で <var>2</var> 回以上呼び出すことはできない．同じ引数で <var>2</var> 回呼び出した場合，不正解 <var>[4]</var> と判定される．</li>
+<li>引数 <code>pos</code> は設定する辺の番号を表す．<code>pos</code> は <var>0</var> 以上 <var>U - 1</var> 以下の整数値でなければならない．この範囲外の値を指定して呼び出した場合，不正解 <var>[3]</var> と判定される．また，同じ引数 <code>pos</code> で <var>2</var> 回以上呼び出すことはできない．同じ引数で <var>2</var> 回呼び出した場合，不正解 <var>[4]</var> と判定される．</li>
 <li>引数 <code>C</code> および <code>D</code> は <var>G</var> の辺 <code>pos</code> の両端の頂点を表す．<code>C</code> および <code>D</code> は <var>0</var> 以上 <var>V - 1</var> 以下の整数値でなければならない．また，<var>\texttt{C} \ne \texttt{D}</var> を満たさなければならない．<code>C</code> または <code>D</code> がこれらの条件を満たさないとき，不正解 <var>[5]</var> と判定される．</li>
 </ul>
 <p>ただし，<var>U</var> および <var>V</var> は <code>InitG</code> で設定した値である．</p>
 </li>
 </ul>
-<p>関数 <code>Alice</code> 中では，関数 <code>InitG</code> を <var>1</var> 回呼び出した後，関数 <code>MakeG</code> をちょうど <var>U</var> 回呼び出さなければならない．関数 <code>InitG</code> が <var>2</var> 回以上呼び出された場合, 不正解 <var>[6]</var> と判定される．関数 <code>InitG</code> が呼び出される前に, 関数 <code>MakeG</code> が呼び出された場合, 不正解 <var>[7]</var> と判定される．関数 <code>Alice</code> の実行の終了時に関数 <code>InitG</code> が呼び出されていない場合や，関数 <code>MakeG</code> の呼び出し回数が <var>U</var> でなかった場合, 不正解 <var>[8]</var> と判定される．関数 <code>Alice</code> の実行の終了時に指定されたグラフ <var>G</var> が単純グラフでなかった場合，不正解 <var>[9]</var> と判定される．</p>
+<p>関数 <code>Alice</code> 中では，関数 <code>InitG</code> を <var>1</var> 回呼び出した後，関数 <code>MakeG</code> をちょうど <var>U</var> 回呼び出さなければならない．関数 <code>InitG</code> が <var>2</var> 回以上呼び出された場合，不正解 <var>[6]</var> と判定される．関数 <code>InitG</code> が呼び出される前に，関数 <code>MakeG</code> が呼び出された場合，不正解 <var>[7]</var> と判定される．関数 <code>Alice</code> の実行の終了時に関数 <code>InitG</code> が呼び出されていない場合や，関数 <code>MakeG</code> の呼び出し回数が <var>U</var> でなかった場合，不正解 <var>[8]</var> と判定される．関数 <code>Alice</code> の実行の終了時に指定されたグラフ <var>G</var> が単純グラフでなかった場合，不正解 <var>[9]</var> と判定される．</p>
 <p><code>Alice</code> の呼び出しが不正解と判定された場合，その時点でプログラムは終了する．</p>
 </li>
 </ul>
@@ -524,7 +524,7 @@ Here, <var>N</var> is the integer value specified by <code>InitMap</code>.</li>
 <p>(3) 採点される．</p>
 <h4>重要な注意</h4>
 <ul>
-<li>内部での使用のために他のルーチンを実装したり，グローバル変数を宣言するのは自由である．ただし，提出された <var>2</var> つのプログラムは, 採点プログラムとまとめてリンクされて <var>1</var> つの実行ファイルになるので，各ファイル内のすべてのグローバル変数と内部ルーチンを <code>static</code> で宣言して，他のファイルとの干渉を避ける必要がある．採点時には，このプログラムは Alice 側, Bob 側として <var>2</var> 個のプロセスとして実行されるので，Alice 側と Bob 側でプログラム中のグローバル変数を共有することはできない.</li>
+<li>内部での使用のために他のルーチンを実装したり，グローバル変数を宣言するのは自由である．ただし，提出された <var>2</var> つのプログラムは，採点プログラムとまとめてリンクされて <var>1</var> つの実行ファイルになるので，各ファイル内のすべてのグローバル変数と内部ルーチンを <code>static</code> で宣言して，他のファイルとの干渉を避ける必要がある．採点時には，このプログラムは Alice 側, Bob 側として <var>2</var> 個のプロセスとして実行されるので，Alice 側と Bob 側でプログラム中のグローバル変数を共有することはできない.</li>
 <li>あなたの提出したプログラムは，標準入力・標準出力，あるいは他のファイルといかなる方法でもやりとりしてはならない．ただし，標準エラー出力にデバッグ情報等を出力することは許される．</li>
 </ul>
 </section>
