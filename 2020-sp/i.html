@@ -10,13 +10,13 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>Anthony is an ant living in JOI City. There are <var>N</var> towns in JOI City, numbered from 0 to <var>N - 1</var>. Anthony lives in the town 0. There are <var>M</var> roads, numbered from 0 to <var>M - 1</var>. The road <var>i</var> (<var>0 \le i \le M - 1</var>) connects the town <var>U_{i}</var> and the town <var>V_{i}</var>, and it is possible to pass through it in both directions. Different roads connect different pairs of towns. It is possible to travel from any town to any other town by passing through several roads.</p>
-<p>Catherine is a cat who is a friend of Anthony. She is planning to visit JOI City, but she does not know the information of the roads and she often strays. Anthony decided to put marks on the roads in advance. There are <var>A</var> types for marks, numbered from 0 to <var>A - 1</var>.</p>
-<p>Now Catherine arrived at a town in JOI City. Whenever she is in a town other than the town 0, she does the following:</p>
+<p>Anthony is an ant living in JOI City. There are <var>N</var> towns in JOI City, numbered from <var>0</var> to <var>N - 1</var>. Anthony lives in the town <var>0</var>. There are <var>M</var> roads, numbered from <var>0</var> to <var>M - 1</var>. The road <var>i</var> (<var>0 \le i \le M - 1</var>) connects the town <var>U_{i}</var> and the town <var>V_{i}</var>, and it is possible to pass through it in both directions. Different roads connect different pairs of towns. It is possible to travel from any town to any other town by passing through several roads.</p>
+<p>Catherine is a cat who is a friend of Anthony. She is planning to visit JOI City, but she does not know the information of the roads and she often strays. Anthony decided to put marks on the roads in advance. There are <var>A</var> types for marks, numbered from <var>0</var> to <var>A - 1</var>.</p>
+<p>Now Catherine arrived at a town in JOI City. Whenever she is in a town other than the town <var>0</var>, she does the following:</p>
 <blockquote>
 <p>For each type of marks, she can count the number of roads of that type going from her current town, except for the road which she passed lastly (if such a road exists).</p>
 </blockquote>
-<p>After that, she chooses a road to pass. Note that except for the road which she passed lastly, she can distinguish the road only by types of marks. Choosing roads suitably, she wants to arrive at the town <var>0</var> without taking much time. More precisely, the minimum number of roads to pass to travel from her first town to the town 0 is <var>d</var>, she wants to arrive at the town 0 by choosing roads at most <var>d + B</var> times.</p>
+<p>After that, she chooses a road to pass. Note that except for the road which she passed lastly, she can distinguish the road only by types of marks. Choosing roads suitably, she wants to arrive at the town <var>0</var> without taking much time. More precisely, the minimum number of roads to pass to travel from her first town to the town <var>0</var> is <var>d</var>, she wants to arrive at the town <var>0</var> by choosing roads at most <var>d + B</var> times.</p>
 <p>Write a program which, given the information of the roads, implements Anthony’s strategy to put marks on the roads, and a program which implements Catherine’s strategy to choose roads.</p>
 </section>
 </div>
@@ -47,14 +47,14 @@
 </ul>
 </li>
 <li><code>int Move(std::vector&lt;int&gt; y)</code>
-    This function is called whenever Catherine arrives at a town different from the town 0.<ul>
+    This function is called whenever Catherine arrives at a town different from the town <var>0</var>.<ul>
 <li>The parameter <code>y</code> is an array of length <var>A</var> such that <code>y[j]</code> is the number of roads from her current town whose mark is <var>j</var> (<var>0 \le j \le A - 1</var>), except for the road she passed lastly (if such a road exists).</li>
 <li>The return value <code>z</code> should satisfy <var>-1 \le \texttt{z} \le A - 1</var>. If <var>-1 \le \texttt{z} \le A - 1</var> is not satisfied, your program is judged as Wrong Answer [3]. If <var>\texttt{z} = -1</var>, she turns back choosing the road she passed lastly. If <var>0 \le \texttt{z} \le A - 1</var>, she chooses a road whose mark is <code>z</code>. When the function <code>Move</code> is called for the first time, if <var>\texttt{z} = -1</var>, then your program is judged as Wrong Answer [4]. If <var>0 \le \texttt{z} \le A - 1</var> and <var>\texttt{y}[z] = 0</var>, your program is judged as Wrong Answer [5].</li>
 </ul>
 </li>
 </ul>
 <p>If Catherine chooses a road which is different from the road she passed lastly, the road she will actually pass will be one of the road whose mark is specified by the return value of the function <code>Move</code>. Note that this choice may not be made at random.</p>
-<p>If Catherine does not arrive at the town 0 after she passes roads <var>d + B</var> times (i.e., if the function <code>Move</code> is called <var>d + B</var> times), your program is judged as Wrong Answer [6].</p>
+<p>If Catherine does not arrive at the town <var>0</var> after she passes roads <var>d + B</var> times (i.e., if the function <code>Move</code> is called <var>d + B</var> times), your program is judged as Wrong Answer [6].</p>
 </section>
 </div>
 
@@ -103,7 +103,7 @@
 <p>When the program terminates successfully, the sample grader writes the following information to the standard output (quotes for clarity).</p>
 <ul>
 <li>If your program is judged as Wrong Answer <var>[1], [2], [3], [4]</var> or <var>[5]</var>, it writes its type as “<code>Wrong Answer [1]</code>”.</li>
-<li>If Catherine does not arrive at the town 0 after <var>N + B</var> moves, it writes “<code>Wrong Answer; Number of moves &gt; N + B</code>”.</li>
+<li>If Catherine does not arrive at the town <var>0</var> after <var>N + B</var> moves, it writes “<code>Wrong Answer; Number of moves &gt; N + B</code>”.</li>
 <li>Otherwise, it writes the number of moves (the number of calls to the function <code>Move</code>) as “<code>Number of moves = 4</code>”. Note that it does not judge whether it is correct or Wrong Answer [6].</li>
 </ul>
 <p>If your program is judged as several types of Wrong Answer, the sample grader reports only one of them. In the sample grader, when Catherine chooses a road which is different from the road she passed lastly, the road she will actually pass is chosen uniformly at random among the roads with the mark specified by the return value of the function <code>Move</code>, using pseudorandom numbers with a fixed seed. In order to run the program with a different seed, execute the grader as follows:</p>
@@ -211,8 +211,8 @@
 </tr>
 </table>
 </div>
-<p>In this sample communication, Catherine visits the town 1, 5, 1, 2, 0, in this order. We have <var>d = 2</var>. Catherine moves 4 times.</p>
-<p>This sample input satisfies the constraints for Subtask 7.</p>
+<p>In this sample communication, Catherine visits the town <var>1, 5, 1, 2, 0</var>, in this order. We have <var>d = 2</var>. Catherine moves <var>4</var> times.</p>
+<p>This sample input satisfies the constraints for Subtask <var>7</var>.</p>
 <p>Among the files you can download from the contest site, <code>sample-02.txt</code> satisfies the constraints for Subtask <var>4</var>.</p>
 <style>
 .joisc2020-stray-en-table { position:relative;max-width:100%;overflow-x:auto;margin:1em 0; }

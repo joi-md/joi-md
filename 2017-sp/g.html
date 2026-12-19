@@ -5,9 +5,9 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>There is a long-distance coach between the city I and the city O. It has a water supply machine. Passengers and the driver can drink water from it. The coach departs from the city I at time 0, and arrives the city O at time <var>X</var>. On the route, there are <var>N</var> refilling points where we can put water into the machine. The coach will arrive at the <var>i</var>-th refilling point (<var>1 \le i \le N</var>) at time <var>S_{i}</var>.</p>
+<p>There is a long-distance coach between the city I and the city O. It has a water supply machine. Passengers and the driver can drink water from it. The coach departs from the city I at time <var>0</var>, and arrives the city O at time <var>X</var>. On the route, there are <var>N</var> refilling points where we can put water into the machine. The coach will arrive at the <var>i</var>-th refilling point (<var>1 \le i \le N</var>) at time <var>S_{i}</var>.</p>
 <p>In the beginning, the machine does not have water in it. We can put water into it before departure. Also, we can put water into it when the coach is at a refilling point. The cost of water is <var>W</var> yen per liter regardless of the position of the coach.</p>
-<p>At the city I, <var>M</var> passengers get on the coach. The passengers are numbered from 1 to <var>M</var>. No passengers get on the coach at places other than the city I. The <var>j</var>-th passenger (<var>1 \le j \le M</var>) needs a liter of water at time <var>D_{j}</var>. If he drinks water, he will need a liter of water after a lapse of time <var>T</var>. In other words, the <var>j</var>-th passenger needs water at time <var>D_{j}+kT</var> (<var>k = 0, 1, 2, \ldots</var>). Here, <var>1 \le D_{j} &lt; T</var> is satisfied, and the value of <var>T</var> is the same for all passengers. If the machine does not have water in it when a passenger needs water, the passenger leaves the coach. If the <var>j</var>-th passenger leaves the coach before getting to the city O, we need to refund the fare. The cost for refund is <var>C_{j}</var> yen.</p>
+<p>At the city I, <var>M</var> passengers get on the coach. The passengers are numbered from <var>1</var> to <var>M</var>. No passengers get on the coach at places other than the city I. The <var>j</var>-th passenger (<var>1 \le j \le M</var>) needs a liter of water at time <var>D_{j}</var>. If he drinks water, he will need a liter of water after a lapse of time <var>T</var>. In other words, the <var>j</var>-th passenger needs water at time <var>D_{j}+kT</var> (<var>k = 0, 1, 2, \ldots</var>). Here, <var>1 \le D_{j} &lt; T</var> is satisfied, and the value of <var>T</var> is the same for all passengers. If the machine does not have water in it when a passenger needs water, the passenger leaves the coach. If the <var>j</var>-th passenger leaves the coach before getting to the city O, we need to refund the fare. The cost for refund is <var>C_{j}</var> yen.</p>
 <p>The driver also needs water. If he drinks water, he will need a liter of water after a lapse of time <var>T</var>, just in the same way as passengers. In other words, the driver needs water at time <var>kT</var> (<var>k = 0, 1, 2, \ldots</var>). If the machine does not have water in it when the driver needs water, the operation of the coach is stopped</p>
 <p>No two people will need water at the same time. When the coach arrives at the city O or a refilling point, neither passengers nor the driver need water.</p>
 <p>Adjusting the amount of water put into machine at refilling points, we want to minimize the sum of the cost of water and the cost of refund, and to operate the coach until the city O. Your task is to decide where and how much we should put water into the water supply machine during the travel.</p>
@@ -66,7 +66,7 @@
 <div class="part">
 <section>
 <h3>Subtask</h3>
-<p>There are 4 subtasks. The score and additional constraints of each subtask are as follows:</p>
+<p>There are <var>4</var> subtasks. The score and additional constraints of each subtask are as follows:</p>
 <h4>Subtask 1 [<var>16</var> points]</h4>
 <ul>
 <li><var>N \le 8</var>.</li>
@@ -111,19 +111,19 @@
 <h3>Sample Output 1</h3>
 <pre>103
 </pre>
-<p>In this sample input, if we put 7 liters of water into the machine before departure, and 4 liters of water into the machine at the first refilling point, the coach will be operated as follows:</p>
+<p>In this sample input, if we put <var>7</var> liters of water into the machine before departure, and <var>4</var> liters of water into the machine at the first refilling point, the coach will be operated as follows:</p>
 <ol>
-<li>The coach departs from the city I. At this time, the water supply machine has 7 liters of water.</li>
-<li>The driver and the passengers <var>1</var>, <var>2</var>, <var>3</var>, <var>4</var> drink 1 liter of water at time <var>0</var>, <var>1</var>, <var>2</var>, <var>4</var>, <var>6</var>, respectively. The remaining amount of water is 2 liters.</li>
-<li>The driver and the passenger <var>1</var> drink <var>1</var> liter of water at time <var>7, 8</var>, respectively. The remaining amount of water is 0 liter.</li>
-<li>At time 9, the passenger 2 needs water. But he leaves the coach because the machine does not have water in it.</li>
-<li>At time 10, we put 4 liters of water into the machine at the first refilling point. The remaining amount of water is 4 liters.</li>
-<li>The passengers <var>3</var>, <var>4</var>, the driver, and the passenger 1 drink 1 liter of water at time <var>11</var>, <var>13</var>, <var>14</var>, <var>15</var>, respectively. The remaining amount of water is 0 liter.</li>
-<li>At time 18, the passenger 3 needs water. But he leaves the coach because the machine does not have water in it.</li>
-<li>At time 19, the coach arrives at the city O.</li>
+<li>The coach departs from the city I. At this time, the water supply machine has <var>7</var> liters of water.</li>
+<li>The driver and the passengers <var>1</var>, <var>2</var>, <var>3</var>, <var>4</var> drink <var>1</var> liter of water at time <var>0</var>, <var>1</var>, <var>2</var>, <var>4</var>, <var>6</var>, respectively. The remaining amount of water is <var>2</var> liters.</li>
+<li>The driver and the passenger <var>1</var> drink <var>1</var> liter of water at time <var>7, 8</var>, respectively. The remaining amount of water is <var>0</var> liter.</li>
+<li>At time <var>9</var>, the passenger <var>2</var> needs water. But he leaves the coach because the machine does not have water in it.</li>
+<li>At time <var>10</var>, we put <var>4</var> liters of water into the machine at the first refilling point. The remaining amount of water is <var>4</var> liters.</li>
+<li>The passengers <var>3</var>, <var>4</var>, the driver, and the passenger <var>1</var> drink <var>1</var> liter of water at time <var>11</var>, <var>13</var>, <var>14</var>, <var>15</var>, respectively. The remaining amount of water is <var>0</var> liter.</li>
+<li>At time <var>18</var>, the passenger <var>3</var> needs water. But he leaves the coach because the machine does not have water in it.</li>
+<li>At time <var>19</var>, the coach arrives at the city O.</li>
 </ol>
-<p>Total amount of water used is <var>11</var> liters. The cost of water is <var>88</var> yen. The sum of the cost of refund for the passengers <var>2</var>, <var>3</var> is 15 yen. The total sum is 103 yen.</p>
-<p>We output 103 because it is impossible to operate the coach if the total cost is less than or equal to 102 yen,</p>
+<p>Total amount of water used is <var>11</var> liters. The cost of water is <var>88</var> yen. The sum of the cost of refund for the passengers <var>2</var>, <var>3</var> is <var>15</var> yen. The total sum is <var>103</var> yen.</p>
+<p>We output <var>103</var> because it is impossible to operate the coach if the total cost is less than or equal to <var>102</var> yen,</p>
 </section>
 </div>
 

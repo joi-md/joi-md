@@ -6,15 +6,15 @@
 <section>
 <h3>Problem Statement</h3>
 <p>JOI-kun lives in the country of IOI, which is famous for its large lake. Today, a stamp rally competition will be held around the lake.</p>
-<p>Around the lake, there are <var>2N</var> evenly spaced locations, numbered from <var>1</var> to <var>2N</var> in a clockwise manner. Additionally, there are <var>2N</var> one-way roads connecting adjacent locations. Road <var>i</var> (<var>1 \le i \le 2N - 1</var>) goes from location <var>i</var> to location <var>i+ 1</var>, and road <var>2N</var> goes from location <var>2N</var> to location 1. At the midpoint of each road, there is a stamp station.</p>
-<p>There are <var>N</var> colors of stamps numbered from 1 to <var>N</var>. The color of the stamp that can be obtained at the stamp station on road <var>i</var> (<var>1 \le i \le 2N</var>) is given by <var>A_{i}</var>. For each color <var>j</var> (<var>1 \le j \le N</var>), there are exactly 2 stamp stations where the stamp of that color can be obtained.</p>
+<p>Around the lake, there are <var>2N</var> evenly spaced locations, numbered from <var>1</var> to <var>2N</var> in a clockwise manner. Additionally, there are <var>2N</var> one-way roads connecting adjacent locations. Road <var>i</var> (<var>1 \le i \le 2N - 1</var>) goes from location <var>i</var> to location <var>i+ 1</var>, and road <var>2N</var> goes from location <var>2N</var> to location <var>1</var>. At the midpoint of each road, there is a stamp station.</p>
+<p>There are <var>N</var> colors of stamps numbered from <var>1</var> to <var>N</var>. The color of the stamp that can be obtained at the stamp station on road <var>i</var> (<var>1 \le i \le 2N</var>) is given by <var>A_{i}</var>. For each color <var>j</var> (<var>1 \le j \le N</var>), there are exactly <var>2</var> stamp stations where the stamp of that color can be obtained.</p>
 <p>JOI-kun, equipped with many stamp cards, participates in the stamp rally competition. Each stamp card has two spaces, left and right, where stamps can be pressed. At most one stamp can be placed in each space. Initially, all stamp cards are blank.</p>
 <p>The process of the stamp rally competition for JOI-kun is as follows:</p>
 <ol>
 <li>First, he selects one of the <var>2N</var> locations as the starting point and moves there. If he selects location <var>i</var> (<var>1 \le i \le 2N</var>), he must pay a participation cost of <var>C_{i}</var>.</li>
 <li>
-<p>Next, he can instruct the event organizers to swap adjacent stamp stations. Specifically, he can swap the stamp stations on roads <var>2N</var> and 1, or swap the stations on roads <var>i - 1</var> and <var>i</var> for any <var>i</var> (<var>2 \le i \le 2N</var>).</p>
-<p>Each swap costs <var>X</var>, and JOI-kun can issue as many swap commands as he wants, possibly none. Swaps are executed immediately upon command. However, to prevent cheating, it is not allowed to exchange stamp stations that cross the starting location that JOI-kun has chosen. That is, if he starts at location 1, swapping the stations on roads <var>2N</var> and 1 is forbidden. If he starts at location <var>i</var> (<var>2 \le i \le 2N</var>), swapping the stations on roads <var>i - 1</var> and <var>i</var> is forbidden.</p>
+<p>Next, he can instruct the event organizers to swap adjacent stamp stations. Specifically, he can swap the stamp stations on roads <var>2N</var> and <var>1</var>, or swap the stations on roads <var>i - 1</var> and <var>i</var> for any <var>i</var> (<var>2 \le i \le 2N</var>).</p>
+<p>Each swap costs <var>X</var>, and JOI-kun can issue as many swap commands as he wants, possibly none. Swaps are executed immediately upon command. However, to prevent cheating, it is not allowed to exchange stamp stations that cross the starting location that JOI-kun has chosen. That is, if he starts at location <var>1</var>, swapping the stations on roads <var>2N</var> and <var>1</var> is forbidden. If he starts at location <var>i</var> (<var>2 \le i \le 2N</var>), swapping the stations on roads <var>i - 1</var> and <var>i</var> is forbidden.</p>
 </li>
 <li>
 <p>After that, JOI-kun starts from his chosen location and moves clockwise, visiting each of the <var>2N</var> stamp stations in sequence. When visiting a stamp station, he can press the stamp onto his stamp cards as many times as he likes. He can also stamp both the left and right spaces of a single card at the same station. However, for each stamp card, he must always stamp the left space before the right space; that is, he cannot stamp the right space if the left space of that stamp card is still empty.</p>
@@ -104,22 +104,22 @@
 <pre>3
 4
 </pre>
-<p>Consider the case where JOI-kun selects location <var>2</var> as the starting point and instructs the exchange of the stamp stations installed on road 3 and road 4.</p>
+<p>Consider the case where JOI-kun selects location <var>2</var> as the starting point and instructs the exchange of the stamp stations installed on road <var>3</var> and road <var>4</var>.</p>
 <p>In this case,</p>
 <ul>
 <li>The total cost paid by JOI-kun is <var>C_{2} + X \times 1 = 3</var>.</li>
 <li>JOI-kun visits the stamp stations in the order of roads <var>2, 3, 4, 5, 6, 1</var>, and the stamp colors available at each station in sequence are <var>2, 3, 2, 1, 3, 1</var>.</li>
 <li>
-<p>The number of types of stamp cards stamped on both spaces that JOI-kun can collect is 8.</p>
+<p>The number of types of stamp cards stamped on both spaces that JOI-kun can collect is <var>8</var>.</p>
 <ul>
-<li>For example, to obtain a stamped card with a stamp of color 3 on the left and a stamp of color 1 on the right, JOI-kun can stamp the left side at road 3 and the right side at road 1.</li>
-<li>However, note that it is impossible to obtain a stamped card with a stamp of color 1 on the left and color 2 on the right.</li>
+<li>For example, to obtain a stamped card with a stamp of color <var>3</var> on the left and a stamp of color <var>1</var> on the right, JOI-kun can stamp the left side at road <var>3</var> and the right side at road <var>1</var>.</li>
+<li>However, note that it is impossible to obtain a stamped card with a stamp of color <var>1</var> on the left and color <var>2</var> on the right.</li>
 </ul>
 </li>
 </ul>
-<p>Since it is impossible to obtain 8 or more types of stamped cards with a cost of 2 or less, the first line of the output should be 3.</p>
-<p>Additionally, if JOI-kun selects location <var>3</var> as the starting point and does not instruct any stamp station exchange, he can obtain 9 types of stamped cards.</p>
-<p>In this case, the total cost paid by JOI-kun is <var>C_{3} + X \times 0 = 4</var>. Since it is impossible to obtain 9 or more types of stamped cards with a cost of 3 or less, the second line of the output should be 4.</p>
+<p>Since it is impossible to obtain <var>8</var> or more types of stamped cards with a cost of <var>2</var> or less, the first line of the output should be <var>3</var>.</p>
+<p>Additionally, if JOI-kun selects location <var>3</var> as the starting point and does not instruct any stamp station exchange, he can obtain <var>9</var> types of stamped cards.</p>
+<p>In this case, the total cost paid by JOI-kun is <var>C_{3} + X \times 0 = 4</var>. Since it is impossible to obtain <var>9</var> or more types of stamped cards with a cost of <var>3</var> or less, the second line of the output should be <var>4</var>.</p>
 <p>This input example satisfies the constraints of subtasks <var>1, 4, 6</var>.</p>
 </section>
 </div>
@@ -143,12 +143,12 @@
 </pre>
 <p>Consider the case where JOI-kun chooses location <var>10</var> as the starting point and instructs the stamp station exchanges in the following order:</p>
 <ul>
-<li>Exchange the stamp station installed on road 15 with the one on road 16.</li>
-<li>Exchange the stamp station installed on road 2 with the one on road 3.</li>
-<li>Exchange the stamp station installed on road 16 with the one on road 1.</li>
-<li>Exchange the stamp station installed on road 1 with the one on road 2.</li>
+<li>Exchange the stamp station installed on road <var>15</var> with the one on road <var>16</var>.</li>
+<li>Exchange the stamp station installed on road <var>2</var> with the one on road <var>3</var>.</li>
+<li>Exchange the stamp station installed on road <var>16</var> with the one on road <var>1</var>.</li>
+<li>Exchange the stamp station installed on road <var>1</var> with the one on road <var>2</var>.</li>
 </ul>
-<p>In this case, JOI-kun can obtain 64 types of stamped cards, and the total cost paid is <var>C_{10} + X \times 4 = 7</var>.</p>
+<p>In this case, JOI-kun can obtain <var>64</var> types of stamped cards, and the total cost paid is <var>C_{10} + X \times 4 = 7</var>.</p>
 <p>This input example satisfies the constraints of subtasks <var>2, 3, 4, 5, 6</var>.</p>
 </section>
 </div>

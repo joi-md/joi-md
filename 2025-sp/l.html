@@ -5,10 +5,10 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>Aoi has <var>N</var> cards numbered from 1 to <var>N</var>. Each card has a positive integer written on it. The integer written on the card <var>i</var> (<var>1 \le i \le N</var>) is <var>A_{i}</var>.</p>
+<p>Aoi has <var>N</var> cards numbered from <var>1</var> to <var>N</var>. Each card has a positive integer written on it. The integer written on the card <var>i</var> (<var>1 \le i \le N</var>) is <var>A_{i}</var>.</p>
 <p>Aoi is going to play a game <var>Q</var> times using the cards and a blackboard. The <var>j</var>-th game (<var>1 \le j \le Q</var>) she plays consists of the following steps.</p>
 <ol>
-<li>Write 0 on the blackboard.</li>
+<li>Write <var>0</var> on the blackboard.</li>
 <li>Arrange the cards <var>L_{j}, L_{j} + 1, \ldots, R_{j}</var> on the desk from left to right in this order.</li>
 <li>
 <p>Perform the following operation for <var>R_{j} - L_{j} + 1</var> times. The <var>k</var>-th operation (<var>1 \le k \le R_{j} - L_{j} + 1</var>) is as follows.</p>
@@ -17,7 +17,7 @@
 <p>Let <var>x</var> be the current integer written on the blackboard, and let <var>y</var> be the integer written on the <var>k</var>-th card from the left on the desk. Erase <var>x</var> from the blackboard, and write either <var>x + y</var> or <var>x - y</var> instead. If <var>x - y</var> is chosen, Aoi eats one piece of uiro, a traditional Japanese sweet.</p>
 </li>
 <li>
-<p>However, writing an integer strictly less than 0 is not allowed.</p>
+<p>However, writing an integer strictly less than <var>0</var> is not allowed.</p>
 </li>
 </ul>
 </li>
@@ -101,21 +101,21 @@
 </pre>
 <p>One possible sequence of actions in the first game is as follows:</p>
 <ol>
-<li>Write 0 on the blackboard.</li>
+<li>Write <var>0</var> on the blackboard.</li>
 <li>Arrange the cards <var>1, 2, 3</var> on the desk from left to right in this order.</li>
-<li>The current integer written on the blackboard is 0, and the integer written on the first card from the left on the desk is 3. Erase 0 from the blackboard and write 3 instead.</li>
-<li>The current integer written on the blackboard is 3, and the integer written on the second card from the left on the desk is 4. Erase 3 from the blackboard and write 7 instead.</li>
-<li>The current integer written on the blackboard is 7, and the integer written on the third card from the left on the desk is 7. Erase 7 from the blackboard and write 0 instead. Aoi eats one piece of uiro.</li>
+<li>The current integer written on the blackboard is <var>0</var>, and the integer written on the first card from the left on the desk is <var>3</var>. Erase <var>0</var> from the blackboard and write <var>3</var> instead.</li>
+<li>The current integer written on the blackboard is <var>3</var>, and the integer written on the second card from the left on the desk is <var>4</var>. Erase <var>3</var> from the blackboard and write <var>7</var> instead.</li>
+<li>The current integer written on the blackboard is <var>7</var>, and the integer written on the third card from the left on the desk is <var>7</var>. Erase <var>7</var> from the blackboard and write <var>0</var> instead. Aoi eats one piece of uiro.</li>
 </ol>
-<p>In this case, the number of uiro pieces Aoi eats in the first game is 1. It can be proven that the number of uiro pieces Aoi eats in the first game does not exceed 1. Therefore, you should output 1.</p>
+<p>In this case, the number of uiro pieces Aoi eats in the first game is <var>1</var>. It can be proven that the number of uiro pieces Aoi eats in the first game does not exceed <var>1</var>. Therefore, you should output <var>1</var>.</p>
 <p>One possible sequence of actions in the second game is as follows:</p>
 <ol>
-<li>Write 0 on the blackboard.</li>
-<li>Arrange the card 4 on the desk.</li>
-<li>The current integer written on the blackboard is 0, and the integer written on the first card from the left on the desk is 2. Erase 0 from the blackboard and write 2 instead.</li>
+<li>Write <var>0</var> on the blackboard.</li>
+<li>Arrange the card <var>4</var> on the desk.</li>
+<li>The current integer written on the blackboard is <var>0</var>, and the integer written on the first card from the left on the desk is <var>2</var>. Erase <var>0</var> from the blackboard and write <var>2</var> instead.</li>
 </ol>
-<p>In this case, the number of uiro pieces Aoi eats in the second game is 0. It can be proven that the number of uiro pieces Aoi eats in the second game does not exceed 0. Therefore, you should output 0.</p>
-<p>This sample input satisfies the constraints of subtasks 1, 2, 3, 4, 6, and 7.</p>
+<p>In this case, the number of uiro pieces Aoi eats in the second game is <var>0</var>. It can be proven that the number of uiro pieces Aoi eats in the second game does not exceed <var>0</var>. Therefore, you should output <var>0</var>.</p>
+<p>This sample input satisfies the constraints of subtasks <var>1, 2, 3, 4, 6, 7</var>.</p>
 </section>
 </div>
 
@@ -145,12 +145,12 @@
 </pre>
 <p>One possible sequence of actions in the first game is as follows:</p>
 <ol>
-<li>Write 0 on the blackboard.</li>
+<li>Write <var>0</var> on the blackboard.</li>
 <li>Arrange the cards <var>1, 2</var> on the desk from left to right in this order.</li>
-<li>The current integer written on the blackboard is 0, and the integer written on the first card from the left on the desk is 1. Erase 0 from the blackboard and write 1 instead.</li>
-<li>The current integer written on the blackboard is 1, and the integer written on the second card from the left on the desk is 2. Erase 1 from the blackboard and write 3 instead.</li>
+<li>The current integer written on the blackboard is <var>0</var>, and the integer written on the first card from the left on the desk is <var>1</var>. Erase <var>0</var> from the blackboard and write <var>1</var> instead.</li>
+<li>The current integer written on the blackboard is <var>1</var>, and the integer written on the second card from the left on the desk is <var>2</var>. Erase <var>1</var> from the blackboard and write <var>3</var> instead.</li>
 </ol>
-<p>In this case, the number of uiro pieces Aoi eats in the first game is 0. It can be proven that the number of uiro pieces Aoi eats in the first game does not exceed 0. Therefore, you should output 0.</p>
+<p>In this case, the number of uiro pieces Aoi eats in the first game is <var>0</var>. It can be proven that the number of uiro pieces Aoi eats in the first game does not exceed <var>0</var>. Therefore, you should output <var>0</var>.</p>
 <p>This sample input satisfies the constraints of all subtasks.</p>
 </section>
 </div>
@@ -183,7 +183,7 @@
 2
 1
 </pre>
-<p>This sample input satisfies the constraints of subtasks 1, 2, 3, 4, and 7.</p></section>
+<p>This sample input satisfies the constraints of subtasks <var>1, 2, 3, 4, 7</var>.</p></section>
 </div>
 </span>
 <span class="lang-ja">

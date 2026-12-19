@@ -5,16 +5,16 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>There are <var>N</var> cities in JOI Kingdom, which are indexed by the numbers from 1 to <var>N</var>. City 1 is the capital city. Each city has a value called liveliness and the initial value of liveliness of city <var>i</var> (<var>1 \le i \le N</var>) is <var>C_{i}</var>.</p>
+<p>There are <var>N</var> cities in JOI Kingdom, which are indexed by the numbers from <var>1</var> to <var>N</var>. City <var>1</var> is the capital city. Each city has a value called liveliness and the initial value of liveliness of city <var>i</var> (<var>1 \le i \le N</var>) is <var>C_{i}</var>.</p>
 <p>Road in JOI Kingdom connects two different cities bidirectionally. Initially, there is no road in JOI Kingdom. You have planned <var>N - 1</var> constructions of roads. The <var>j</var>-th construction (<var>1 \le j \le N - 1</var>) is planned to be done in the follwing way.</p>
 <ul>
-<li>Two cities, <var>A_{j}</var> and <var>B_{j}</var>, are appointed, when one can go from city 1 to city <var>A_{j}</var> and cannot go from city 1 to city <var>B_{j}</var> by using only roads constructed at that time.</li>
+<li>Two cities, <var>A_{j}</var> and <var>B_{j}</var>, are appointed, when one can go from city <var>1</var> to city <var>A_{j}</var> and cannot go from city <var>1</var> to city <var>B_{j}</var> by using only roads constructed at that time.</li>
 <li>
-<p>You construct a road connecting city <var>A_{j}</var> and city <var>B_{j}</var>. The cost of this construction is the number of pairs of cities (<var>s, t</var>) satisfying the following conditions:</p>
+<p>You construct a road connecting city <var>A_{j}</var> and city <var>B_{j}</var>. The cost of this construction is the number of pairs of cities <var>(s, t)</var> satisfying the following conditions:</p>
 <blockquote>
-<p>City <var>s</var> and City <var>t</var> lie on the shortest path between city 1 and city <var>A_{j}</var>, and when one goes from city <var>1</var> to city <var>A_{j}</var> he arrives city <var>s</var> before city <var>t</var>, and the value of liveliness of city <var>s</var> is strictly larger than that of city <var>t</var>.</p>
+<p>City <var>s</var> and City <var>t</var> lie on the shortest path between city <var>1</var> and city <var>A_{j}</var>, and when one goes from city <var>1</var> to city <var>A_{j}</var> he arrives city <var>s</var> before city <var>t</var>, and the value of liveliness of city <var>s</var> is strictly larger than that of city <var>t</var>.</p>
 </blockquote>
-<p>Here, cities lying on the path between city 1 and city <var>A_{j}</var> include city 1 and city <var>A_{j}</var>. Notice that the shortest path between city 1 and city <var>A_{j}</var> is unique.</p>
+<p>Here, cities lying on the path between city <var>1</var> and city <var>A_{j}</var> include city <var>1</var> and city <var>A_{j}</var>. Notice that the shortest path between city <var>1</var> and city <var>A_{j}</var> is unique.</p>
 </li>
 <li>
 <p>The values of liveliness of all cities lying on the path between city <var>1</var> and city <var>A_{j}</var> change to the value of liveliness of city <var>B_{j}</var>.</p>
@@ -63,7 +63,7 @@
 <li><var>1 \le C_{i} \le 1\,000\,000\,000</var> (<var>1 \le i \le N</var>).</li>
 <li><var>1 \le A_{j} \le N</var> (<var>1 \le j \le N - 1</var>).</li>
 <li><var>1 \le B_{j} \le N</var> (<var>1 \le j \le N - 1</var>).</li>
-<li>By using roads constructed before the <var>j</var>-th construction, one can go from city <var>1</var> to city <var>A_{j}</var> and cannot go from city 1 to city <var>B_{j}</var> (<var>1 \le j \le N - 1</var>).</li>
+<li>By using roads constructed before the <var>j</var>-th construction, one can go from city <var>1</var> to city <var>A_{j}</var> and cannot go from city <var>1</var> to city <var>B_{j}</var> (<var>1 \le j \le N - 1</var>).</li>
 </ul>
 </section>
 </div>
@@ -71,7 +71,7 @@
 <div class="part">
 <section>
 <h3>Subtask</h3>
-<p>There are 3 subtasks. The score and additional constraints of each subtask are as follows:</p>
+<p>There are <var>3</var> subtasks. The score and additional constraints of each subtask are as follows:</p>
 <h4>Subtask 1 [<var>7</var> points]</h4>
 <ul>
 <li><var>N \le 500</var>．</li>
@@ -114,10 +114,10 @@
 </pre>
 <p>In Sample Input 1, constructions are done as follows:</p>
 <ul>
-<li>In the first construction, there are no pairs (<var>s, t</var>) satisfying the conditions, so the cost is 0. A road connecting city 1 and city 2 is constructed and the value of liveliness of city 1 changes to 2.</li>
-<li>In the second construction, there are no pairs <var>(s, t)</var> satisfying the conditions too, so the cost is <var>0</var>. A road connecting city 2 and city 3 is constructed and the values of liveliness of city 1 and city 2 change to 3.</li>
-<li>In the third construction, there are no pairs <var>(s, t)</var> satisfying the conditions too, so the cost is <var>0</var>. A road connecting city 2 and city 4 is constructed and the values of liveliness of city 1 and city 2 change to 4.</li>
-<li>In the fourth construction, two pairs <var>(s, t) = (1, 3), (2, 3)</var> satisfy the conditions, so the cost is <var>2</var>. A road connecting city 3 and city 5 is constructed and the values of liveliness of city 1, city 2 and city 3 change to <var>5</var>.</li>
+<li>In the first construction, there are no pairs <var>(s, t)</var> satisfying the conditions, so the cost is <var>0</var>. A road connecting city <var>1</var> and city <var>2</var> is constructed and the value of liveliness of city <var>1</var> changes to <var>2</var>.</li>
+<li>In the second construction, there are no pairs <var>(s, t)</var> satisfying the conditions too, so the cost is <var>0</var>. A road connecting city <var>2</var> and city <var>3</var> is constructed and the values of liveliness of city <var>1</var> and city <var>2</var> change to <var>3</var>.</li>
+<li>In the third construction, there are no pairs <var>(s, t)</var> satisfying the conditions too, so the cost is <var>0</var>. A road connecting city <var>2</var> and city <var>4</var> is constructed and the values of liveliness of city <var>1</var> and city <var>2</var> change to <var>4</var>.</li>
+<li>In the fourth construction, two pairs <var>(s, t) = (1, 3), (2, 3)</var> satisfy the conditions, so the cost is <var>2</var>. A road connecting city <var>3</var> and city <var>5</var> is constructed and the values of liveliness of city <var>1</var>, city <var>2</var> and city <var>3</var> change to <var>5</var>.</li>
 </ul>
 </section>
 </div>

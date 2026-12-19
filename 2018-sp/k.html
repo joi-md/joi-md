@@ -22,19 +22,19 @@
 <p>After several hundred years had passed, JOI city became a ruined city. IOI-chan, an explorer, is now exploring the area where the library was built. According to the results of exploration, the following are known:</p>
 <ul>
 <li>There were <var>N</var> books in the bookshelf of the library in JOI city. The <var>N</var> books were placed in the bookshelf in a line from left to right.</li>
-<li>The <var>N</var> books were numbered from 1 to <var>N</var>. But, the order of books in the bookshelf might be different from the order of the numbers of the books.</li>
+<li>The <var>N</var> books were numbered from <var>1</var> to <var>N</var>. But, the order of books in the bookshelf might be different from the order of the numbers of the books.</li>
 <li>By a single operation, it was possible to take contiguously placed books from the bookshelf at once.</li>
 </ul>
 <p>Unfortunately, IOI-chan could not find old books in the library. But she found a machine which managed operations of the bookshelf of the library. If we specify one or more than one books by their numbers and send a query to the machine, it answers the minimum number of operations required to take only these books from the bookshelf.</p>
 <p>IOI-chan wants to know the order of the books in the bookshelf by sending queries to the machine. However, because the answers from the machine would be the same if the order of the <var>N</var> books are reversed, she does not need to specify whether the books were placed from left to right or from right to left.</p>
-<p>Because the machine is old, she can send at most 20 000 queries to the machine.</p>
+<p>Because the machine is old, she can send at most <var>20\,000</var> queries to the machine.</p>
 </section>
 </div>
 
 <div class="part">
 <section>
 <h3>Task</h3>
-<p>Write a program which specifies the order of the books in the bookshelf by sending at most 20 000 queries to the machine. It is not necessary to specify whether the books were placed from left to right or from right to left.</p>
+<p>Write a program which specifies the order of the books in the bookshelf by sending at most <var>20\,000</var> queries to the machine. It is not necessary to specify whether the books were placed from left to right or from right to left.</p>
 </section>
 </div>
 
@@ -53,16 +53,16 @@
 <ul>
 <li><code>int Query(const std::vector&lt;int&gt;&amp; M)</code>
     If one or more than one books are specified by their numbers, this function returns the minimum number of operations required to take only these books from the bookshelf.<ul>
-<li>Books taken from the bookshelf are specified by the parameter <code>M</code>, which is a vector of size <var>N</var>. For each <var>i</var> (<var>1 \le i \le N</var>), if <var>\texttt{M}[i - 1] = 0</var>, then the book <var>i</var> is not taken from the bookshelf. If <var>\texttt{M}[i - 1] = 1</var>, then the book <var>i</var> is taken from the bookshelf. If the size of <code>M</code> is different from <var>N</var>, your program is considered as Wrong Answer [1]. For each <var>i</var>, <code>M[i-1]</code> should be equal to either 0 or 1. There should exist at least one <var>i</var> (<var>1 \le i \le N</var>) with <var>\texttt{M}[i - 1] = 1</var>. If at least one of these two conditions is not satisfied, your program is considered as Wrong Answer [2]. If the function <code>Query</code> is called more than 20 000 times, your program is considered as Wrong Answer [3].</li>
+<li>Books taken from the bookshelf are specified by the parameter <code>M</code>, which is a vector of size <var>N</var>. For each <var>i</var> (<var>1 \le i \le N</var>), if <var>\texttt{M}[i - 1] = 0</var>, then the book <var>i</var> is not taken from the bookshelf. If <var>\texttt{M}[i - 1] = 1</var>, then the book <var>i</var> is taken from the bookshelf. If the size of <code>M</code> is different from <var>N</var>, your program is considered as Wrong Answer [1]. For each <var>i</var>, <code>M[i-1]</code> should be equal to either <var>0</var> or <var>1</var>. There should exist at least one <var>i</var> (<var>1 \le i \le N</var>) with <var>\texttt{M}[i - 1] = 1</var>. If at least one of these two conditions is not satisfied, your program is considered as Wrong Answer [2]. If the function <code>Query</code> is called more than <var>20\,000</var> times, your program is considered as Wrong Answer [3].</li>
 </ul>
 </li>
 <li><code>void Answer(const std::vector&lt;int&gt;&amp; res)</code>
     Using this function, your program answers the order of the books in the bookshelf. It is not necessary to specify whether the books were placed from left to right or from right to left.<ul>
-<li>The parameter <code>res</code> is a vector of size <var>N</var>. It describes the order of the books in the bookshelf. For each <var>i</var> (<var>1 \le i \le N</var>), the <var>i</var>-th book from left in the bookshelf has number <code>res[i-1]</code>. If the size of <code>res</code> is different from <var>N</var>, your program is considered as Wrong Answer <var>[4]</var>. <code>res[i-1]</code> should be an integer between 1 and <var>N</var>, inclusive. If this condition is not satisfied, your program is considered as Wrong Answer [5]. Also, the integers <code>res[0]</code>, <code>res[1]</code>, <var>\ldots</var>, <code>res[N-1]</code> should be different from each other. If this condition is not satisfied, your program is considered as Wrong Answer [6].</li>
+<li>The parameter <code>res</code> is a vector of size <var>N</var>. It describes the order of the books in the bookshelf. For each <var>i</var> (<var>1 \le i \le N</var>), the <var>i</var>-th book from left in the bookshelf has number <code>res[i-1]</code>. If the size of <code>res</code> is different from <var>N</var>, your program is considered as Wrong Answer <var>[4]</var>. <code>res[i-1]</code> should be an integer between <var>1</var> and <var>N</var>, inclusive. If this condition is not satisfied, your program is considered as Wrong Answer [5]. Also, the integers <code>res[0]</code>, <code>res[1]</code>, <var>\ldots</var>, <code>res[N-1]</code> should be different from each other. If this condition is not satisfied, your program is considered as Wrong Answer [6].</li>
 </ul>
 </li>
 </ul>
-<p>When the function <code>Solve</code> terminates, if the number of calls to the function <code>Answer</code> is different from 1, your program is considered as Wrong Answer [7].</p>
+<p>When the function <code>Solve</code> terminates, if the number of calls to the function <code>Answer</code> is different from <var>1</var>, your program is considered as Wrong Answer [7].</p>
 <p>If the order of the books specified by the function <code>Solve</code> is different from the order of the books in the bookshelf, your program is considered as Wrong Answer <var>[8]</var>. It is not necessary to specify whether the books were placed from left to right or from right to left.</p>
 </li>
 </ul>
@@ -113,7 +113,7 @@
 <div class="part">
 <section>
 <h3>Subtask</h3>
-<p>There are 2 subtasks. The score and additional constraints of each subtask are as follows:</p>
+<p>There are <var>2</var> subtasks. The score and additional constraints of each subtask are as follows:</p>
 <h4>Subtask 1 [<var>19</var> points]</h4>
 <ul>
 <li><var>N \le 200</var>.</li>

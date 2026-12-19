@@ -11,7 +11,7 @@
 <section>
 <h3>Problem Statement</h3>
 <p>Chairman K has prepared a game for the participants of the spring training camp.</p>
-<p>There are <var>N</var> participants in the training camp, each assigned a unique number from 1 to <var>N</var>. Each participant has a board. The game follows these steps:</p>
+<p>There are <var>N</var> participants in the training camp, each assigned a unique number from <var>1</var> to <var>N</var>. Each participant has a board. The game follows these steps:</p>
 <ol>
 <li>Chairman K selects one participant to be the parent, while all other participants become children. However, the identity of the parent is not revealed to the participants.</li>
 <li>Chairman K writes the letter ‘<code>T</code>’ on the parent’s board and the letter ‘<code>F</code>’ on all the children’s boards.</li>
@@ -105,7 +105,7 @@
 <section>
 <h3>Constraints</h3>
 <ul>
-<li><var>N</var> is one of 4, 32, or 48.</li>
+<li><var>N</var> is one of <var>4, 32</var>, or <var>48</var>.</li>
 </ul>
 </section>
 </div>
@@ -186,7 +186,7 @@ T 1 T 2 T 3
 <li>Set <var>L = 3</var>.</li>
 <li>In each turn <var>t</var> (<var>1 \le t \le L</var>), participant <var>i</var> writes ‘<code>T</code>’ if they are the parent, ‘<code>F</code>’ if they are a child. Note that they know whether they are a parent or a child according to the character they see in the initial step.</li>
 <li>In each turn <var>t</var> (<var>1 \le t \le L</var>), participant <var>i</var> observes participant <var>t</var>, regardless of the letters they have read so far.</li>
-<li>By the end of turn 3, each participant will have read the board of every participant including themselves at least once. Each participant then identifies the participant whose board contained ‘<code>T</code>’ and submits their number as the parent.</li>
+<li>By the end of turn <var>3</var>, each participant will have read the board of every participant including themselves at least once. Each participant then identifies the participant whose board contained ‘<code>T</code>’ and submits their number as the parent.</li>
 </ul>
 <p>This ensures that everyone correctly identifies the parent, achieving the game’s objective. Since the strategy successfully meets the game’s objective for any chosen parent, the output is considered correct.</p>
 <p>Note that the given example does not correspond to an actual test case, as it does not satisfy the given constraints.</p>
@@ -237,8 +237,8 @@ T 1 T 2 T 3
 また，できるだけ小さいターン数 <var>L</var> で目標を達成したい．</p>
 <p><strong>戦略</strong> とは，ターン数を表す非負整数 <var>L</var> および参加者の行動を決定する以下のような方法の組である．</p>
 <ul>
-<li>参加者 <var>i</var> (<var>1 \leqq i \leqq N</var>) が，<var>t</var> ターン目 (<var>1 \leqq t \leqq L</var>) が始まるまでに読んだ文字が順に <var>a_0,a_1,\ldots,a_{t - 1}</var> であったとき，それらの情報 (<var>i,t,a_0,a_1,\ldots,a_{t - 1}</var>) のみから，参加者 <var>i</var> が <var>t</var> ターン目でボードに書く文字および指定する参加者の番号を定める方法．</li>
-<li>参加者 <var>i</var> (<var>1 \leqq i \leqq N</var>) が，<var>L</var> ターン目の終了までに読んだ文字が順に <var>a_0,a_1,\ldots,a_{L}</var> であったとき，それらの情報 (<var>i,L,a_0,a_1,\ldots,a_{L}</var>) のみから，参加者 <var>i</var> が最終的に答える参加者の番号を定める方法．</li>
+<li>参加者 <var>i</var> (<var>1 \leqq i \leqq N</var>) が，<var>t</var> ターン目 (<var>1 \leqq t \leqq L</var>) が始まるまでに読んだ文字が順に <var>a_0,a_1,\ldots,a_{t - 1}</var> であったとき，それらの情報 <var>(i, t, a_0, a_1, \ldots, a_{t - 1})</var> のみから，参加者 <var>i</var> が <var>t</var> ターン目でボードに書く文字および指定する参加者の番号を定める方法．</li>
+<li>参加者 <var>i</var> (<var>1 \leqq i \leqq N</var>) が，<var>L</var> ターン目の終了までに読んだ文字が順に <var>a_0,a_1,\ldots,a_{L}</var> であったとき，それらの情報 <var>(i, L, a_0, a_1, \ldots, a_{L})</var> のみから，参加者 <var>i</var> が最終的に答える参加者の番号を定める方法．</li>
 </ul>
 <p>目標を達成できるようなある戦略を定め，その戦略に従ったときに，親が <var>1,2,\ldots,N</var> だった場合のそれぞれについて，各参加者が各ターンにおいてボードに書く値および次に指定する参加者を出力せよ．</p>
 <hr />

@@ -7,7 +7,7 @@
 <h3>Problem Statement</h3>
 <p style="text-align:center;"><img src="https://img.atcoder.jp/joisc2018/bitaro-en-p1-1.png" alt="Figure" style="width:249.6px;max-width:80%;height:auto;"></p>
 
-<p>There are <var>N</var> towns of beavers numbered from 1 to <var>N</var> in the descending order of their heights. No two towns have the same height. There are <var>M</var> canals connecting two different towns unidirectionally. The <var>i</var>-th canal (<var>1 \le i \le M</var>) flows from town <var>S_{i}</var> to town <var>E_{i}</var>. These canals flow from high towns to low towns. You cannot move against flow of the canals.</p>
+<p>There are <var>N</var> towns of beavers numbered from <var>1</var> to <var>N</var> in the descending order of their heights. No two towns have the same height. There are <var>M</var> canals connecting two different towns unidirectionally. The <var>i</var>-th canal (<var>1 \le i \le M</var>) flows from town <var>S_{i}</var> to town <var>E_{i}</var>. These canals flow from high towns to low towns. You cannot move against flow of the canals.</p>
 <p>Bitaro, a beaver, has N friends, one of whom lives in each of <var>N</var> towns.</p>
 <p>Bitaro is going to have parties <var>Q</var> times, inviting his friends. It is known for the <var>j</var>-th (<var>1 \le j \le Q</var>) party that <var>Y_{j}</var> friends are too busy to attend it. The <var>j</var>-th party is held in town <var>T_{j}</var>, so his friends who cannot go from their towns to town <var>T_{j}</var> only via canals cannot attend it either. Other friends come to the party.</p>
 <p>Each friend come to the town where the party is held via canals. There may be several paths they can take. But Bitaro’s friends love canals, so they must choice one of the paths which have the largest number of canals.</p>
@@ -66,7 +66,7 @@
 <div class="part">
 <section>
 <h3>Subtasks</h3>
-<p>There are 3 subtasks. The score and additional constraints of each subtask are as follows:</p>
+<p>There are <var>3</var> subtasks. The score and additional constraints of each subtask are as follows:</p>
 <h4>Subtask 1 [<var>7</var> points]</h4>
 <ul>
 <li><var>N \le 1\,000</var>．</li>
@@ -112,9 +112,9 @@
 3
 0
 </pre>
-<p>Among the friends attending the first party (the friends living in town 2, 3 or 4), the friends living in town 2 or 3 go to town 4, where the party is held, via the largest number of canals. This number is 1, so output 1.</p>
-<p>Among the friends attending the second party (the friends living in town 1, 4, or 5), the friend living in town 1 goes to town 5, where the party is held, via the largest number of canals. This number is 3, so output 3.</p>
-<p>The friend living in town 2 is the only one who attends the third party. He uses no canals, so output 0.</p>
+<p>Among the friends attending the first party (the friends living in town <var>2, 3</var> or <var>4</var>), the friends living in town <var>2</var> or <var>3</var> go to town <var>4</var>, where the party is held, via the largest number of canals. This number is <var>1</var>, so output <var>1</var>.</p>
+<p>Among the friends attending the second party (the friends living in town <var>1, 4</var>, or <var>5</var>), the friend living in town <var>1</var> goes to town <var>5</var>, where the party is held, via the largest number of canals. This number is <var>3</var>, so output <var>3</var>.</p>
+<p>The friend living in town <var>2</var> is the only one who attends the third party. He uses no canals, so output <var>0</var>.</p>
 </section>
 </div>
 

@@ -10,10 +10,10 @@
 <p>The cautious Bitaro decided to run a simulation to prepare for actual emergency calls from patients. In the scenario he envisioned, emergency calls from <var>N</var> patients arrive at time <var>0</var>, and he wants to determine whether all patients can be transported to one of the hospitals by time <var>T</var>. The <var>k</var>-th patient (<var>1 \le k \le N</var>) is located at cell <var>(X_{k}, Y_{k})</var>.</p>
 <p>The ambulances transport patients according to the following rules:</p>
 <ul>
-<li>Each ambulance can start moving at time 0 or later. It repeats the following (possibly 0 times): depart from its hospital, move to the patient’s location, pick up the patient, and then return to the hospital to drop off the patient.</li>
-<li>Each ambulance can carry at most 1 patient at a time.</li>
+<li>Each ambulance can start moving at time <var>0</var> or later. It repeats the following (possibly <var>0</var> times): depart from its hospital, move to the patient’s location, pick up the patient, and then return to the hospital to drop off the patient.</li>
+<li>Each ambulance can carry at most <var>1</var> patient at a time.</li>
 <li>Each ambulance can only transport patients to the hospital where it was initially stationed. Patients cannot be dropped off at any location other than a hospital.</li>
-<li>Each ambulance moves to an adjacent cell (up, down, left, or right) in 1 unit of time. The time taken to pick up and drop off a patient can be ignored.</li>
+<li>Each ambulance moves to an adjacent cell (up, down, left, or right) in <var>1</var> unit of time. The time taken to pick up and drop off a patient can be ignored.</li>
 <li>Ambulances from different hospitals may occupy the same cell at the same time.</li>
 </ul>
 <p>Unfortunately, Bitaro was unable to determine the outcome of his envisioned scenario, so he has asked you to investigate it on his behalf.</p>
@@ -93,7 +93,7 @@
 <pre>Yes
 </pre>
 <p>By transporting the 1st and 2nd patients to the hospital at <var>(1, 1)</var>, the 3rd patient to the hospital at <var>(1, 6)</var>, and the 4th patient to the hospital at <var>(6, 6)</var>, all patients can be transported to a hospital by time <var>8</var>, so the output is <code>Yes</code>.</p>
-<p>For example, if the ambulance stationed at the hospital in <var>(1, 1)</var> moves in the following order, it can transport both the 1st and 2nd patients to the hospital by time 8.</p>
+<p>For example, if the ambulance stationed at the hospital in <var>(1, 1)</var> moves in the following order, it can transport both the 1st and 2nd patients to the hospital by time <var>8</var>.</p>
 <div class="joisp2025-ambulance-en-table">
 <table>
 <thead>
@@ -142,7 +142,7 @@
 </tbody>
 </table>
 </div>
-<p>This sample input satisfies the constraints of subtasks <var>1, 2, 3, 4, 6</var> and 7.</p>
+<p>This sample input satisfies the constraints of subtasks <var>1, 2, 3, 4, 6, 7</var>.</p>
 </section>
 </div>
 
@@ -164,7 +164,7 @@
 <h3>Sample Output 2</h3>
 <pre>No
 </pre>
-<p>Since it is not possible to transport all patients to a hospital by time 19, the output is <code>No</code>.</p>
+<p>Since it is not possible to transport all patients to a hospital by time <var>19</var>, the output is <code>No</code>.</p>
 <p>This sample input satisfies the constraints of all subtasks.</p>
 </section>
 </div>
@@ -189,7 +189,7 @@
 <h3>Sample Output 3</h3>
 <pre>Yes
 </pre>
-<p>This sample input satisfies the constraints of subtasks <var>1, 2, 3, 4, 6</var> and 7.</p>
+<p>This sample input satisfies the constraints of subtasks <var>1, 2, 3, 4, 6, 7</var>.</p>
 </section>
 </div>
 
@@ -221,7 +221,7 @@
 <h3>Sample Output 4</h3>
 <pre>No
 </pre>
-<p>This sample input satisfies the constraints of subtasks <var>4, 6</var> and 7.</p>
+<p>This sample input satisfies the constraints of subtasks <var>4, 6, 7</var>.</p>
 <style>
 .joisp2025-ambulance-en-table { position:relative; max-width:100%;overflow-x:auto;margin:1em 0; }
 .joisp2025-ambulance-en-table table { display:table;width:auto;max-width:none;overflow:visible;border-collapse:collapse;margin:0; }

@@ -27,8 +27,8 @@
 <section>
 <h3>Problem Statement</h3>
 <p>You are active as a thief in JOI galaxy.</p>
-<p>There are <var>N</var> stars numbered from 0 to <var>N - 1</var> in JOI galaxy. There are <var>M</var> warp devices numbered from 0 to <var>M - 1</var> in JOI galaxy. The warp device <var>i</var> (<var>0 \le i \le M - 1</var>) connects star <var>U_{i}</var> and star <var>V_{i}</var> bidirectionally. It is possible to travel from any star to any star by using warp devices.</p>
-<p>A key is hidden in a certain star, and a treasure box is hidden in another certain star. Your mission is to specify numbers, the number of the star in which the key is hidden and in which the treasure box is hidden. To achieve your mission, you can ask questions up to 300 times as below.</p>
+<p>There are <var>N</var> stars numbered from <var>0</var> to <var>N - 1</var> in JOI galaxy. There are <var>M</var> warp devices numbered from <var>0</var> to <var>M - 1</var> in JOI galaxy. The warp device <var>i</var> (<var>0 \le i \le M - 1</var>) connects star <var>U_{i}</var> and star <var>V_{i}</var> bidirectionally. It is possible to travel from any star to any star by using warp devices.</p>
+<p>A key is hidden in a certain star, and a treasure box is hidden in another certain star. Your mission is to specify numbers, the number of the star in which the key is hidden and in which the treasure box is hidden. To achieve your mission, you can ask questions up to <var>300</var> times as below.</p>
 <ul>
 <li>
 <p>Orient each warp device. Specifically, for each warp device <var>i</var> (<var>0 \le i \le M - 1</var>), choose one of the following:</p>
@@ -203,7 +203,7 @@
 </ul>
 </li>
 </ol>
-<p>The scores for Subtasks <var>1, 2, 3, 4, 5, 6</var> do not depend on the number of function calls to <code>query</code>, as long as it does not exceed 300. However, when it is more than 70, the contest system might display “Output is partially correct”.</p>
+<p>The scores for Subtasks <var>1, 2, 3, 4, 5, 6</var> do not depend on the number of function calls to <code>query</code>, as long as it does not exceed <var>300</var>. However, when it is more than <var>70</var>, the contest system might display “Output is partially correct”.</p>
 </section>
 </div>
 
@@ -269,30 +269,30 @@
 </div>
 <p>Choices corresponding to the 1-st function call to <code>query</code> are as below:</p>
 <ul>
-<li>Warp device 0 allows travel only from star 0 to star 1.</li>
-<li>Warp device 1 allows travel only from star 3 to star 0.</li>
-<li>Warp device 2 allows travel only from star 1 to star 2.</li>
-<li>Warp device 3 allows travel only from star 1 to star 4.</li>
+<li>Warp device <var>0</var> allows travel only from star <var>0</var> to star <var>1</var>.</li>
+<li>Warp device <var>1</var> allows travel only from star <var>3</var> to star <var>0</var>.</li>
+<li>Warp device <var>2</var> allows travel only from star <var>1</var> to star <var>2</var>.</li>
+<li>Warp device <var>3</var> allows travel only from star <var>1</var> to star <var>4</var>.</li>
 </ul>
-<p>Under these conditions, it is possible to travel from star 0 to star 4 by using warp devices 0 and 3 in this order, so the return value is 1.</p>
+<p>Under these conditions, it is possible to travel from star <var>0</var> to star <var>4</var> by using warp devices <var>0</var> and <var>3</var> in this order, so the return value is <var>1</var>.</p>
 <p>Choices corresponding to the 2-nd function call to <code>query</code> are as below:</p>
 <ul>
-<li>Warp device 0 allows travel only from star 1 to star 0.</li>
-<li>Warp device 1 allows travel only from star 3 to star 0.</li>
-<li>Warp device 2 allows travel only from star 2 to star 1.</li>
-<li>Warp device 3 allows travel only from star 1 to star 4.</li>
+<li>Warp device <var>0</var> allows travel only from star <var>1</var> to star <var>0</var>.</li>
+<li>Warp device <var>1</var> allows travel only from star <var>3</var> to star <var>0</var>.</li>
+<li>Warp device <var>2</var> allows travel only from star <var>2</var> to star <var>1</var>.</li>
+<li>Warp device <var>3</var> allows travel only from star <var>1</var> to star <var>4</var>.</li>
 </ul>
-<p>Under these conditions, it is not possible to travel from star 0 to star 4 by using warp devices, so the return value is 0.</p>
+<p>Under these conditions, it is not possible to travel from star <var>0</var> to star <var>4</var> by using warp devices, so the return value is <var>0</var>.</p>
 <p>Choices corresponding to the 3-rd function call to <code>query</code> are as below:</p>
 <ul>
-<li>Warp device 0 allows travel only from star 0 to star 1.</li>
-<li>Warp device 1 allows travel only from star 0 to star 3.</li>
-<li>Warp device 2 allows travel only from star 2 to star 1.</li>
-<li>Warp device 3 allows travel only from star 1 to star 4.</li>
+<li>Warp device <var>0</var> allows travel only from star <var>0</var> to star <var>1</var>.</li>
+<li>Warp device <var>1</var> allows travel only from star <var>0</var> to star <var>3</var>.</li>
+<li>Warp device <var>2</var> allows travel only from star <var>2</var> to star <var>1</var>.</li>
+<li>Warp device <var>3</var> allows travel only from star <var>1</var> to star <var>4</var>.</li>
 </ul>
-<p>Under these conditions, it is possible to travel from star 0 to star 4 by using warp devices, so the return value is 1.</p>
-<p>Under the conditions of the choices corresponding to the 4-th function call to <code>query</code>, it is not possible to travel from 0 to star 4 by using warp devices, so the return value is 0.</p>
-<p>The function call to <code>answer</code> represents that you answer that star <var>A</var> is star 0, and star <var>B</var> is star 4.</p>
+<p>Under these conditions, it is possible to travel from star <var>0</var> to star <var>4</var> by using warp devices, so the return value is <var>1</var>.</p>
+<p>Under the conditions of the choices corresponding to the 4-th function call to <code>query</code>, it is not possible to travel from <var>0</var> to star <var>4</var> by using warp devices, so the return value is <var>0</var>.</p>
+<p>The function call to <code>answer</code> represents that you answer that star <var>A</var> is star <var>0</var>, and star <var>B</var> is star <var>4</var>.</p>
 <p>This Sample Input satisfies the constraints of Subtasks <var>3, 4, 5, 6, 7, 8</var>. Among the files which can be obtained from the contest webpage, <code>sample-01-in.txt</code> corresponds to Sample Input 1.</p>
 <p>Also, the function calls in a sample source file of your program contained in the archive file from the contest webpage is the same as these function calls.</p>
 <style>

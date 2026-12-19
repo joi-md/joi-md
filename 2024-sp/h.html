@@ -58,7 +58,7 @@
 <li>The restaurant at town <var>i_2</var> is an ice cream restaurant.</li>
 <li>When we move from town <var>i_0</var> to town <var>i_1</var> then from town <var>i_1</var> to town <var>i_2</var>, both using the shortest routes, we don't pass the same road twice.</li>
 </ul>
-<p>In IOI country, there will be <var>Q</var> events involving change of restaurant type. When the <var>(k + 1)</var>-th event (<var>0 \le k \le Q - 1</var>) happens, two integers <var>X_k</var> and <var>Y_k</var> will be given to you, which holds <var>0 \le X_k \le N - 1</var> and <var>0 \le Y_k \le 2</var>. Then, the type of the restaurant at town <var>X_k</var> is changed to the type represented by integer <var>Y_k</var>. That is, when <var>Y_k = 0, 1, 2</var>, it is changed to juice, omelette, ice cream restaurant, respectively. After each event, you should immediately compute the up-to-date number of good JOI tours and tell the result to Rie.</p>
+<p>In IOI country, there will be <var>Q</var> events involving change of restaurant type. When the <span style="white-space: nowrap;"><var>(k + 1)</var>-th</span> event (<var>0 \le k \le Q - 1</var>) happens, two integers <var>X_k</var> and <var>Y_k</var> will be given to you, which holds <var>0 \le X_k \le N - 1</var> and <var>0 \le Y_k \le 2</var>. Then, the type of the restaurant at town <var>X_k</var> is changed to the type represented by integer <var>Y_k</var>. That is, when <var>Y_k = 0, 1, 2</var>, it is changed to juice, omelette, ice cream restaurant, respectively. After each event, you should immediately compute the up-to-date number of good JOI tours and tell the result to Rie.</p>
 <p>Write a program which, given information of roads and restaurants, computes the number of good JOI tours after each event of change of restaurant type.</p>
 </section>
 </div>
@@ -86,8 +86,8 @@
 <ul>
 <li>With this function call, the information of change of restaurant type is given.</li>
 <li>This function is called <var>Q</var> times.</li>
-<li>In <var>(k + 1)</var>-th call of this function (<var>0 \le k \le Q - 1</var>), the parameter <code>X</code> is the index of town that change of restaurant type happens, that is, <var>X_k</var>.</li>
-<li>In <var>(k + 1)</var>-th call of this function (<var>0 \le k \le Q - 1</var>), the parameter <code>Y</code> represents the new type of restaurant, that is, <var>Y_k</var>. It is guaranteed that new type is different from the old type.</li>
+<li>In <span style="white-space: nowrap;"><var>(k + 1)</var>-th</span> call of this function (<var>0 \le k \le Q - 1</var>), the parameter <code>X</code> is the index of town that change of restaurant type happens, that is, <var>X_k</var>.</li>
+<li>In <span style="white-space: nowrap;"><var>(k + 1)</var>-th</span> call of this function (<var>0 \le k \le Q - 1</var>), the parameter <code>Y</code> represents the new type of restaurant, that is, <var>Y_k</var>. It is guaranteed that new type is different from the old type.</li>
 </ul>
 </li>
 <li>

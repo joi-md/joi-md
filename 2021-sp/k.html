@@ -10,19 +10,19 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>JOI Kingdom is an island surrounded by sea. The land of JOI Kingdom is a grid of square cells consisting of <var>N</var> rows and <var>N</var> columns. The vertical direction is the north-south direction, and the horizontal direction is the west-east direction. The cell in the <var>(r + 1)</var>-th row (<var>0 \le r \le N - 1</var>) from north and the <var>(c + 1)</var>-th column (<var>0 \le c \le N - 1</var>) from west is denoted by the cell <var>(r, c)</var>.</p>
-<p>Anna, the queen of JOI Kingdom, will invite Bruno to a party. She is now choosing the place for the party. She already selected <var>K (= 7)</var> candidate cells of the place for the party. The candidate cells are numbered from 0 through <var>K - 1</var>. The candidate cell <var>i</var> is the cell <var>(R_{i},C_{i})</var>. No candidate cell is adjacent to sea.</p>
+<p>JOI Kingdom is an island surrounded by sea. The land of JOI Kingdom is a grid of square cells consisting of <var>N</var> rows and <var>N</var> columns. The vertical direction is the north-south direction, and the horizontal direction is the west-east direction. The cell in the <span style="white-space: nowrap;"><var>(r + 1)</var>-th</span> row (<var>0 \le r \le N - 1</var>) from north and the <span style="white-space: nowrap;"><var>(c + 1)</var>-th</span> column (<var>0 \le c \le N - 1</var>) from west is denoted by the cell <var>(r, c)</var>.</p>
+<p>Anna, the queen of JOI Kingdom, will invite Bruno to a party. She is now choosing the place for the party. She already selected <var>K (= 7)</var> candidate cells of the place for the party. The candidate cells are numbered from <var>0</var> through <var>K - 1</var>. The candidate cell <var>i</var> is the cell <var>(R_{i},C_{i})</var>. No candidate cell is adjacent to sea.</p>
 <p>The place for the party will be determined on the day of the party.</p>
-<p>On the day before the party, in order to help Bruno arrive at the place for the party without getting lost, Anna will place a flag in every cell. On each flag, Anna will write an integer between 1 and 1 000 000 000, inclusive.</p>
+<p>On the day before the party, in order to help Bruno arrive at the place for the party without getting lost, Anna will place a flag in every cell. On each flag, Anna will write an integer between <var>1</var> and <var>1\,000\,000\,000</var>, inclusive.</p>
 <p>On the day of the party, only the index <var>t</var> (<var>0 \le t \le K - 1</var>) of the candidate cell will be told to Bruno. After that, Bruno will take a helicopter and arrive at a cell which is not adjacent to sea. Then Bruno will start moving to the place for the party.</p>
-<p>Bruno does not know where he is, but he knows the directions of north, south, east, and west. Bruno can only see a flag in his current cell and its <var>8</var> surrounding cells. In other words, when Bruno is at the cell <var>(a, b)</var> (<var>1 \le a \le N - 2</var>, <var>1 \le b \le N - 2</var>), he can only see the flags in the following 9 cells:</p>
+<p>Bruno does not know where he is, but he knows the directions of north, south, east, and west. Bruno can only see a flag in his current cell and its <var>8</var> surrounding cells. In other words, when Bruno is at the cell <var>(a, b)</var> (<var>1 \le a \le N - 2</var>, <var>1 \le b \le N - 2</var>), he can only see the flags in the following <var>9</var> cells:</p>
 <p><var>(a - 1, b - 1)</var>, <var>(a - 1, b)</var>, <var>(a - 1, b + 1)</var>, <var>(a, b - 1)</var>, <var>(a, b)</var>, <var>(a, b + 1)</var>, <var>(a + 1, b - 1)</var>, <var>(a + 1, b)</var>, <var>(a + 1, b + 1)</var></p>
-<p>Bruno can take one of the following 5 actions.</p>
+<p>Bruno can take one of the following <var>5</var> actions.</p>
 <ul>
-<li>Action 0: Bruno moves one cell to the east. Namely, he moves from the cell (<var>a, b</var>) to the cell <var>(a, b + 1)</var>.</li>
-<li>Action 1: Bruno moves one cell to the west. Namely, he moves from the cell (<var>a, b</var>) to the cell <var>(a, b - 1)</var>.</li>
-<li>Action 2: Bruno moves one cell to the south. Namely, he moves from the cell (<var>a, b</var>) to the cell <var>(a + 1, b)</var>.</li>
-<li>Action 3: Bruno moves one cell to the north. Namely, he moves from the cell (<var>a, b</var>) to the cell <var>(a - 1, b)</var>.</li>
+<li>Action 0: Bruno moves one cell to the east. Namely, he moves from the cell <var>(a, b)</var> to the cell <var>(a, b + 1)</var>.</li>
+<li>Action 1: Bruno moves one cell to the west. Namely, he moves from the cell <var>(a, b)</var> to the cell <var>(a, b - 1)</var>.</li>
+<li>Action 2: Bruno moves one cell to the south. Namely, he moves from the cell <var>(a, b)</var> to the cell <var>(a + 1, b)</var>.</li>
+<li>Action 3: Bruno moves one cell to the north. Namely, he moves from the cell <var>(a, b)</var> to the cell <var>(a - 1, b)</var>.</li>
 <li>Action 4: Bruno thinks the party will be held at his current cell, and stays there. He stops moving.</li>
 </ul>
 <p>Since it is forbidden to arrive at the party late, Bruno has to move to the place for the party so that the number of actions is the minimum possible. Thus, by the setting of this task, Bruno will never enter into a cell adjacent to sea.</p>
@@ -64,12 +64,12 @@
 <ul>
 <li>The parameter <code>K</code> is the number of candidate cells <var>K(= 7)</var>.</li>
 <li>
-<p>The parameter <code>value</code> is an array of length 9. It contains the integers written on the flags at Bruno’s current cell and its <var>8</var> surrounding cells. More precisely, if Bruno is currently at the cell <var>(a, b)</var> (<var>1 \le a \le N - 2</var>, <var>1 \le b \le N - 2</var>), the values of <code>value[0]</code>, <code>value[1]</code>, <var>\ldots</var>, <code>value[8]</code> are the integers written on the flags in the cells</p>
+<p>The parameter <code>value</code> is an array of length <var>9</var>. It contains the integers written on the flags at Bruno’s current cell and its <var>8</var> surrounding cells. More precisely, if Bruno is currently at the cell <var>(a, b)</var> (<var>1 \le a \le N - 2</var>, <var>1 \le b \le N - 2</var>), the values of <code>value[0]</code>, <code>value[1]</code>, <var>\ldots</var>, <code>value[8]</code> are the integers written on the flags in the cells</p>
 <p><var>(a - 1, b - 1)</var>, <var>(a - 1, b)</var>, <var>(a - 1, b+1)</var>, <var>(a, b - 1)</var>, <var>(a, b)</var>, <var>(a, b+1)</var>, <var>(a+1, b - 1)</var>, <var>(a+1, b)</var>, <var>(a+1, b+1)</var>,
 respectively.</p>
 </li>
 <li>
-<p>For every <var>t = 0, 1, 2, \ldots, K - 1</var>, the function <code>Bruno</code> should determine Bruno’s next action when the party will be held at the candidate cell <var>t</var>. The return value is an array of length <var>K</var>. The <var>(i + 1)</var>-th element (<var>0 \le i \le K - 1</var>) of the array should be Bruno’s next action for <var>t = i</var>.</p>
+<p>For every <var>t = 0, 1, 2, \ldots, K - 1</var>, the function <code>Bruno</code> should determine Bruno’s next action when the party will be held at the candidate cell <var>t</var>. The return value is an array of length <var>K</var>. The <span style="white-space: nowrap;"><var>(i + 1)</var>-th</span> element (<var>0 \le i \le K - 1</var>) of the array should be Bruno’s next action for <var>t = i</var>.</p>
 </li>
 <li>If the return value is not an array of length <var>K</var>, your program is judged as Wrong Answer [5].</li>
 <li>Every element in the array should be one of <var>0, 1, 2, 3</var>, or <var>4</var>. If this condition is not satisfied, your program is judged as Wrong Answer [6].</li>
@@ -94,16 +94,16 @@ respectively.</p>
 <div class="part">
 <section>
 <h3>Scoring</h3>
-<p>Each test case consists of <var>Q</var> scenarios. The scenarios are numbered from 0 through <var>Q - 1</var>. For each scenario, the following values are fixed. For the range of these values, see Constraints.</p>
+<p>Each test case consists of <var>Q</var> scenarios. The scenarios are numbered from <var>0</var> through <var>Q - 1</var>. For each scenario, the following values are fixed. For the range of these values, see Constraints.</p>
 <ul>
 <li>The vertical and the horizontal size <var>N</var> of JOI Kingdom.</li>
 <li>The number of candidate cells <var>K(= 7)</var>.</li>
-<li>The candidate cells <var>(R_{0},C_{0})</var>, <var>(R_{1},C_{1})</var>, <var>\ldots</var>, <var>(R_{K - 1},C_{K - 1})</var> of the place for the party.</li>
+<li>The candidate cells <var>(R_{0}, C_{0}), (R_{1}, C_{1}), \ldots, (R_{K - 1}, C_{K - 1})</var> of the place for the party.</li>
 <li>Bruno’s current cell <var>(a, b)</var>.</li>
 </ul>
 <p>The function <code>Anna</code> is called for each scenario. For given parameters, Anna should write integers on flags. The function <code>Bruno</code> is also called for each scenario. It should determine Bruno’s next action. The function <code>Anna</code> and the function <code>Bruno</code> are called in the following way.</p>
 <ol>
-<li>For each <var>k = 0, 1, 2, \ldots, Q - 1</var>, in order, the following 2. and 3. are performed, in this order.</li>
+<li>For each <var>k = 0, 1, 2, \ldots, Q - 1</var>, in order, the following <var>2</var>. and <var>3</var>. are performed, in this order.</li>
 <li>The function <code>Anna</code> is called. The parameters for the scenario <var>k</var> are given as in Implementation Details.</li>
 <li>The function <code>Bruno</code> is called. The parameters for the scenario <var>k</var> are given as in Implementation Details.</li>
 </ol>
@@ -128,7 +128,7 @@ respectively.</p>
 <h3>Input for the Sample Grader</h3>
 <p>The sample grader reads the following data from the standard input. Given values are all integers.</p>
 <pre><var>Q</var>
-(Input for scenario 0)
+(Input for scenario <var>0</var>)
 <var>\vdots</var>
 (Input for scenario <var>Q - 1</var>)
 </pre>
@@ -221,7 +221,7 @@ respectively.</p>
 <div class="part">
 <section>
 <h3>Sample Communication</h3>
-<p>Here is a sample input for the sample grader and corresponding function calls. In the following example, the integers written by Anna on the 25 flags are as in the following table.</p>
+<p>Here is a sample input for the sample grader and corresponding function calls. In the following example, the integers written by Anna on the <var>25</var> flags are as in the following table.</p>
 </section>
 </div>
 
@@ -328,11 +328,11 @@ respectively.</p>
 </tbody>
 </table>
 </div>
-<p>In this sample input, <var>(a, b) = (1, 1)</var>. When the party is held at the candidate cell 0, <var>1, 2</var>, or 3, Bruno’s next action should be as follows, and the function <code>Bruno</code> should return the actions accordingly.</p>
+<p>In this sample input, <var>(a, b) = (1, 1)</var>. When the party is held at the candidate cell <var>0</var>, <var>1, 2</var>, or <var>3</var>, Bruno’s next action should be as follows, and the function <code>Bruno</code> should return the actions accordingly.</p>
 <ul>
-<li>If the candidate 0 is chosen, the place of the party will be the cell <var>(1, 1)</var>, and Bruno has to take Action 4.</li>
-<li>If the candidate 1 is chosen, the place of the party will be the cell <var>(1, 2)</var>, and Bruno has to take Action 0.</li>
-<li>If the candidate 2 is chosen, the place of the party will be the cell <var>(2, 1)</var>, and Bruno has to take Action 2.</li>
+<li>If the candidate <var>0</var> is chosen, the place of the party will be the cell <var>(1, 1)</var>, and Bruno has to take Action 4.</li>
+<li>If the candidate <var>1</var> is chosen, the place of the party will be the cell <var>(1, 2)</var>, and Bruno has to take Action 0.</li>
+<li>If the candidate <var>2</var> is chosen, the place of the party will be the cell <var>(2, 1)</var>, and Bruno has to take Action 2.</li>
 <li>If the candidate <var>3</var> is chosen, the place of the party will be the cell <var>(2, 2)</var>, and Bruno has to take either Action 0 or Action 2.</li>
 </ul>
 <p>In this sample communication, the return values are <code>[4,0,2,2,2,0,0]</code>. There can be multiple ways to move to the place for the party with the minimum number of actions. For example, your program is judged as correct as well if the return values are <code>[4,0,2,0,2,0,2]</code>.</p>
@@ -453,7 +453,7 @@ respectively.</p>
 <ul>
 <li>JOI 王国の縦方向および横方向のマス目の個数 <var>N</var>．</li>
 <li>パーティー会場の候補の数 <var>K(= 7)</var>．</li>
-<li>パーティー会場の候補の区画 <var>(R_{0},C_{0})</var>, <var>(R_{1},C_{1})</var>, <var>\ldots</var>, <var>(R_{K - 1},C_{K - 1})</var>．</li>
+<li>パーティー会場の候補の区画 <var>(R_{0}, C_{0}), (R_{1}, C_{1}), \ldots, (R_{K - 1}, C_{K - 1})</var>．</li>
 <li>Bruno が現在いる区画 <var>(a, b)</var>．</li>
 </ul>
 <p>関数 <code>Anna</code> はそれぞれのシナリオに対して実行され，与えられた引数に対して旗に整数を書き込まなければならない．関数 <code>Bruno</code> もまた，それぞれのシナリオに対して実行され，与えられた引数に対して Bruno が取る行動を決定しなければならない．ここで，以下のような手順で関数 <code>Anna</code> と関数 <code>Bruno</code> が呼び出される．</p>

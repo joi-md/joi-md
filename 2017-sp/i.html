@@ -11,7 +11,7 @@
 <section>
 <h3>Problem Statement</h3>
 <p>The JOI island is a sightseeing area. The whole island is designated as a natural park.</p>
-<p>There are <var>N</var> places and several roads in the JOI island. The places are numbered from 0 to <var>N - 1</var>. Every road connects two different places, and we can pass it in both directions. For each place, there are at most <var>7</var> roads connecting it with other places. For each pair of two different places, there is at most one road connecting them. We can travel from every place to any other places if we pass through several roads.</p>
+<p>There are <var>N</var> places and several roads in the JOI island. The places are numbered from <var>0</var> to <var>N - 1</var>. Every road connects two different places, and we can pass it in both directions. For each place, there are at most <var>7</var> roads connecting it with other places. For each pair of two different places, there is at most one road connecting them. We can travel from every place to any other places if we pass through several roads.</p>
 <p>You and your friend IOI-chan will investigate the JOI island. To investigate it efficiently, you need to figure out the structure of the JOI island. The JOI island is dangerous because there are many wild animals. Since IOI-chan has high athletic ability, she will explore the JOI island, and you will specify the structure of the JOI island according to IOI-chan’s reports.</p>
 <p>You will give two places <var>A, B</var> and several possibilities of intermediate places to IOI-chan, and ask whether it is possible to travel from the place <var>A</var> to the place <var>B</var> if we can pass through some of the given intermediate places only. Then, IOI-chan will explore the JOI island, and reports the results to you.</p>
 <p>Since they can not take too much time for investigation, the number of queries should be less than or equal to <var>45\,000</var>.</p>
@@ -60,7 +60,7 @@
     This function is used to ask IOI-chan.</p>
 <ul>
 <li><code>Place</code> is the pointer of an array of possible intermediate places. For each <var>i</var> (<var>0 \le i \le N - 1</var>), <var>\texttt{Place}[i] = 1</var> is we can pass through the place <var>i</var>, and <var>\texttt{Place}[i] = 0</var> is we can not pass through the place <var>i</var>.</li>
-<li>The return value of this function is <var>1</var> if we can travel from the place <code>A</code> to the place <code>B</code> if we can pass through some of the places specified by the array <code>Place[]</code> only. Otherwise, the return value is 0.</li>
+<li>The return value of this function is <var>1</var> if we can travel from the place <code>A</code> to the place <code>B</code> if we can pass through some of the places specified by the array <code>Place[]</code> only. Otherwise, the return value is <var>0</var>.</li>
 </ul>
 <p>The parameters should satisfy the following conditions:</p>
 <ul>
@@ -70,7 +70,7 @@
 <li><var>\texttt{Place}[B] = 1</var>.</li>
 </ul>
 <p>If these conditions are not satisfied, your program is considered as Wrong Answer[4]. However, the behavior of the function is not guaranteed if the length of the array <code>Place[]</code> is not equal to <var>N</var>.
-The function <code>Ask</code> should not be called more than 45 000 times. If it exceeds, your program is considered as Wrong Answer[5].</p>
+The function <code>Ask</code> should not be called more than <var>45\,000</var> times. If it exceeds, your program is considered as Wrong Answer[5].</p>
 </li>
 </ul>
 <p>When the function <code>Detect</code> terminates, if there is a road which is not a parameter of the previous calls to the function <code>Answer</code>, your program is considered as Wrong Answer[6].</p>
@@ -120,7 +120,7 @@ The function <code>Ask</code> should not be called more than 45 000 times. If it
 <li><var>1 \le T \le 5</var>.</li>
 <li><var>2 \le N \le 1\,400</var>.</li>
 <li><var>1 \le M \le 1\,500</var>.</li>
-<li>For each place, there are at most 7 roads connecting it with other places.</li>
+<li>For each place, there are at most <var>7</var> roads connecting it with other places.</li>
 <li>We can travel from every place to any other places if we pass through several roads.</li>
 <li>For each pair of two different places, there is at most one road connecting them.</li>
 </ul>
@@ -130,7 +130,7 @@ The function <code>Ask</code> should not be called more than 45 000 times. If it
 <div class="part">
 <section>
 <h3>Subtask</h3>
-<p>There are 5 subtasks. The score and additional constraints of each subtask are as follows:</p>
+<p>There are <var>5</var> subtasks. The score and additional constraints of each subtask are as follows:</p>
 <h4>Subtask 1 [<var>10</var> points]</h4>
 <ul>
 <li><var>T = 1</var>.</li>
@@ -140,13 +140,13 @@ The function <code>Ask</code> should not be called more than 45 000 times. If it
 <ul>
 <li><var>T = 2</var>.</li>
 <li><var>M = N - 1</var>.</li>
-<li>For the place 0 or <var>N - 1</var>, there is exactly one road connecting it with another place. For every other place, there are exactly 2 roads connecting it with other places.</li>
+<li>For the place <var>0</var> or <var>N - 1</var>, there is exactly one road connecting it with another place. For every other place, there are exactly <var>2</var> roads connecting it with other places.</li>
 </ul>
 <h4>Subtask 3 [<var>27</var> points]</h4>
 <ul>
 <li><var>T = 3</var>.</li>
 <li><var>M = N - 1</var>.</li>
-<li>For every <var>i</var> (<var>1 \le i \le N - 1</var>), we can travel from the place 0 to the place <var>i</var> if we pass through at most 8 other places.</li>
+<li>For every <var>i</var> (<var>1 \le i \le N - 1</var>), we can travel from the place <var>0</var> to the place <var>i</var> if we pass through at most <var>8</var> other places.</li>
 </ul>
 <h4>Subtask 4 [<var>30</var> points]</h4>
 <ul>
@@ -236,8 +236,8 @@ The function <code>Ask</code> should not be called more than 45 000 times. If it
 
 <p>The structure of the JOI island. The circles and numbers denote the places and their numbers. The line segments denote the roads.</p>
 <ul>
-<li>The first call to the function <code>Ask</code> asks whether we can travel from the place 3 to the place 5 if we can pass through the places 2, 3, 4, 5 only. Because it is possible, the function <code>Ask</code> returns 1.</li>
-<li>The second call to the function <code>Ask</code> asks whether we can travel from the place <var>0</var> to the place <var>4</var> if we can pass through the places 0, 2, 4 only. Because it is impossible, the function <code>Ask</code> returns 0.</li>
+<li>The first call to the function <code>Ask</code> asks whether we can travel from the place <var>3</var> to the place <var>5</var> if we can pass through the places <var>2, 3, 4, 5</var> only. Because it is possible, the function <code>Ask</code> returns <var>1</var>.</li>
+<li>The second call to the function <code>Ask</code> asks whether we can travel from the place <var>0</var> to the place <var>4</var> if we can pass through the places <var>0, 2, 4</var> only. Because it is impossible, the function <code>Ask</code> returns <var>0</var>.</li>
 </ul>
 <style>
 .joisc2017-natural-park-en-table { position:relative; max-width:100%;overflow-x:auto;margin:1em 0; }

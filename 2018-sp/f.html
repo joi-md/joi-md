@@ -5,10 +5,10 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>At the opening ceremony of IOI 2018, <var>N</var> contestants marches along a line, which is represented by a number line. All contestants head for the positive direction of the number line. At time 0, the <var>i</var>-th contestant (<var>1 \le i \le N</var>, counted from the front) stands at coordinate <var>-i</var>. In addition, IOI-chan, the flag-bearer, stands at coordinate 0.</p>
+<p>At the opening ceremony of IOI 2018, <var>N</var> contestants marches along a line, which is represented by a number line. All contestants head for the positive direction of the number line. At time <var>0</var>, the <var>i</var>-th contestant (<var>1 \le i \le N</var>, counted from the front) stands at coordinate <var>-i</var>. In addition, IOI-chan, the flag-bearer, stands at coordinate <var>0</var>.</p>
 <p>Each contestant has a value called slowness. The <var>i</var>-th contestant has slowness <var>D_{i}</var>. The contestants keep the following rule:</p>
 <ul>
-<li>If the <var>i</var>-th contestant is at a distance greater than or equal to <var>D_{i} + 1</var> from the person (a contestant or IOI-chan) right in front of him or her, the <var>i</var>-th contestant moves to the position at a distance 1 from that person. Otherwise, the <var>i</var>-th contestant does not move.</li>
+<li>If the <var>i</var>-th contestant is at a distance greater than or equal to <var>D_{i} + 1</var> from the person (a contestant or IOI-chan) right in front of him or her, the <var>i</var>-th contestant moves to the position at a distance <var>1</var> from that person. Otherwise, the <var>i</var>-th contestant does not move.</li>
 </ul>
 <p>IOI-chan moves a distance <var>1</var> in the positive direction on the line per unit time. A contestant moves instantly whenever the condition described above is satisfied.</p>
 <p>You are a reporter to cover the opening ceremony. You had to take photos, but you were fast asleep during the whole ceremony. It couldn’t be helped—you decided to cheat by taking photos of the hall and then drawing pictures of the people on them.</p>
@@ -66,7 +66,7 @@
 <div class="part">
 <section>
 <h3>Subtasks</h3>
-<p>There are 3 subtasks. The score and additional constraints of each subtask are as follows:</p>
+<p>There are <var>3</var> subtasks. The score and additional constraints of each subtask are as follows:</p>
 <h4>Subtask 1 [<var>7</var> points]</h4>
 <ul>
 <li><var>D_{i} = 1</var> (<var>1 \le i \le N</var>)．</li>
@@ -120,12 +120,12 @@
 <p>In the following, interval <var>[L, R]</var> denotes the set of points of coordinate between <var>L</var> and <var>R</var>, inclusive, on the number line.</p>
 <ul>
 <li>At time <var>0</var>, IOI-chan stands at coordinate <var>0</var>. The 1st, 2nd and 3rd contestants stand at coordinates <var>-1, -2</var> and <var>-3</var>, respectively.</li>
-<li>At time 1, IOI-chan moves to coordinate 1. No contestants move; the 1st, 2nd and 3rd contestants stand at coordinates <var>-1, -2</var> and <var>-3</var>, respectively. Since there are no people in interval <var>[2, 4]</var>, output <var>0</var> for the 1st question.</li>
-<li>At time 2, IOI-chan moves to coordinate 2. The distance between IOI-chan and the 1st contestant is now 3, so the 1st contestant moves to coordinate 1. The 1st, 2nd and 3rd contestants stand at coordinates 1, <var>-2</var> and <var>-3</var>, respectively. Since there is only IOI-chan in interval <var>[2, 4]</var>, output 1 for the 2nd question.</li>
-<li>At time 3, IOI-chan moves to coordinate 3. No contestants move; the 1st, 2nd and 3rd contestants stand at coordinates 1, <var>-2</var> and <var>-3</var>, respectively. Since there is only IOI-chan in interval <var>[2, 4]</var>, output 1 for the 3rd question.</li>
-<li>At time 4, IOI-chan moves to coordinate 4. The distance between IOI-chan and the 1st contestant is now 3, so the 1st contestant moves to coordinate 3. The 1st, 2nd and 3rd contestants stand at coordinates 3, <var>-2</var> and <var>-3</var>, respectively. Since there are IOI-chan and the 1st contestant in interval <var>[2, 4]</var>, output 2 for the 4th question.</li>
-<li>At time 5, IOI-chan moves to coordinate 5. No contestants move; the 1st, 2nd and 3rd contestants stand at coordinates 3, <var>-2</var> and <var>-3</var>, respectively. Since there is only the 1st contestant in interval <var>[2, 4]</var>, output 1 for the 5th question.</li>
-<li>At time 6, IOI-chan moves to coordinate 6. The distance between IOI-chan and the 1st contestant is now <var>3</var>, so the 1st contestant moves to coordinate <var>5</var>. Then, the distance between the 1st and 2nd contestants is now <var>7</var>, so the 2nd contestant moves to coordinate <var>4</var>. Furthermore, the distance between the 2st and 3nd contestants is now 7, so the 3nd contestant moves to coordinate 3. The 1st, 2nd and 3rd contestants stand at coordinate 5, 4 and 3, respectively. Since there are the 2nd and 3rd contestants in interval <var>[2, 4]</var>, output 2 for the 6th question.</li>
+<li>At time <var>1</var>, IOI-chan moves to coordinate <var>1</var>. No contestants move; the 1st, 2nd and 3rd contestants stand at coordinates <var>-1, -2</var> and <var>-3</var>, respectively. Since there are no people in interval <var>[2, 4]</var>, output <var>0</var> for the 1st question.</li>
+<li>At time <var>2</var>, IOI-chan moves to coordinate <var>2</var>. The distance between IOI-chan and the 1st contestant is now <var>3</var>, so the 1st contestant moves to coordinate <var>1</var>. The 1st, 2nd and 3rd contestants stand at coordinates <var>1</var>, <var>-2</var> and <var>-3</var>, respectively. Since there is only IOI-chan in interval <var>[2, 4]</var>, output <var>1</var> for the 2nd question.</li>
+<li>At time <var>3</var>, IOI-chan moves to coordinate <var>3</var>. No contestants move; the 1st, 2nd and 3rd contestants stand at coordinates <var>1</var>, <var>-2</var> and <var>-3</var>, respectively. Since there is only IOI-chan in interval <var>[2, 4]</var>, output <var>1</var> for the 3rd question.</li>
+<li>At time <var>4</var>, IOI-chan moves to coordinate <var>4</var>. The distance between IOI-chan and the 1st contestant is now <var>3</var>, so the 1st contestant moves to coordinate <var>3</var>. The 1st, 2nd and 3rd contestants stand at coordinates <var>3</var>, <var>-2</var> and <var>-3</var>, respectively. Since there are IOI-chan and the 1st contestant in interval <var>[2, 4]</var>, output <var>2</var> for the 4th question.</li>
+<li>At time <var>5</var>, IOI-chan moves to coordinate <var>5</var>. No contestants move; the 1st, 2nd and 3rd contestants stand at coordinates <var>3</var>, <var>-2</var> and <var>-3</var>, respectively. Since there is only the 1st contestant in interval <var>[2, 4]</var>, output <var>1</var> for the 5th question.</li>
+<li>At time <var>6</var>, IOI-chan moves to coordinate <var>6</var>. The distance between IOI-chan and the 1st contestant is now <var>3</var>, so the 1st contestant moves to coordinate <var>5</var>. Then, the distance between the 1st and 2nd contestants is now <var>7</var>, so the 2nd contestant moves to coordinate <var>4</var>. Furthermore, the distance between the 2st and 3nd contestants is now <var>7</var>, so the 3nd contestant moves to coordinate <var>3</var>. The 1st, 2nd and 3rd contestants stand at coordinate <var>5, 4</var> and <var>3</var>, respectively. Since there are the 2nd and 3rd contestants in interval <var>[2, 4]</var>, output <var>2</var> for the 6th question.</li>
 </ul>
 </section>
 </div>
@@ -150,7 +150,7 @@
 <pre>2
 0
 </pre>
-<p>This sample input satisfies the constraints for subtask 1.</p>
+<p>This sample input satisfies the constraints for subtask <var>1</var>.</p>
 </section>
 </div>
 

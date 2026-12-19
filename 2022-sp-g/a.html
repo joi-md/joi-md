@@ -5,17 +5,17 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>There are <var>N</var> members in the track club of JOI High School, numbered from <var>1</var> to <var>N</var>. For the member <var>i</var> (<var>1 \le i \le N</var>), the time of the 100 m sprint is <var>A_{i}</var> msec, and the ability of controlling the baton is <var>B_{i}</var>.</p>
-<p>The track club will participate in a national contest for the 300 m relay. Three members will run in the 300 m relay. Each member will run for 100 m. A runner will pass the baton to the next runner. Precisely, if the first runner is the member <var>i</var> (<var>1 \le i \le N</var>), the second runner is the member <var>j</var> (<var>1 \le j \le N</var>), and the third runner is the member <var>k</var> (<var>1 \le k \le N</var>), then the three members will run the relay in the following steps.</p>
+<p>There are <var>N</var> members in the track club of JOI High School, numbered from <var>1</var> to <var>N</var>. For the member <var>i</var> (<var>1 \le i \le N</var>), the time of the <var>100</var> m sprint is <var>A_{i}</var> msec, and the ability of controlling the baton is <var>B_{i}</var>.</p>
+<p>The track club will participate in a national contest for the <var>300</var> m relay. Three members will run in the <var>300</var> m relay. Each member will run for <var>100</var> m. A runner will pass the baton to the next runner. Precisely, if the first runner is the member <var>i</var> (<var>1 \le i \le N</var>), the second runner is the member <var>j</var> (<var>1 \le j \le N</var>), and the third runner is the member <var>k</var> (<var>1 \le k \le N</var>), then the three members will run the relay in the following steps.</p>
 <ol>
-<li>The member <var>i</var> runs for 100 m with a baton. It takes <var>A_{i}</var> msec.</li>
+<li>The member <var>i</var> runs for <var>100</var> m with a baton. It takes <var>A_{i}</var> msec.</li>
 <li>The member <var>i</var> gives a baton to the member <var>j</var>. It takes <var>\max(B_{i}, B_{j})</var> msec.</li>
-<li>The member <var>j</var> runs for 100 m with a baton. It takes <var>A_{j}</var> msec.</li>
+<li>The member <var>j</var> runs for <var>100</var> m with a baton. It takes <var>A_{j}</var> msec.</li>
 <li>The member <var>j</var> gives a baton to the member <var>k</var>. It takes <var>\max(B_{j}, B_{k})</var> msec.</li>
-<li>The member <var>k</var> runs for 100 m with a baton. It takes <var>A_{k}</var> msec.</li>
+<li>The member <var>k</var> runs for <var>100</var> m with a baton. It takes <var>A_{k}</var> msec.</li>
 </ol>
-<p>Therefore, the record for the 300 m relay is <var>A_{i} + \max(B_{i}, B_{j}) + A_{j} + \max(B_{j}, B_{k}) + A_{k}</var> msec. Here <var>\max(x, y)</var> is the largest value of <var>x</var> and <var>y</var>. Since you are the coach of the track club, you want to choose three distinct members for the relay and decide the order of the runners so that the record becomes minimum.</p>
-<p>Write a program which, given information of the <var>N</var> members of the track club, calculates the minimum possible record of the 300 m relay.</p>
+<p>Therefore, the record for the <var>300</var> m relay is <var>A_{i} + \max(B_{i}, B_{j}) + A_{j} + \max(B_{j}, B_{k}) + A_{k}</var> msec. Here <var>\max(x, y)</var> is the largest value of <var>x</var> and <var>y</var>. Since you are the coach of the track club, you want to choose three distinct members for the relay and decide the order of the runners so that the record becomes minimum.</p>
+<p>Write a program which, given information of the <var>N</var> members of the track club, calculates the minimum possible record of the <var>300</var> m relay.</p>
 </section>
 </div>
 
@@ -38,7 +38,7 @@
 <div class="part">
 <section>
 <h3>Output</h3>
-<p>Write one line to the standard output. The output should contain an integer which is the minimum possible record of the 300 m relay counted by msec.</p>
+<p>Write one line to the standard output. The output should contain an integer which is the minimum possible record of the <var>300</var> m relay counted by msec.</p>
 </section>
 </div>
 </div>
@@ -83,8 +83,8 @@
 <h3>Sample Output 1</h3>
 <pre>3320
 </pre>
-<p>If the first runner is the member 4, the second runner is the member 3, and the third runner is the member 2, then the time for the steps <var>1, 2, 3, 4, 5</var> of the relay will be <var>1020, 100, 1050, 70, 1080</var> msec, respectively. Thus, the record for the 300 m relay will be <var>1020 + 100 + 1050 + 70 + 1080 = 3320</var> msec. Since it is the minimum possible record, output 3320.</p>
-<p>This sample input satisfies the constraints of Subtasks <var>1</var>, <var>2</var>, <var>4</var>.</p>
+<p>If the first runner is the member <var>4</var>, the second runner is the member <var>3</var>, and the third runner is the member <var>2</var>, then the time for the steps <var>1, 2, 3, 4, 5</var> of the relay will be <var>1020, 100, 1050, 70, 1080</var> msec, respectively. Thus, the record for the <var>300</var> m relay will be <var>1020 + 100 + 1050 + 70 + 1080 = 3320</var> msec. Since it is the minimum possible record, output <var>3320</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 4</var>.</p>
 </section>
 </div>
 
@@ -106,7 +106,7 @@
 <h3>Sample Output 2</h3>
 <pre>3034
 </pre>
-<p>If the first runner is the member 2, the second runner is the member 5, and the third runner is the member 4, then the time for the steps <var>1</var>, <var>2</var>, <var>3</var>, <var>4</var>, <var>5</var> of the relay will be <var>1000</var>, <var>14</var>, <var>1000</var>, <var>20</var>, <var>1000</var> msec, respectively. Thus, the record for the 300 m relay will be <var>1000 + 14 + 1000 + 20 + 1000 = 3034</var> msec. Since it is the minimum possible record, output 3034.</p>
+<p>If the first runner is the member <var>2</var>, the second runner is the member <var>5</var>, and the third runner is the member <var>4</var>, then the time for the steps <var>1</var>, <var>2</var>, <var>3</var>, <var>4</var>, <var>5</var> of the relay will be <var>1000</var>, <var>14</var>, <var>1000</var>, <var>20</var>, <var>1000</var> msec, respectively. Thus, the record for the <var>300</var> m relay will be <var>1000 + 14 + 1000 + 20 + 1000 = 3034</var> msec. Since it is the minimum possible record, output <var>3034</var>.</p>
 <p>This sample input satisfies the constraints of all the subtasks.</p>
 </section>
 </div>
@@ -133,8 +133,8 @@
 <h3>Sample Output 3</h3>
 <pre>13
 </pre>
-<p>If the first runner is the member 1, the second runner is the member 2, and the third runner is the member 9, then the time for the steps <var>1</var>, <var>2</var>, <var>3</var>, <var>4</var>, <var>5</var> of the relay will be <var>3</var>, <var>1</var>, <var>4</var>, <var>3</var>, <var>2</var> msec, respectively. Thus, the record for the 300 m relay will be <var>3 + 1 + 4 + 3 + 2 = 13</var> msec. Since it is the minimum possible record, output 13.</p>
-<p>This sample input satisfies the constraints of Subtasks <var>1</var>, <var>2</var>, <var>4</var>.</p></section>
+<p>If the first runner is the member <var>1</var>, the second runner is the member <var>2</var>, and the third runner is the member <var>9</var>, then the time for the steps <var>1</var>, <var>2</var>, <var>3</var>, <var>4</var>, <var>5</var> of the relay will be <var>3</var>, <var>1</var>, <var>4</var>, <var>3</var>, <var>2</var> msec, respectively. Thus, the record for the <var>300</var> m relay will be <var>3 + 1 + 4 + 3 + 2 = 13</var> msec. Since it is the minimum possible record, output <var>13</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 4</var>.</p></section>
 </div>
 </span>
 <span class="lang-ja">

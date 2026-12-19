@@ -36,7 +36,7 @@
 <div class="part">
 <section>
 <h3>入力</h3>
-<p>入力の <var>1</var> 行目には，空白を区切りとして <var>2</var> 個の整数 <var>n</var>，<var>m</var> が書かれている．これは，行の数と，一行飛ばしのジャンプの許される回数を表す．<var>n</var>，<var>m</var> はそれぞれ <var>2\leqq n\leqq 150</var>，<var>0\leqq m\leqq \dfrac{(n+1)}2</var> を満たす．</p>
+<p>入力の <var>1</var> 行目には，空白を区切りとして <var>2</var> 個の整数 <var>n, m</var> が書かれている．これは，行の数と，一行飛ばしのジャンプの許される回数を表す．<var>n</var>，<var>m</var> はそれぞれ <var>2\leqq n\leqq 150</var>，<var>0\leqq m\leqq \dfrac{(n+1)}2</var> を満たす．</p>
 <p>続く <var>n</var> 行には，それぞれの行にある石の情報が書かれている．<var>i+1</var> 行目 (<var>1 \leqq i \leqq n</var>) には，<var>1</var> つの整数 <var>k_i</var> (<var>0 \leqq k_i \leqq 10</var>) と，それに続き <var>2 \times k_i</var> 個の整数が空白で区切られ書かれている．これらは，始める岸から数えて <var>i</var> 番目の行にある石の情報を表す．</p>
 <p><var>k_i</var> はその行に存在する石の個数を表し，それに続く <var>2 \times k_i</var> 個の整数については， <var>2 \times j - 1</var> 個目 (<var>1 \leqq j \leqq k_i</var>) の整数 <var>x_{i,j}</var> はその行の <var>j</var> 個目の石の列の番号を，<var>2 \times j</var> 個目の整数 <var>d_{i,j}</var> はその行の <var>j</var> 個目の石の滑りやすさをそれぞれ表す．<var>x_{i,j}，d_{i,j}</var> はそれぞれ <var>1 \leqq x_{i,j} , d_{i,j} \leqq 1000</var> を満たす．</p>
 <p>採点用データのうち，配点の <var>20</var> %分については，<var>n \leqq 6</var> を満たし，配点の別の <var>20</var> %分については，<var>m = 0</var> を満たす．</p>

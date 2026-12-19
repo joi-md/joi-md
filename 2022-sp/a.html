@@ -5,8 +5,8 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>In JOI Kingdom, the security of IOI Jail is strictly controlled. There are <var>N</var> rooms in IOI Jail, numbered from 1 to <var>N</var>. There are <var>N - 1</var> passages connecting rooms. The passage <var>i</var> (<var>1 \le i \le N - 1</var>) connects the room <var>A_{i}</var> and the room <var>B_{i}</var> bidirectionally. It is possible to move from any room to any other room by passing through several passages.</p>
-<p>There are <var>M</var> prisoners in IOI Jail. Each prisoner has a “ID number”, which is an integer between 1 and <var>M</var>, inclusive. The bedroom of the prisoner <var>j</var> (<var>1 \le j \le M</var>) is the room <var>S_{j}</var>, and the workroom of the prisoner <var>j</var> is the room <var>T_{j}</var>. A prisoner may work in the bedroom of another prisoner. However, no two prisoners share the same bedroom, and no two prisoners share the same workroom.</p>
+<p>In JOI Kingdom, the security of IOI Jail is strictly controlled. There are <var>N</var> rooms in IOI Jail, numbered from <var>1</var> to <var>N</var>. There are <var>N - 1</var> passages connecting rooms. The passage <var>i</var> (<var>1 \le i \le N - 1</var>) connects the room <var>A_{i}</var> and the room <var>B_{i}</var> bidirectionally. It is possible to move from any room to any other room by passing through several passages.</p>
+<p>There are <var>M</var> prisoners in IOI Jail. Each prisoner has a “ID number”, which is an integer between <var>1</var> and <var>M</var>, inclusive. The bedroom of the prisoner <var>j</var> (<var>1 \le j \le M</var>) is the room <var>S_{j}</var>, and the workroom of the prisoner <var>j</var> is the room <var>T_{j}</var>. A prisoner may work in the bedroom of another prisoner. However, no two prisoners share the same bedroom, and no two prisoners share the same workroom.</p>
 <p>One morning, the <var>M</var> prisoners have to move from their bed rooms to their work rooms. Mr. APIO is the director of IOI Jail. He will give the following directions to the prisoners to move.</p>
 <ul>
 <li><strong>Direction</strong> Choose a prisoner, and move the chosen prisoner from the current room to another room which is connected with the current room by a passage. In order to avoid communication between prisoners, it is not allowed to move the prisoner to a room where another prisoner stays.</li>
@@ -23,14 +23,14 @@
 <p>A test case consists of <var>Q</var> scenarios, numbered from <var>1</var> to <var>Q</var>. The following values are specified for each scenario. For the range of these values, see Constraints.</p>
 <ul>
 <li>The number of rooms <var>N</var> in IOI Jail.</li>
-<li>Information on the passages in IOI Jail <var>(A_{1}, B_{1})</var>, <var>(A_{2}, B_{2})</var>, <var>\cdots</var>, <var>(A_{N - 1}, B_{N - 1})</var>.</li>
+<li>Information on the passages in IOI Jail <var>(A_{1}, B_{1}), (A_{2}, B_{2}), \cdots, (A_{N - 1}, B_{N - 1})</var>.</li>
 <li>The number of prisoners <var>M</var> in IOI Jail.</li>
 <li>Information on the bedrooms and the workrooms of the prisoners <var>(S_{1}, T_{1}), (S_{2}, T_{2}), \cdots, (S_{M}, T_{M})</var>.</li>
 </ul>
 <p>The format of the input data is as follows. Given values are all integers.</p>
 <pre><var>Q</var>
-(Input for Scenario 1)
-(Input for Scenario 2)
+(Input for Scenario <var>1</var>)
+(Input for Scenario <var>2</var>)
 <var>\vdots</var>
 (Input for Scenario <var>Q</var>)
 </pre>
@@ -77,7 +77,7 @@
 <li><var>T_{1}, T_{2}, \cdots, T_{M}</var> are different from each other.</li>
 <li><var>S_{j} \ne T_{j}</var> (<var>1 \le j \le M</var>).</li>
 <li>It is possible to move from any room to any other room by passing through several passages.</li>
-<li>The sum of <var>N</var> for the <var>Q</var> scenarios is less than or equal to 120 000.</li>
+<li>The sum of <var>N</var> for the <var>Q</var> scenarios is less than or equal to <var>120\,000</var>.</li>
 </ul>
 </section>
 </div>
@@ -129,11 +129,11 @@
 </pre>
 <p>For this sample input, if the director gives the following directions, it is possible to move the prisoners so that every prisoner takes a shortest path.</p>
 <ol>
-<li>Move the prisoner 2 from the room 4 to the room 5.</li>
-<li>Move the prisoner 1 from the room 3 to the room 4.</li>
-<li>Move the prisoner 2 from the room 5 to the room 6.</li>
-<li>Move the prisoner 2 from the room 6 to the room 7.</li>
-<li>Move the prisoner 2 from the room 7 to the room 8.</li>
+<li>Move the prisoner <var>2</var> from the room <var>4</var> to the room <var>5</var>.</li>
+<li>Move the prisoner <var>1</var> from the room <var>3</var> to the room <var>4</var>.</li>
+<li>Move the prisoner <var>2</var> from the room <var>5</var> to the room <var>6</var>.</li>
+<li>Move the prisoner <var>2</var> from the room <var>6</var> to the room <var>7</var>.</li>
+<li>Move the prisoner <var>2</var> from the room <var>7</var> to the room <var>8</var>.</li>
 </ol>
 <p>Therefore, output <code>Yes</code>. The structure of the jail for this sample input is as follows.</p>
 <p>This sample input satisfies the constraints of all the subtasks.</p>
@@ -176,16 +176,16 @@ No
 </pre>
 <p>There are <var>Q = 2</var> scenarios. For Scenario 1, if the director gives the following directions, it is possible to move the prisoners so that every prisoner takes a shortest path.</p>
 <ol>
-<li>Move the prisoner 1 from the room 4 to the room 3.</li>
-<li>Move the prisoner 1 from the room 3 to the room 2.</li>
-<li>Move the prisoner 2 from the room 5 to the room 4.</li>
-<li>Move the prisoner 2 from the room 4 to the room 3.</li>
-<li>Move the prisoner 2 from the room 3 to the room 6.</li>
-<li>Move the prisoner 1 from the room 2 to the room 1.</li>
-<li>Move the prisoner 2 from the room 6 to the room 7.</li>
+<li>Move the prisoner <var>1</var> from the room <var>4</var> to the room <var>3</var>.</li>
+<li>Move the prisoner <var>1</var> from the room <var>3</var> to the room <var>2</var>.</li>
+<li>Move the prisoner <var>2</var> from the room <var>5</var> to the room <var>4</var>.</li>
+<li>Move the prisoner <var>2</var> from the room <var>4</var> to the room <var>3</var>.</li>
+<li>Move the prisoner <var>2</var> from the room <var>3</var> to the room <var>6</var>.</li>
+<li>Move the prisoner <var>1</var> from the room <var>2</var> to the room <var>1</var>.</li>
+<li>Move the prisoner <var>2</var> from the room <var>6</var> to the room <var>7</var>.</li>
 </ol>
 <p>However, for Scenario 2, it is not possible to move the prisoners so that every prisoner takes a shortest path. Therefore, the first line of output should be <code>Yes</code>, and the second line of output should be <code>No</code>.</p>
-<p>This sample input satisfies the constraints of Subtasks <var>3</var>, <var>4</var>, <var>5</var>, <var>6</var>, <var>7</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>3, 4, 5, 6, 7</var>.</p>
 </section>
 </div>
 
@@ -234,7 +234,7 @@ No
 No
 Yes
 </pre>
-<p>This sample input satisfies the constraints of Subtasks <var>1</var>, <var>3</var>, <var>4</var>, <var>5</var>, <var>6</var>, <var>7</var>.</p></section>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 3, 4, 5, 6, 7</var>.</p></section>
 </div>
 </span>
 <span class="lang-ja">
@@ -261,7 +261,7 @@ Yes
 <p><var>1</var> つのテストケースは <var>Q</var> 個のシナリオからなり，シナリオには <var>1</var> から <var>Q</var> までの番号が付けられている．各シナリオに対して，以下の値が定められている．ただし，以下に記された値の範囲については，制約の項を参照せよ．</p>
 <ul>
 <li>IOI 刑務所にある部屋の数 <var>N</var>．</li>
-<li>IOI 刑務所の通路の情報 <var>(A_{1}, B_{1})</var>, <var>(A_{2}, B_{2})</var>, <var>\cdots</var>, <var>(A_{N - 1}, B_{N - 1})</var>．</li>
+<li>IOI 刑務所の通路の情報 <var>(A_{1}, B_{1}), (A_{2}, B_{2}), \cdots, (A_{N - 1}, B_{N - 1})</var>．</li>
 <li>IOI 刑務所に収容されている受刑者の数 <var>M</var>．</li>
 <li>各受刑者の寝室と作業場所の部屋番号 <var>(S_{1}, T_{1}), (S_{2}, T_{2}), \cdots, (S_{M}, T_{M})</var>．</li>
 </ul>

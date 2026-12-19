@@ -6,12 +6,12 @@
 <section>
 <h3>Problem Statement</h3>
 <p>In EGOI Airport, there are <var>N</var> runways, numbered from <var>1</var> to <var>N</var>. In this airport, for an airplane, it takes <var>K</var> minutes to take off, and <var>L</var> minutes to land. During a takeoff or landing of an airplane, a runway is occupied by the airplane for a duration of <var>K</var> or <var>L</var> minutes.</p>
-<p>JOI-kun is working at EGOI Airport. His job is to arrange the schedule of takeoffs and landings for a contiguous time slot of <var>T</var> minutes. The beginning of the time slot is time 0. The time when <var>t</var> minutes passed after the beginning of the time slot is time <var>t</var>. The end of the time slot is time <var>T</var>.</p>
-<p>In the time slot, <var>M</var> airplanes will arrive at EGOI Airport. They are numbered from 1 to <var>M</var>. The (<var>1 \le i \le M</var>) will start landing at time <var>A_{i}</var>. But the runway used by airplane <var>i</var> is not yet fixed. It will be fixed by JOI-kun. The schedule for the takeoffs is not fixed at all. JOI-kun will decide the number of airplanes which will take off, the time of a takeoff of each airplane, and the runway used by it.</p>
+<p>JOI-kun is working at EGOI Airport. His job is to arrange the schedule of takeoffs and landings for a contiguous time slot of <var>T</var> minutes. The beginning of the time slot is time <var>0</var>. The time when <var>t</var> minutes passed after the beginning of the time slot is time <var>t</var>. The end of the time slot is time <var>T</var>.</p>
+<p>In the time slot, <var>M</var> airplanes will arrive at EGOI Airport. They are numbered from <var>1</var> to <var>M</var>. The (<var>1 \le i \le M</var>) will start landing at time <var>A_{i}</var>. But the runway used by airplane <var>i</var> is not yet fixed. It will be fixed by JOI-kun. The schedule for the takeoffs is not fixed at all. JOI-kun will decide the number of airplanes which will take off, the time of a takeoff of each airplane, and the runway used by it.</p>
 <p>In summary, the schedule has to obey the following rules.</p>
 <ul>
 <li>It is not allowed that more than one airplane take off or land at the same time in the same runway. However, it is allowed that an airplane starts taking off or landing, just after another airplane finished taking off or landing in the same runway.</li>
-<li>All takeoffs and landings should be finished in the time slot of <var>T</var> minutes. Namely, it is not allowed for an airplane to start taking off or landing before time 0. It is not allowed for an airplane to finish taking off or landing after time <var>T</var>.</li>
+<li>All takeoffs and landings should be finished in the time slot of <var>T</var> minutes. Namely, it is not allowed for an airplane to start taking off or landing before time <var>0</var>. It is not allowed for an airplane to finish taking off or landing after time <var>T</var>.</li>
 </ul>
 <p>JOI-kun wants to arrange the schedule so that it obeys the above rules, and the number of airplanes which will take off is maximized.</p>
 <p>Write a program which, given the number of runways, the number of airplanes which will land, the length of the time slot, the time required for a takeoff, the time required for a landing, and the time when each airplane will start landing, calculates the maximum possible number of airplanes which will take off from EGOI Airport. If it is not possible to arrange the schedule so that it obeys the rules, your program should report it.</p>
@@ -81,20 +81,20 @@
 <h3>Sample Output 1</h3>
 <pre>5
 </pre>
-<p>For example, if JOI-kun arranges the schedule as follows, 5 airplanes will take off.</p>
+<p>For example, if JOI-kun arranges the schedule as follows, <var>5</var> airplanes will take off.</p>
 <ol>
-<li>At time 0, an airplane will start taking off in the runway 1.</li>
-<li>At time 1, the airplane 2 will start landing in the runway 2.</li>
-<li>At time 4, the airplane 1 will start landing in the runway 2.</li>
-<li>At time 5, the airplane 3 will start landing in the runway 1.</li>
-<li>At time 6, an airplane will start taking off in the runway 2.</li>
-<li>At time 7, an airplane will start taking off in the runway 1.</li>
-<li>At time 9, an airplane will start taking off in the runway 2.</li>
-<li>At time 10, an airplane will start taking off in the runway 1.</li>
-<li>At time 12, the airplane 4 will start landing in the runway 2.</li>
+<li>At time <var>0</var>, an airplane will start taking off in the runway <var>1</var>.</li>
+<li>At time <var>1</var>, the airplane <var>2</var> will start landing in the runway <var>2</var>.</li>
+<li>At time <var>4</var>, the airplane <var>1</var> will start landing in the runway <var>2</var>.</li>
+<li>At time <var>5</var>, the airplane <var>3</var> will start landing in the runway <var>1</var>.</li>
+<li>At time <var>6</var>, an airplane will start taking off in the runway <var>2</var>.</li>
+<li>At time <var>7</var>, an airplane will start taking off in the runway <var>1</var>.</li>
+<li>At time <var>9</var>, an airplane will start taking off in the runway <var>2</var>.</li>
+<li>At time <var>10</var>, an airplane will start taking off in the runway <var>1</var>.</li>
+<li>At time <var>12</var>, the airplane <var>4</var> will start landing in the runway <var>2</var>.</li>
 </ol>
-<p>It is not possible to arrange the schedule so that it obeys the rules and more than <var>5</var> airplanes will take off. Therefore, output 5.</p>
-<p>This sample input satisfies the constraints of Subtasks <var>2</var>, <var>4</var>, <var>5</var>, <var>6</var>.</p>
+<p>It is not possible to arrange the schedule so that it obeys the rules and more than <var>5</var> airplanes will take off. Therefore, output <var>5</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 4, 5, 6</var>.</p>
 </section>
 </div>
 
@@ -113,7 +113,7 @@
 <pre>-1
 </pre>
 <p>It is not possible to arrange the schedule so that it obeys the rules. Therefore, output <code>-1</code>.</p>
-<p>This sample input satisfies the constraints of Subtasks <var>2</var>, <var>4</var>, <var>5</var>, <var>6</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 4, 5, 6</var>.</p>
 </section>
 </div>
 
@@ -131,7 +131,7 @@
 <h3>Sample Output 3</h3>
 <pre>7
 </pre>
-<p>This sample input satisfies the constraints of Subtasks <var>1</var>, <var>5</var>, <var>6</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 5, 6</var>.</p>
 </section>
 </div>
 
@@ -149,7 +149,7 @@
 <h3>Sample Output 4</h3>
 <pre>5
 </pre>
-<p>This sample input satisfies the constraints of Subtasks <var>2</var>, <var>3</var>, <var>4</var>, <var>5</var>, <var>6</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3, 4, 5, 6</var>.</p>
 </section>
 </div>
 
@@ -167,7 +167,7 @@
 <h3>Sample Output 5</h3>
 <pre>21
 </pre>
-<p>This sample input satisfies the constraints of Subtasks <var>5</var>, <var>6</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>5, 6</var>.</p>
 </section>
 </div>
 
@@ -185,7 +185,7 @@
 <h3>Sample Output 6</h3>
 <pre>170
 </pre>
-<p>This sample input satisfies the constraints of Subtasks <var>5</var>, <var>6</var>.</p></section>
+<p>This sample input satisfies the constraints of Subtasks <var>5, 6</var>.</p></section>
 </div>
 </span>
 <span class="lang-ja">

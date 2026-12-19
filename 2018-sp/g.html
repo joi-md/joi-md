@@ -10,7 +10,7 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>Alice is living in JOI Kingdom. She will invite Bob, who is living in Republic of IOI. Before she invites him, she is planning to send the airline route map of JOI Kingdom to him. JOI Kingdom is an island country consisting of <var>N</var> islands, numbered from 0 to <var>N - 1</var>. There are <var>M</var> airline routes in JOI Kingdom. For each <var>i</var> (<var>0 \le i \le M - 1</var>), the <var>(i + 1)</var>-th airline route connects the island <var>A_{i}</var> and the island <var>B_{i}</var>, in both directions. No two airline routes connect the same two islands. She must use a special telegraph machine operated by JOI Kingdom. She can send an undirected graph using the telegraph machine. However, when she uses it, the numbers of the vertices and the number of the edges will be shuffled randomly.</p>
+<p>Alice is living in JOI Kingdom. She will invite Bob, who is living in Republic of IOI. Before she invites him, she is planning to send the airline route map of JOI Kingdom to him. JOI Kingdom is an island country consisting of <var>N</var> islands, numbered from <var>0</var> to <var>N - 1</var>. There are <var>M</var> airline routes in JOI Kingdom. For each <var>i</var> (<var>0 \le i \le M - 1</var>), the <span style="white-space: nowrap;"><var>(i + 1)</var>-th</span> airline route connects the island <var>A_{i}</var> and the island <var>B_{i}</var>, in both directions. No two airline routes connect the same two islands. She must use a special telegraph machine operated by JOI Kingdom. She can send an undirected graph using the telegraph machine. However, when she uses it, the numbers of the vertices and the number of the edges will be shuffled randomly.</p>
 <p>Precisely, the information will be sent as follows. Let <var>G</var> be the graph sent by Alice. (Let <var>V</var> be the number of vertices of <var>G</var>, and <var>U</var> the number of edges of <var>G</var>.)</p>
 <ul>
 <li>Alice specifies the number of edges <var>V</var> of <var>G</var>, and the number of edges <var>U</var> of <var>G</var>. Then, she puts each of numbers <var>0</var>, <var>1</var>, <var>\ldots</var>, <var>V - 1</var> to each vertex, and each of numbers <var>0</var>, <var>1</var>, <var>\ldots</var>, <var>U - 1</var> to each edge.</li>
@@ -20,7 +20,7 @@
 <li>The following data are sent to Bob: the values of <var>V</var> and <var>U</var>, and the latest values of the parameters <var>C_{0},C_{1}, \ldots,C_{U - 1}</var> and <var>D_{0}, D_{1}, \ldots, D_{U - 1}</var>.</li>
 </ul>
 <p>Note that only a simple graph can be sent using this telegraph machine. Here, a simple graph means a graph without multiple edges and self-loops.</p>
-<p>In other words, she can send a graph satisfying the following conditions: <var>(C_{i}, D_{i}) \ne (C_{j}, D_{j})</var> and <var>(C_{i}, D_{i}) \ne</var> <var>(D_{j},C_{j})</var> are satisfied for every <var>i, j</var> (<var>0 \le i &lt; j \le U - 1</var>), and <var>C_{i} \ne D_{i}</var> is satisfied for every <var>i</var> (<var>0 \le i \le U - 1</var>).</p>
+<p>In other words, she can send a graph satisfying the following conditions: <var>(C_{i}, D_{i}) \ne (C_{j}, D_{j})</var> and <var>(C_{i}, D_{i}) \ne (D_{j}, C_{j})</var> are satisfied for every <var>i, j</var> (<var>0 \le i &lt; j \le U - 1</var>), and <var>C_{i} \ne D_{i}</var> is satisfied for every <var>i</var> (<var>0 \le i \le U - 1</var>).</p>
 <p>Alice wants to send the airline route map of JOI Kingdom to Bob using a graph with minimum number of vertices.</p>
 </section>
 </div>
@@ -53,7 +53,7 @@
 <ul>
 <li><code>void InitG( int V, int U )</code>
     This function specifies the number of vertices of <var>G</var> and the number of edges of <var>G</var>.<ul>
-<li>The parameter <code>V</code> is the number of vertices of <var>G</var>. The parameter <code>V</code> should be an integer between 1 and 1500, inclusive. If the call to this function has parameters outside this range, your program is considered as Wrong Answer [1].</li>
+<li>The parameter <code>V</code> is the number of vertices of <var>G</var>. The parameter <code>V</code> should be an integer between <var>1</var> and <var>1500</var>, inclusive. If the call to this function has parameters outside this range, your program is considered as Wrong Answer [1].</li>
 <li>The parameter <code>U</code> is the number of edges of <var>G</var>. The parameter <code>U</code> should be an integer between <var>0</var> and <var>V(V - 1)/2</var>, inclusive. If the call to this function has parameters outside this range, your program is considered as Wrong Answer [2].</li>
 </ul>
 </li>
@@ -61,8 +61,8 @@
 <p><code>void MakeG( int pos, int C, int D )</code>
     This function specifies the edges of <var>G</var>.</p>
 <ul>
-<li>The parameter <code>pos</code> is the number of the edge specified by the call. The parameter <code>pos</code> should be an integer between 0 and <var>U - 1</var>, inclusive. If the call to this function has parameters outside this range, your program is considered as Wrong Answer [3]. This function should not be called more than once with the same parameter <code>pos</code>. If this function is called more than once with the same parameter, your program is considered as Wrong Answer [4].</li>
-<li>The parameters <code>C</code> and <code>D</code> are the vertices of the edge <code>pos</code> of the graph <var>G</var>. <code>C</code> and <code>D</code> should be integers between 0 and <var>V - 1</var>, inclusive. Also, <var>\texttt{C} \ne \texttt{D}</var> should be satisfied. If <code>C</code> or <code>D</code> does not satisfy these conditions, your program is considered as Wrong Answer [5].</li>
+<li>The parameter <code>pos</code> is the number of the edge specified by the call. The parameter <code>pos</code> should be an integer between <var>0</var> and <var>U - 1</var>, inclusive. If the call to this function has parameters outside this range, your program is considered as Wrong Answer [3]. This function should not be called more than once with the same parameter <code>pos</code>. If this function is called more than once with the same parameter, your program is considered as Wrong Answer [4].</li>
+<li>The parameters <code>C</code> and <code>D</code> are the vertices of the edge <code>pos</code> of the graph <var>G</var>. <code>C</code> and <code>D</code> should be integers between <var>0</var> and <var>V - 1</var>, inclusive. Also, <var>\texttt{C} \ne \texttt{D}</var> should be satisfied. If <code>C</code> or <code>D</code> does not satisfy these conditions, your program is considered as Wrong Answer [5].</li>
 </ul>
 <p>Here, <var>U</var> and <var>V</var> are the integers specified by <code>InitG</code>.</p>
 </li>
@@ -91,7 +91,7 @@
 </li>
 <li><code>void MakeMap( int A, int B )</code>
     This function specifies the number of airline routes in JOI Kingdom.<ul>
-<li>The parameters <code>A</code> and <code>B</code> mean there is an airline route connecting the island <code>A</code> and the island <code>B</code>. <code>A</code> and <code>B</code> are integers between 0 and <var>N - 1</var>, inclusive. Also, <var>\texttt{A} \ne \texttt{B}</var> should be satisfied. If <code>A</code> or <code>B</code> does not satisfy these conditions, your program is considered as Wrong Answer <var>[12]</var>. If there does not exist an airline route connecting the island <code>A</code> and the island <code>B</code> in JOI Kingdom, your program is considered as Wrong Answer [13]. The airline route described by a call to this function should be different from the airline routes of previous calls. When <code>MakeMap( A, B )</code> is called, if either <code>MakeMap( A, B )</code> or <code>MakeMap( B, A )</code> was already called before, your program is considered as Wrong Answer [14].
+<li>The parameters <code>A</code> and <code>B</code> mean there is an airline route connecting the island <code>A</code> and the island <code>B</code>. <code>A</code> and <code>B</code> are integers between <var>0</var> and <var>N - 1</var>, inclusive. Also, <var>\texttt{A} \ne \texttt{B}</var> should be satisfied. If <code>A</code> or <code>B</code> does not satisfy these conditions, your program is considered as Wrong Answer <var>[12]</var>. If there does not exist an airline route connecting the island <code>A</code> and the island <code>B</code> in JOI Kingdom, your program is considered as Wrong Answer [13]. The airline route described by a call to this function should be different from the airline routes of previous calls. When <code>MakeMap( A, B )</code> is called, if either <code>MakeMap( A, B )</code> or <code>MakeMap( B, A )</code> was already called before, your program is considered as Wrong Answer [14].
 Here, <var>N</var> is the integer value specified by <code>InitMap</code>.</li>
 </ul>
 </li>
@@ -155,7 +155,7 @@ Here, <var>N</var> is the integer value specified by <code>InitMap</code>.</li>
 <div class="part">
 <section>
 <h3>Subtask</h3>
-<p>There are 3 subtasks. The score and additional constraints of each subtask are as follows:</p>
+<p>There are <var>3</var> subtasks. The score and additional constraints of each subtask are as follows:</p>
 <h4>Subtask 1 [<var>22</var> points]</h4>
 <ul>
 <li><var>N \le 10</var>.</li>
@@ -173,8 +173,8 @@ Here, <var>N</var> is the integer value specified by <code>InitMap</code>.</li>
 <section>
 <h3>Grading</h3>
 <ul>
-<li>In Subtask 1 or Subtask 2, if your program solves all of the test cases, you get full score.</li>
-<li>In Subtask 3, if your program solves all of the test cases, your score is calculated as follows. Let <var>\mathrm{MaxDiff}</var> be the maximum of the difference <var>V - N</var>.<ul>
+<li>In Subtask <var>1</var> or Subtask <var>2</var>, if your program solves all of the test cases, you get full score.</li>
+<li>In Subtask <var>3</var>, if your program solves all of the test cases, your score is calculated as follows. Let <var>\mathrm{MaxDiff}</var> be the maximum of the difference <var>V - N</var>.<ul>
 <li>When <var>101\le\mathrm{MaxDiff}</var>, your score is <var>0</var>.</li>
 <li>When <var>21\le\mathrm{MaxDiff}\le100</var>, your score is <var>13+\left[\dfrac{100 - \mathrm{MaxDiff}}{4}\right]</var>. Here, <var>[x]</var> is the largest integer not exceeding <var>x</var>.</li>
 <li>When <var>13\le\mathrm{MaxDiff}\le20</var>, your score is <var>33+(20 - \mathrm{MaxDiff})\times3</var>.</li>

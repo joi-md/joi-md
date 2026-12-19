@@ -5,7 +5,7 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>There are <var>N</var> cities in JOI Country. The cities are numbered from 1 to <var>N</var>. There are <var>N - 1</var> roads, numbered from 1 to <var>N - 1</var>. The road <var>i</var> (<var>1 \le i \le N - 1</var>) contains two lanes: a lane from the city <var>A_{i}</var> toward the city <var>B_{i}</var> and a lane from the city <var>B_{i}</var> toward the city <var>A_{i}</var>. Thus, the all roads are bidirectional. It is possible to travel between any pair of cities by using roads.</p>
+<p>There are <var>N</var> cities in JOI Country. The cities are numbered from <var>1</var> to <var>N</var>. There are <var>N - 1</var> roads, numbered from <var>1</var> to <var>N - 1</var>. The road <var>i</var> (<var>1 \le i \le N - 1</var>) contains two lanes: a lane from the city <var>A_{i}</var> toward the city <var>B_{i}</var> and a lane from the city <var>B_{i}</var> toward the city <var>A_{i}</var>. Thus, the all roads are bidirectional. It is possible to travel between any pair of cities by using roads.</p>
 <p>Currently, all lanes of all roads are not paved. For each lane of each road, we know the cost to pave the lane. Of the road <var>i</var> (<var>1 \le i \le N - 1</var>), the cost to pave the lane from the city <var>A_{i}</var> toward the city <var>B_{i}</var> is <var>C_{i}</var> and the cost to pave the lane from the city <var>B_{i}</var> toward the city <var>A_{i}</var> is <var>D_{i}</var>.</p>
 <p>Mr. K, the Prime Minister of JOI Country, can choose some cities and designate them as resort cities. When he designates the city <var>x</var> (<var>1 \le x \le N</var>) as a resort city, the following event will occur to each road <var>i</var> (<var>1 \le i \le N - 1</var>):</p>
 <blockquote>
@@ -101,8 +101,8 @@
 <pre>9
 1
 </pre>
-<p>Consider the plan 1: Mr. K will designate exactly 1 city as a resort city. If he designates the city 1 as a resort city, the lane from the city 2 toward the city 1 of the road 1, the lane from the city 3 toward the city 1 of the road 2, and the lane from the city 4 toward the city 1 of the road 3 will be paved. Hence, the following lanes will be left unpaved: the lane from the city 1 toward the city 2 of the road 1, the lane from the city 1 toward the city 3 of the road 2, and the lane from the city 1 toward the city 4 of the road 3. The total cost of paving these lanes is <var>1 + 3 + 5 = 9</var>. There is no way to designate a city so that the total cost is less than 9. Thus, the answer is 9.</p>
-<p>Consider the plan 2: Mr. K will designate exactly 2 cities as resort cities. If he designates the city 3 and the city <var>4</var> as resort cities, the lane from the city <var>1</var> toward the city <var>2</var> of the road <var>1</var> will be the only lane to be left unpaved. The cost to pave this lane is 1. There is no way to designate 2 cities so that the total cost is less than <var>1</var>. Thus, the answer is 1.</p>
+<p>Consider the plan 1: Mr. K will designate exactly <var>1</var> city as a resort city. If he designates the city <var>1</var> as a resort city, the lane from the city <var>2</var> toward the city <var>1</var> of the road <var>1</var>, the lane from the city <var>3</var> toward the city <var>1</var> of the road <var>2</var>, and the lane from the city <var>4</var> toward the city <var>1</var> of the road <var>3</var> will be paved. Hence, the following lanes will be left unpaved: the lane from the city <var>1</var> toward the city <var>2</var> of the road <var>1</var>, the lane from the city <var>1</var> toward the city <var>3</var> of the road <var>2</var>, and the lane from the city <var>1</var> toward the city <var>4</var> of the road <var>3</var>. The total cost of paving these lanes is <var>1 + 3 + 5 = 9</var>. There is no way to designate a city so that the total cost is less than <var>9</var>. Thus, the answer is <var>9</var>.</p>
+<p>Consider the plan 2: Mr. K will designate exactly <var>2</var> cities as resort cities. If he designates the city <var>3</var> and the city <var>4</var> as resort cities, the lane from the city <var>1</var> toward the city <var>2</var> of the road <var>1</var> will be the only lane to be left unpaved. The cost to pave this lane is <var>1</var>. There is no way to designate <var>2</var> cities so that the total cost is less than <var>1</var>. Thus, the answer is <var>1</var>.</p>
 </section>
 </div>
 
@@ -125,7 +125,7 @@
 <h3>Sample Output 2</h3>
 <pre>36
 </pre>
-<p>This sample input satisfies the constraints for Subtask 2.</p>
+<p>This sample input satisfies the constraints for Subtask <var>2</var>.</p>
 </section>
 </div>
 
@@ -149,7 +149,7 @@
 <h3>Sample Output 3</h3>
 <pre>14
 </pre>
-<p>This sample input satisfies the constraints for Subtask 3.</p>
+<p>This sample input satisfies the constraints for Subtask <var>3</var>.</p>
 </section>
 </div>
 

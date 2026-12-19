@@ -19,7 +19,7 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>There are <var>N</var> islands where beavers live, numbered from <var>0</var> through <var>N - 1</var>. These islands are connected by <var>N - 1</var> bidirectional bridges. It is possible to travel between any islands using some bridges. For each island, there are at most 18 bridges directly connected to it. Each island is inhabited by a beaver.</p>
+<p>There are <var>N</var> islands where beavers live, numbered from <var>0</var> through <var>N - 1</var>. These islands are connected by <var>N - 1</var> bidirectional bridges. It is possible to travel between any islands using some bridges. For each island, there are at most <var>18</var> bridges directly connected to it. Each island is inhabited by a beaver.</p>
 <p>Sometimes, some beavers gather at an island to hold a meeting. When exactly three beavers meet, they gather at the following island:</p>
 <blockquote>
 <p>The island which minimizes the total number of bridges the three beavers travel through when gathering (such island uniquely exists).</p>
@@ -52,7 +52,7 @@
 <li><code>int Query(int u, int v, int w)</code>
     This function returns, for the indices of three islands you specify, the index of the island where the beavers living there gather for a meeting.<ul>
 <li>You specify the indices <var>u, v</var> and <var>w</var> of the three islands via parameters <code>u</code>, <code>v</code> and <code>w</code>, respectively. These must satisfy <var>0 \le u \le N - 1</var>, <var>0 \le v \le N - 1</var>, <var>0 \le w \le N - 1</var>, <var>u \ne v</var>, <var>u \ne w</var> and <var>v \ne w</var>. Otherwise, your program is considered as Wrong Answer [1].</li>
-<li>The function <code>Query</code> must not be called more than 100 000 times. Otherwise, your program is considered as Wrong Answer [2].</li>
+<li>The function <code>Query</code> must not be called more than <var>100\,000</var> times. Otherwise, your program is considered as Wrong Answer [2].</li>
 </ul>
 </li>
 <li><code>void Bridge(int u, int v)</code>
@@ -125,7 +125,7 @@
 <li><var>3 \le N \le 2\,000</var>.</li>
 <li><var>0 \le A_{i} &lt; B_{i} \le N - 1</var> (<var>0 \le i \le N - 2</var>).</li>
 <li>It is possible to travel between any islands using some bridges.</li>
-<li>For each island, there are at most 18 bridges directly connected to it.</li>
+<li>For each island, there are at most <var>18</var> bridges directly connected to it.</li>
 </ul>
 </section>
 </div>
@@ -142,8 +142,8 @@
 <!-- -->
 
 <ul>
-<li>For Subtasks 1, 2 and 3, if your program is correct for all test cases in a subtask, you are given the full score.</li>
-<li>For Subtask 4, if your program is correct for all test cases, your score will be the following, where <var>X</var> is the maximum number of calls to the function <code>Query</code> for a test case.<ul>
+<li>For Subtasks <var>1, 2, 3</var>, if your program is correct for all test cases in a subtask, you are given the full score.</li>
+<li>For Subtask <var>4</var>, if your program is correct for all test cases, your score will be the following, where <var>X</var> is the maximum number of calls to the function <code>Query</code> for a test case.<ul>
 <li><var>49</var> points if <var>40\,000 &lt; X \le 100\,000</var>, and</li>
 <li><var>71</var> points if <var>X \le 40\,000</var>.</li>
 </ul>

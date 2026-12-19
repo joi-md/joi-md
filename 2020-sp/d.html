@@ -46,7 +46,7 @@ End
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>In JOI Zoo, there are <var>2N</var> chameleons, numbered from 1 to <var>2N</var>. Among them, <var>N</var> chameleons have sex X. The remaining <var>N</var> chameleons have sex Y.</p>
+<p>In JOI Zoo, there are <var>2N</var> chameleons, numbered from <var>1</var> to <var>2N</var>. Among them, <var>N</var> chameleons have sex X. The remaining <var>N</var> chameleons have sex Y.</p>
 <p>Each chameleon has its original color. The following are known about the original colors.</p>
 <ul>
 <li>The original colors of the <var>N</var> chameleons of sex X are distinct.</li>
@@ -64,8 +64,8 @@ End
 <li>If <var>t</var> does not attend the meeting, the skin color of <var>s</var> is the original color of <var>s</var>.</li>
 </ul>
 <p>The skin color of a chameleon may change for different meetings. For each meeting you organize, you can count the number of kinds of skin colors of the chameleons attending the meeting.</p>
-<p>By organizing meetings at most 20 000 times, you want to determine all pairs of chameleons with the same original color.</p>
-<p>Write a program which, given the number of chameleons, determines all pairs of chameleons with the same original color by organizing meetings at most 20 000 times.</p>
+<p>By organizing meetings at most <var>20\,000</var> times, you want to determine all pairs of chameleons with the same original color.</p>
+<p>Write a program which, given the number of chameleons, determines all pairs of chameleons with the same original color by organizing meetings at most <var>20\,000</var> times.</p>
 </section>
 </div>
 
@@ -87,7 +87,7 @@ End
     You organize a meeting of chameleons by calling this function.<ul>
 <li>The parameter <code>p</code> is the list of chameleons attending the meeting.</li>
 <li>The return value is the number of kinds of skin colors of the chameleons attending the meeting.</li>
-<li>Each element of the parameter <code>p</code> should be an integer greater between 1 and <var>2N</var>, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [1].</li>
+<li>Each element of the parameter <code>p</code> should be an integer greater between <var>1</var> and <var>2N</var>, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [1].</li>
 <li>The elements of the parameter <code>p</code> should be distinct. If this condition is not satisfied, your program is judged as Wrong Answer [2].</li>
 <li>Your program should not call the function <code>Query</code> more than <var>20\,000</var> times. If this condition is not satisfied, your program is judged as Wrong Answer [3].</li>
 </ul>
@@ -136,8 +136,8 @@ End
 <var>C_{1}</var> <var>\cdots</var> <var>C_{2N}</var>
 <var>L_{1}</var> <var>\cdots</var> <var>L_{2N}</var>
 </pre>
-<p><var>Y_{i}</var> (<var>1 \le i \le 2N</var>) is the sex of the chameleon <var>i</var>, which is 0 or 1. It is 0 if the sex is <var>X</var>, and 1 if the sex is <var>Y</var>.</p>
-<p><var>C_{i}</var> (<var>1 \le i \le 2N</var>) is the original color of the chameleon <var>i</var>, which is an integer greater than or equal to 1 and less than or equal to <var>N</var>.</p>
+<p><var>Y_{i}</var> (<var>1 \le i \le 2N</var>) is the sex of the chameleon <var>i</var>, which is <var>0</var> or <var>1</var>. It is <var>0</var> if the sex is <var>X</var>, and <var>1</var> if the sex is <var>Y</var>.</p>
+<p><var>C_{i}</var> (<var>1 \le i \le 2N</var>) is the original color of the chameleon <var>i</var>, which is an integer greater than or equal to <var>1</var> and less than or equal to <var>N</var>.</p>
 <p><var>L_{i}</var> (<var>1 \le i \le 2N</var>) is the number of the chameleon which the chameleon <var>i</var> loves.</p>
 </section>
 </div>
@@ -264,7 +264,7 @@ End
 </tbody>
 </table>
 </div>
-<p>Among the files you can download from the contest site, <code>sample-02.txt</code> satisfies the constraints for Subtask 1, and <code>sample-03.txt</code> satisfies the constraints for Subtask 4.</p>
+<p>Among the files you can download from the contest site, <code>sample-02.txt</code> satisfies the constraints for Subtask <var>1</var>, and <code>sample-03.txt</code> satisfies the constraints for Subtask <var>4</var>.</p>
 <style>
 .joisc2020-chameleon-en-table { position:relative;max-width:100%;overflow-x:auto;margin:1em 0; }
 .joisc2020-chameleon-en-table table { display:table;width:auto;max-width:none;overflow:visible;border-collapse:collapse;margin:0; }

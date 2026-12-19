@@ -6,7 +6,7 @@
 <section>
 <h3>Problem Statement</h3>
 <p>JOI Town is an industrial area which had flourished some time ago. In order to transport products, many stations and railway tracks were constructed. Though it declined, there remain the stations and the railway tracks which are not used any more.</p>
-<p>There are <var>N</var> stations in JOI Town, numbered from 1 to <var>N</var>. There remain <var>M</var> railway tracks. The <var>i</var>-th railway track (<var>1 \le i \le M</var>) connects the station <var>A_{i}</var> and the station <var>B_{i}</var> bidirectionally. The width of the <var>i</var>-th railway track is <var>W_{i}</var>. It is possible to travel from any station to any other station using railway tracks.</p>
+<p>There are <var>N</var> stations in JOI Town, numbered from <var>1</var> to <var>N</var>. There remain <var>M</var> railway tracks. The <var>i</var>-th railway track (<var>1 \le i \le M</var>) connects the station <var>A_{i}</var> and the station <var>B_{i}</var> bidirectionally. The width of the <var>i</var>-th railway track is <var>W_{i}</var>. It is possible to travel from any station to any other station using railway tracks.</p>
 <p>You are the mayor of JOI Town. You are planning to attract a railroad company using the remaining stations and railway tracks, and revive the JOI Town as the town of railway. Then, <var>Q</var> railroad companies applied for this revival project. However, the width of the railway track for trains varies for different companies. It turns out that they need to reconstruct the railway tracks so that the width of the railway tracks of JOI Town matches the width of the railway tracks for the trains of a company.</p>
 <p>The width of the railway tracks for the trains of the railroad company <var>j</var> (<var>1 \le j \le Q</var>) is <var>X_{j}</var>. To attract the railroad company <var>j</var>, it is required that the following condition is satisfied.</p>
 <ul>
@@ -14,7 +14,7 @@
 </ul>
 <p>In order to satisfy the above condition, you can reconstruct the railway tracks as many times as needed.</p>
 <ul>
-<li><strong>Reconstruction</strong> You choose a railway track. Then you reconstruct the chosen track so that its width will be increased or decreased by 1. The cost is 1. However, if the width of a railway track is 1, it is impossible to decrease the width further.</li>
+<li><strong>Reconstruction</strong> You choose a railway track. Then you reconstruct the chosen track so that its width will be increased or decreased by <var>1</var>. The cost is <var>1</var>. However, if the width of a railway track is <var>1</var>, it is impossible to decrease the width further.</li>
 </ul>
 <p>In order to decide on the company to be attracted, you want to estimate the minimum cost to attract each railroad company.</p>
 <p>White a program which, given information on the stations, the railway tracks, and the railroad companies, calculates the minimum cost to attract each railroad company.</p>
@@ -116,14 +116,14 @@
 9
 21
 </pre>
-<p>For example, to attract the railroad company 1, it will cost 8 if you reconstruct the railway tracks as follows.</p>
+<p>For example, to attract the railroad company <var>1</var>, it will cost <var>8</var> if you reconstruct the railway tracks as follows.</p>
 <ol>
-<li>Decrease the width of the 6-th railway track by 4. The cost is 4.</li>
-<li>Decrease the width of the 9-th railway track by 3. The cost is 3.</li>
-<li>Increase the width of the 10-th railway track by 1. The cost is 1.</li>
+<li>Decrease the width of the 6-th railway track by <var>4</var>. The cost is <var>4</var>.</li>
+<li>Decrease the width of the 9-th railway track by <var>3</var>. The cost is <var>3</var>.</li>
+<li>Increase the width of the 10-th railway track by <var>1</var>. The cost is <var>1</var>.</li>
 </ol>
-<p>It is impossible to attract the railroad company 1 at cost less than 8. Therefore, output 8 in the first line.</p>
-<p>This sample input satisfies the constraints of Subtasks <var>1</var>, <var>2</var>, <var>4</var>, <var>5</var>, <var>6</var>.</p>
+<p>It is impossible to attract the railroad company <var>1</var> at cost less than <var>8</var>. Therefore, output <var>8</var> in the first line.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 4, 5, 6</var>.</p>
 </section>
 </div>
 
@@ -209,7 +209,7 @@
 1733953031
 1738749711
 </pre>
-<p>This sample input satisfies the constraints of Subtasks <var>2</var>, <var>4</var>, <var>5</var>, <var>6</var>.</p></section>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 4, 5, 6</var>.</p></section>
 </div>
 </span>
 <span class="lang-ja">

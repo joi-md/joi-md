@@ -6,16 +6,16 @@
 <section>
 <h3>Problem Statement</h3>
 <p>JOI-kun has years of experience of growing vegetables in his home vegetable garden. Now he is planning to manage IOI Farm.</p>
-<p>IOI Farm consists of <var>N</var> lands, numbered from 1 to <var>N</var>. There are <var>N - 1</var> roads connecting with lands, numbered from 1 to <var>N - 1</var>. The road <var>i</var> (<var>1 \le i \le N - 1</var>) connects the land <var>A_{i}</var> and the land <var>B_{i}</var> bidirectionally. It is possible to move from any land to any other land by passing through roads. There is a sprinkler in every land of IOI Farm. Using a sprinkler, we can spray water on surrounding lands.</p>
+<p>IOI Farm consists of <var>N</var> lands, numbered from <var>1</var> to <var>N</var>. There are <var>N - 1</var> roads connecting with lands, numbered from <var>1</var> to <var>N - 1</var>. The road <var>i</var> (<var>1 \le i \le N - 1</var>) connects the land <var>A_{i}</var> and the land <var>B_{i}</var> bidirectionally. It is possible to move from any land to any other land by passing through roads. There is a sprinkler in every land of IOI Farm. Using a sprinkler, we can spray water on surrounding lands.</p>
 <p>JOI-kun is planning to grow JOI millets in IOI Farm. JOI millet is a curious plant. If we give water, the height of a JOI millet changes immediately. But, JOI millet is a weak plant. If the height of a JOI millet becomes larger than or equal to <var>L</var>, the top part of length <var>L</var> of the JOI millet is broken immediately. JOI-kun will harvest the broken parts of JOI millets.</p>
 <p>In the beginning, JOI-kun plants a JOI millet of height <var>H_{j}</var> in the land <var>j</var> (<var>1 \le j \le N</var>). After that, for <var>Q</var> days, JOI-kun will take care of the JOI millets everyday. On the <var>k</var>-th day (<var>1 \le k \le Q</var>), JOI-kun takes one of the following actions.</p>
 <ul>
-<li>Type 1 : JOI-kun uses the sprinkler of the land <var>X_{k}</var> to give water to every land whose distance from the land <var>X_{k}</var> is less than or equal to <var>D_{k}</var>. If water is given on a land, the JOI millet in that land grows, and its height is multiplied by <var>W_{k}</var>. But, the top part of length <var>L</var> of the JOI millet is broken immediately, when the height becomes larger than or equal to <var>L</var>. Therefore, if JOI-kun gives water to a JOI millet of height <var>h</var>, the height of the JOI millet finally becomes “the remainder of <var>h \times W_{k}</var> when divided by <var>L</var>.”</li>
-<li>Type 2 : JOI-kun measures the height of a JOI millet in the land <var>X_{k}</var>.</li>
+<li>Type <var>1</var> : JOI-kun uses the sprinkler of the land <var>X_{k}</var> to give water to every land whose distance from the land <var>X_{k}</var> is less than or equal to <var>D_{k}</var>. If water is given on a land, the JOI millet in that land grows, and its height is multiplied by <var>W_{k}</var>. But, the top part of length <var>L</var> of the JOI millet is broken immediately, when the height becomes larger than or equal to <var>L</var>. Therefore, if JOI-kun gives water to a JOI millet of height <var>h</var>, the height of the JOI millet finally becomes “the remainder of <var>h \times W_{k}</var> when divided by <var>L</var>.”</li>
+<li>Type <var>2</var> : JOI-kun measures the height of a JOI millet in the land <var>X_{k}</var>.</li>
 </ul>
 <p>Here, the distance from the land <var>x</var> (<var>1 \le x \le N</var>) to the land <var>y</var> (<var>1 \le y \le N</var>) is the minimum number of roads we have to pass through when we move from the land <var>x</var> to the land <var>y</var>.</p>
-<p>JOI-kun wants to see that the JOI millets are grown up as planned. For this purpose, he wants to calculate the height of a JOI millet measured by each action of Type 2 in advance.</p>
-<p>Write a program which, given information of IOI Farm and JOI-kun’s plan, calculates the height of a JOI millet measured by each action of Type 2 taken by JOI-kun.</p>
+<p>JOI-kun wants to see that the JOI millets are grown up as planned. For this purpose, he wants to calculate the height of a JOI millet measured by each action of Type <var>2</var> in advance.</p>
+<p>Write a program which, given information of IOI Farm and JOI-kun’s plan, calculates the height of a JOI millet measured by each action of Type <var>2</var> taken by JOI-kun.</p>
 </section>
 </div>
 
@@ -41,8 +41,8 @@
 </pre>
 <p>Each (Query <var>k</var>) (<var>1 \le k \le Q</var>) consists of space separated integers. Let <var>T_{k}</var> be the first integer of (Query <var>k</var>). The content of this line is one of the following.</p>
 <ul>
-<li>If <var>T_{k} = 1</var>, this line also contains three more space separated integers <var>X_{k}, D_{k}, W_{k}</var>, in this order. This means JOI-kun takes an action of Type 1 on the <var>k</var>-th day, JOI-kun gives water to every land whose distance from the land <var>X_{k}</var> is less than or equal to <var>D_{k}</var>, and the height of a JOI millet is multiplied by <var>W_{k}</var> after water is given.</li>
-<li>If <var>T_{k} = 2</var>, this line also contains one more integer <var>X_{k}</var>. This means JOI-kun takes an action of Type 2 on the <var>k</var>-th day, and JOI-kun measures the height of a JOI millet in the land <var>X_{k}</var>.</li>
+<li>If <var>T_{k} = 1</var>, this line also contains three more space separated integers <var>X_{k}, D_{k}, W_{k}</var>, in this order. This means JOI-kun takes an action of Type <var>1</var> on the <var>k</var>-th day, JOI-kun gives water to every land whose distance from the land <var>X_{k}</var> is less than or equal to <var>D_{k}</var>, and the height of a JOI millet is multiplied by <var>W_{k}</var> after water is given.</li>
+<li>If <var>T_{k} = 2</var>, this line also contains one more integer <var>X_{k}</var>. This means JOI-kun takes an action of Type <var>2</var> on the <var>k</var>-th day, and JOI-kun measures the height of a JOI millet in the land <var>X_{k}</var>.</li>
 </ul>
 </section>
 </div>
@@ -52,7 +52,7 @@
 <div class="part">
 <section>
 <h3>Output</h3>
-<p>For each action of Type 2 (i.e., for each <var>k</var> (<var>1 \le k \le Q</var>) with <var>T_{k} = 2</var>), write the height of a JOI millet in the land <var>X_{k}</var> measured by the action of Type 2 on the <var>k</var>-th day to the standard output, in this order. The outputs should be separated by line breaks.</p>
+<p>For each action of Type <var>2</var> (i.e., for each <var>k</var> (<var>1 \le k \le Q</var>) with <var>T_{k} = 2</var>), write the height of a JOI millet in the land <var>X_{k}</var> measured by the action of Type <var>2</var> on the <var>k</var>-th day to the standard output, in this order. The outputs should be separated by line breaks.</p>
 </section>
 </div>
 </div>
@@ -67,7 +67,7 @@
 <li>It is possible to move from any land to any other land by passing through roads.</li>
 <li><var>0 \le H_{j} \le L - 1</var> (<var>1 \le j \le N</var>).</li>
 <li><var>1 \le Q \le 400\,000</var>.</li>
-<li><var>T_{k}</var> is either 1 or 2 (<var>1 \le k \le Q</var>).</li>
+<li><var>T_{k}</var> is either <var>1</var> or <var>2</var> (<var>1 \le k \le Q</var>).</li>
 <li>For every <var>k</var> (<var>1 \le k \le Q</var>) with <var>T_{k} = 1</var>, the following inequalities are satisfied:<ul>
 <li><var>1 \le X_{k} \le N</var>.</li>
 <li><var>0 \le D_{k} \le 40</var>.</li>
@@ -138,10 +138,10 @@
 4
 2
 </pre>
-<p>In the beginning, JOI-kun plants a JOI millet of height 1 in every land.</p>
-<p>On the first day, JOI-kun uses the sprinkler of the land 2. The heights of the JOI millets in the lands <var>1, 2, 3</var> (whose distances from the land 2 are less than or equal to 1) are multiplied by 2. After that, the heights of the JOI millets in the lands <var>1, 2, 3, 4</var> are <var>2, 2, 2, 1</var>, respectively.</p>
-<p>On the second day, JOI-kun uses the sprinkler of the land <var>1</var>. The heights of the JOI millets in the land <var>1</var> (whose distance from the land 1 is less than or equal to 0) are multiplied by 2. After that, the heights of the JOI millets in the lands <var>1, 2, 3, 4</var> are <var>4, 2, 2, 1</var>, respectively.</p>
-<p>On the seventh day, JOI-kun uses the sprinkler of the land <var>4</var>. The heights of the JOI millets in the lands <var>1, 2, 3, 4</var> (whose distances from the land <var>4</var> are less than or equal to <var>10</var>) are multiplied by <var>2</var>. After that, the heights of the JOI millets in the lands <var>1, 2, 3, 4</var> are <var>8, 4, 4, 2</var>, respectively. Since the height of the JOI millet in the land 1 is larger than 7, the top part of length 7 is broken immediately. Finally, the heights are <var>1, 4, 4, 2</var>.</p>
+<p>In the beginning, JOI-kun plants a JOI millet of height <var>1</var> in every land.</p>
+<p>On the first day, JOI-kun uses the sprinkler of the land <var>2</var>. The heights of the JOI millets in the lands <var>1, 2, 3</var> (whose distances from the land <var>2</var> are less than or equal to <var>1</var>) are multiplied by <var>2</var>. After that, the heights of the JOI millets in the lands <var>1, 2, 3, 4</var> are <var>2, 2, 2, 1</var>, respectively.</p>
+<p>On the second day, JOI-kun uses the sprinkler of the land <var>1</var>. The heights of the JOI millets in the land <var>1</var> (whose distance from the land <var>1</var> is less than or equal to <var>0</var>) are multiplied by <var>2</var>. After that, the heights of the JOI millets in the lands <var>1, 2, 3, 4</var> are <var>4, 2, 2, 1</var>, respectively.</p>
+<p>On the seventh day, JOI-kun uses the sprinkler of the land <var>4</var>. The heights of the JOI millets in the lands <var>1, 2, 3, 4</var> (whose distances from the land <var>4</var> are less than or equal to <var>10</var>) are multiplied by <var>2</var>. After that, the heights of the JOI millets in the lands <var>1, 2, 3, 4</var> are <var>8, 4, 4, 2</var>, respectively. Since the height of the JOI millet in the land <var>1</var> is larger than <var>7</var>, the top part of length <var>7</var> is broken immediately. Finally, the heights are <var>1, 4, 4, 2</var>.</p>
 <p>This sample input satisfies the constraints of Subtasks <var>1, 5, 6</var>.</p>
 </section>
 </div>
@@ -185,7 +185,7 @@
 8
 2
 </pre>
-<p>On the first day, JOI-kun uses the sprinkler of the land <var>5</var>. The heights of the JOI millets in the lands <var>5, 6</var> (whose distances from the land 5 are less than or equal to 1) are multiplied by 7. After that, the heights of the JOI millets in the lands <var>5, 6</var> are <var>63, 7</var>, respectively. In the land 5, the top part of length 10 of the JOI millet is broken immediately. This process is repeated several times until the height becomes less than 10. Finally, the heights are <var>3, 7</var>, respectively.</p>
+<p>On the first day, JOI-kun uses the sprinkler of the land <var>5</var>. The heights of the JOI millets in the lands <var>5, 6</var> (whose distances from the land <var>5</var> are less than or equal to <var>1</var>) are multiplied by <var>7</var>. After that, the heights of the JOI millets in the lands <var>5, 6</var> are <var>63, 7</var>, respectively. In the land <var>5</var>, the top part of length <var>10</var> of the JOI millet is broken immediately. This process is repeated several times until the height becomes less than <var>10</var>. Finally, the heights are <var>3, 7</var>, respectively.</p>
 <p>This sample input satisfies the constraints of Subtasks <var>1, 2, 3, 6</var>.</p>
 </section>
 </div>
@@ -236,7 +236,7 @@
 0
 0
 </pre>
-<p>This sample input satisfies the constraints of Subtasks <var>1</var>, <var>3</var>, <var>4</var>, <var>6</var>.</p></section>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 3, 4, 6</var>.</p></section>
 </div>
 </span>
 <span class="lang-ja">

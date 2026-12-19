@@ -6,13 +6,13 @@
 <section>
 <h3>Problem Statement</h3>
 <p>JOI Curry Shop is famous for serving very long naans. They have <var>L</var> kinds of flavors, numbered from <var>1</var> through <var>L</var>, to flavor naans. “JOI Special Naan” is the most popular menu in the shop. The length of the naan is <var>L</var> cm. We define “the position <var>x</var>” as the position on the naan which is <var>x</var> cm distant from the left end of the naan. The segment between position <var>j - 1</var> and position <var>j</var> is flavored by flavor <var>j</var> (<var>1 \le j \le L</var>).</p>
-<p><var>N</var> people came to JOI Curry Shop. Their preferences are different from each other. Specifically, when the <var>i</var>-th (<var>1\le i\le N</var>) person eats naan with flavor <var>j</var> (<var>1 \le j \le L</var>), they will get happiness <var>V_{i,j}</var> per 1 cm.</p>
+<p><var>N</var> people came to JOI Curry Shop. Their preferences are different from each other. Specifically, when the <var>i</var>-th (<var>1\le i\le N</var>) person eats naan with flavor <var>j</var> (<var>1 \le j \le L</var>), they will get happiness <var>V_{i,j}</var> per <var>1</var> cm.</p>
 <p>They ordered only one JOI Special Naan. They will share the naan in the following manner:</p>
 <ol>
 <li>Choose <var>N - 1</var> rational numbers <var>X_{1}, \ldots, X_{N - 1}</var> which satisfy <var>0 &lt; X_{1} &lt; X_{2} &lt; \cdots &lt; X_{N - 1} &lt; L</var>.</li>
-<li>Choose <var>N</var> integers <var>P_{1}, \ldots, P_{N}</var> which form a permutation of <var>1</var>, <var>\ldots</var>, <var>N</var>.</li>
+<li>Choose <var>N</var> integers <var>P_{1}, \ldots, P_{N}</var> which form a permutation of <var>1, \ldots, N</var>.</li>
 <li>For each <var>k</var> (<var>1 \le k \le N - 1</var>), cut the naan at the position <var>X_{k}</var>. Thus, the naan will be separated into <var>N</var> pieces.</li>
-<li>For each <var>k</var> (<var>1 \le k \le N</var>), give the piece between the position <var>X_{k - 1}</var> and position <var>X_{k}</var> to the <var>P_{k}</var>-th person. We consider <var>X_{0}</var> as 0 and <var>X_{N}</var> as <var>L</var>.</li>
+<li>For each <var>k</var> (<var>1 \le k \le N</var>), give the piece between the position <var>X_{k - 1}</var> and position <var>X_{k}</var> to the <var>P_{k}</var>-th person. We consider <var>X_{0}</var> as <var>0</var> and <var>X_{N}</var> as <var>L</var>.</li>
 </ol>
 <p>We want to distribute the naan fairly. We say a distribution is fair if each person gets happiness of more than or equal to <var>\dfrac{1}{N}</var> of the amount of happiness they will get by eating the whole JOI Special Naan.</p>
 <p>Write a program which, given the information of preferences of <var>N</var> people, determines if it is possible to distribute the naan in a fair way, and if it is possible, finds such a fair way.</p>
@@ -139,7 +139,7 @@
 6 7
 3 1 4 2 7 6 5
 </pre>
-<p>In this sample, the naan has only one flavor. If you equally divide the naan into 7 pieces, the distribution will be fair, regardless of <var>P_{1}, \ldots, P_{N}</var>.</p>
+<p>In this sample, the naan has only one flavor. If you equally divide the naan into <var>7</var> pieces, the distribution will be fair, regardless of <var>P_{1}, \ldots, P_{N}</var>.</p>
 </section>
 </div>
 

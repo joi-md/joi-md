@@ -15,7 +15,7 @@
 <p>When the game starts, in the beginning, Anna declares an integer <var>m</var> between <var>1</var> and <var>2\,000</var>, inclusive. Then they play <var>Q</var> rounds. The round <var>i</var> (<var>1 \le i \le Q</var>) is performed as follows.</p>
 <ol>
 <li>D-taro gives an integer <var>A_{i}</var> to Anna.</li>
-<li>Anna inputs arrays <var>s_{i}, t_{i}</var> into the device. Every element of the arrays <var>s_{i}, t_{i}</var> should be either <var>0</var> or <var>1</var>. The arrays <var>s_{i}, t_{i}</var> should have the same length, and the length is between 1 and <var>m</var>, inclusive.</li>
+<li>Anna inputs arrays <var>s_{i}, t_{i}</var> into the device. Every element of the arrays <var>s_{i}, t_{i}</var> should be either <var>0</var> or <var>1</var>. The arrays <var>s_{i}, t_{i}</var> should have the same length, and the length is between <var>1</var> and <var>m</var>, inclusive.</li>
 <li>Let <var>u_{i}</var> be an array obtained from the arrays <var>s_{i}</var> and <var>t_{i}</var> by riffle shuffle (see below). Then the device sends <var>u_{i}</var> to Bruno.</li>
 <li>Bruno sends an integer to D-taro. If this integer is the same as the integer <var>A_{i}</var> given by D-taro to Anna, Anna and Bruno win for this round.</li>
 </ol>
@@ -52,7 +52,7 @@
 <li>The parameter <code>A</code> is the integer <var>A_{i}</var> given by D-taro to Anna.</li>
 <li>The return value is the pair of the two arrays <var>s_{i}, t_{i}</var> input by Anna into the device.</li>
 <li>Every element of the arrays <var>s_{i}, t_{i}</var> should be either <var>0</var> or <var>1</var>. If this condition is not satisfied, your program is judged as Wrong Answer [2].</li>
-<li>Both of the lengths of the arrays <var>s_{i}, t_{i}</var> should be between 1 and <var>m</var>, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [3].</li>
+<li>Both of the lengths of the arrays <var>s_{i}, t_{i}</var> should be between <var>1</var> and <var>m</var>, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [3].</li>
 <li>The arrays <var>s_{i}, t_{i}</var> should have the same length. If this condition is not satisfied, your program is judged as Wrong Answer [4].</li>
 </ul>
 </li>

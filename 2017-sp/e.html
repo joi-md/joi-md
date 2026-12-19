@@ -13,8 +13,8 @@
 <p>Anna and Bruno are archaeologists. They are investigating ruins in Iran.</p>
 <p>Their tasks are as follows: Anna visits ruins and discovers artifacts, and Bruno analyzes the results in the base camp.</p>
 <p>Their investigation is scheduled for <var>Q(= 1\,000)</var> days. Every day, Anna sends the results to Bruno using a communication device. The results for each day is expressed as an integer <var>X</var>.</p>
-<p>Anna can use the communication device once per day only. It can send a sequence of length <var>N (= 150)</var> consisting of 0 or 1.</p>
-<p>However, it was broken. There are several broken places in the sequence of length <var>N</var>. For a broken place, it always sends the value 0 regardless of the actual set value. When Anna sends a sequence, she can see the positions of the broken places. But, Bruno does not know them. The positions of broken places and the number of broken places can change every day.</p>
+<p>Anna can use the communication device once per day only. It can send a sequence of length <var>N (= 150)</var> consisting of <var>0</var> or <var>1</var>.</p>
+<p>However, it was broken. There are several broken places in the sequence of length <var>N</var>. For a broken place, it always sends the value <var>0</var> regardless of the actual set value. When Anna sends a sequence, she can see the positions of the broken places. But, Bruno does not know them. The positions of broken places and the number of broken places can change every day.</p>
 <p>There is a danger that their investigation will be delayed. Because you are a candidate of a contestant of an international programming contest in Iran, Anna and Bruno ask you to write a program which sends the results of their investigation.</p>
 </section>
 </div>
@@ -27,7 +27,7 @@
 <li>Given the length of the sequence <var>N</var>, the integer to be sent <var>X</var>, the number of broken places <var>K</var>, and the positions of broken places <var>P</var>, the first program sets the sequence <var>S</var> sent by Anna.</li>
 <li>Given the sequence <var>A</var> received by Bruno, the second program recovers the integer <var>X</var>.</li>
 </ul>
-<p>At a place where the communication device works, the sequence <var>S</var> and the sequence <var>A</var> have the same value. At a broken place, the sequence <var>A</var> always has the value 0 regardless of the values of the sequence <var>S</var>.</p>
+<p>At a place where the communication device works, the sequence <var>S</var> and the sequence <var>A</var> have the same value. At a broken place, the sequence <var>A</var> always has the value <var>0</var> regardless of the values of the sequence <var>S</var>.</p>
 </section>
 </div>
 
@@ -50,7 +50,7 @@
 <li><code>void Set( int pos, int bit )</code>
     This function sets a bit in the sequence <var>S</var> to be sent by the communication device.<ul>
 <li>The parameter <code>pos</code> is the position of the place to be set. <code>pos</code> must be an integer between <var>0</var> and <var>N - 1</var>, inclusive. Note that the positions are counted from <var>0</var>. If it is called with parameter outside this range, your program is considered as Wrong Answer[1]. It is not allowed to call this function more than once with the same parameter <code>pos</code>. If it is called more than once with the same parameter, your program is considered as Wrong Answer[2].</li>
-<li>The parameter <code>bit</code> is the value set to the <code>pos</code>-th position of the sequence. The value of <code>bit</code> must be either 0 or 1. If it is called with other parameters, your program is considered as Wrong Answer[3].</li>
+<li>The parameter <code>bit</code> is the value set to the <code>pos</code>-th position of the sequence. The value of <code>bit</code> must be either <var>0</var> or <var>1</var>. If it is called with other parameters, your program is considered as Wrong Answer[3].</li>
 </ul>
 </li>
 </ul>
@@ -73,7 +73,7 @@
 <ol>
 <li>Set <var>\texttt{cnt} = 0</var>.</li>
 <li>Call the function <code>Anna</code> once.</li>
-<li>Let <var>S</var> be the sequence set by the function <code>Anna</code>. In the sequence <var>S</var>, set the value 0 to the positions in <var>P</var>, and obtain the sequence <var>A</var>. Call the function <code>Bruno</code> once with parameter <var>A</var>.</li>
+<li>Let <var>S</var> be the sequence set by the function <code>Anna</code>. In the sequence <var>S</var>, set the value <var>0</var> to the positions in <var>P</var>, and obtain the sequence <var>A</var>. Call the function <code>Bruno</code> once with parameter <var>A</var>.</li>
 <li>Set <var>\texttt{cnt} = \texttt{cnt} + 1</var>. If <var>\texttt{cnt} &lt; Q</var>, go to (2). If <var>\texttt{cnt} = Q</var>, go to (5).</li>
 <li>Your program will be scored.</li>
 </ol>
@@ -81,7 +81,7 @@
 <ul>
 <li>Running time and memory usage are calculated for (1), (2), (3), (4) of Grading Procedure.</li>
 <li>Your program must not be considered as Wrong Answer in the function call to <code>Anna</code> in (2) or <code>Bruno</code> in (3). Your program must be executed without runtime error.</li>
-<li>Your program can implement other functions for internal use, or use global variables. Submitted programs will be compiled with the grader, and become a single executable file. All global variables and internal functions should be declared <code>static</code> to avoid confliction with other files. Since the programs of Anna and Bruno will be executed as 2 distinct processes when they are graded, they can not share global variables.</li>
+<li>Your program can implement other functions for internal use, or use global variables. Submitted programs will be compiled with the grader, and become a single executable file. All global variables and internal functions should be declared <code>static</code> to avoid confliction with other files. Since the programs of Anna and Bruno will be executed as <var>2</var> distinct processes when they are graded, they can not share global variables.</li>
 <li>In the process, each of the functions <code>Anna</code> and <code>Bruno</code> is called <var>Q = 1\,000</var> times. The variables used by your programs should be initialized appropriately.</li>
 <li>Your program should not use standard input and standard output. Your program should not communicate with other files by any methods.</li>
 </ul>

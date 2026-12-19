@@ -5,8 +5,8 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>In Republic of JOI, there are <var>N</var> stations numbered from 1 to <var>N</var>. They are located clockwise on a circular railway in order.</p>
-<p>There are <var>N</var> types of train tickets numbered from <var>1</var> to <var>N</var>. By using one ticket of type <var>i</var> (<var>1 \le i \le N - 1</var>), one person can travel from the station <var>i</var> to the station <var>i + 1</var>, or from the station <var>i + 1</var> to the station <var>i</var>. By using one ticket of type <var>N</var>, one person can travel from the station 1 to the station <var>N</var>, or from the station <var>N</var> to the station 1. We can only buy a package of <var>N</var> tickets consisting of one ticket for each type.</p>
+<p>In Republic of JOI, there are <var>N</var> stations numbered from <var>1</var> to <var>N</var>. They are located clockwise on a circular railway in order.</p>
+<p>There are <var>N</var> types of train tickets numbered from <var>1</var> to <var>N</var>. By using one ticket of type <var>i</var> (<var>1 \le i \le N - 1</var>), one person can travel from the station <var>i</var> to the station <var>i + 1</var>, or from the station <var>i + 1</var> to the station <var>i</var>. By using one ticket of type <var>N</var>, one person can travel from the station <var>1</var> to the station <var>N</var>, or from the station <var>N</var> to the station <var>1</var>. We can only buy a package of <var>N</var> tickets consisting of one ticket for each type.</p>
 <p>You are working at a travel agency in Republic of JOI. Your task is to arrange tickets for customers.</p>
 <p>Today, you have <var>M</var> requests for arranging tickets. The <var>i</var>-th request says <var>C_{i}</var> people want to travel from the station <var>A_{i}</var> to the station <var>B_{i}</var>. These <var>C_{i}</var> people need not to take the same route when they travel.</p>
 <p>You want to know the minimum number of packages of tickets you need to buy in order to deal with all the requests.</p>
@@ -60,7 +60,7 @@
 <div class="part">
 <section>
 <h3>Subtask</h3>
-<p>There are 5 subtasks. The score and additional constraints of each subtask are as follows:</p>
+<p>There are <var>5</var> subtasks. The score and additional constraints of each subtask are as follows:</p>
 <h4>Subtask 1 [<var>10</var> points]</h4>
 <ul>
 <li><var>N \le 20</var>.</li>
@@ -135,7 +135,7 @@
 <li>In the second request, two people travel counterclockwise.</li>
 </ul>
 <p>Hence it is enough to buy three packages of tickets.</p>
-<p>We output 3 because it is impossible to travel if you buy only two packages.</p>
+<p>We output <var>3</var> because it is impossible to travel if you buy only two packages.</p>
 </section>
 </div>
 
@@ -157,11 +157,11 @@
 </pre>
 <p>For example, you buy two packages of tickets, and distribute them in the following way:</p>
 <ul>
-<li>Give tickets <var>1</var>, <var>2</var>, <var>3</var> to the person who wants to travel from the station 1 to the station 4.</li>
-<li>Give tickets <var>1</var>, <var>6</var>, <var>5</var> to the person who wants to travel from the station 2 to the station 5.</li>
-<li>Give tickets <var>3</var>, <var>4</var>, <var>5</var> to the person who wants to travel from the station 3 to the station 6.</li>
+<li>Give tickets <var>1</var>, <var>2</var>, <var>3</var> to the person who wants to travel from the station <var>1</var> to the station <var>4</var>.</li>
+<li>Give tickets <var>1</var>, <var>6</var>, <var>5</var> to the person who wants to travel from the station <var>2</var> to the station <var>5</var>.</li>
+<li>Give tickets <var>3</var>, <var>4</var>, <var>5</var> to the person who wants to travel from the station <var>3</var> to the station <var>6</var>.</li>
 </ul>
-<p>We output 2 because it is impossible to travel if you buy one package only.</p></section>
+<p>We output <var>2</var> because it is impossible to travel if you buy one package only.</p></section>
 </div>
 </span>
 <span class="lang-ja">

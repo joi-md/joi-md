@@ -10,8 +10,8 @@
 <p>Whenever a person pass through this gate, it records the information indicating that a person enters or exits the company. Now, IOI-kun, an employee of JOI Company, has a record of the gate for some day. The record is represented by string <var>S</var>: if the <var>i</var>-th character of <var>S</var> is ‘<code>(</code>’, it means that the <var>i</var>-th person who passed through the gate entered the company, and if the <var>i</var>-th character of <var>S</var> is ‘<code>)</code>’, it means that the <var>i</var>-th person who passed through the gate exited the company. IOI-kun knows that there were no people inside JOI Company at the beginning or at the end of this day. Note that there exist strings consisting only of ‘<code>(</code>’ and ‘<code>)</code>’ which cannot represent a record: for example, a record cannot be <code>())(</code> or <code>(()</code> because it would follow that the number of people inside JOI Company had become negative or there had been a person inside JOI Company at the end of the day, respectively.</p>
 <p>The next moment IOI-kun checked the record, the string <var>S</var> was modified by a computer virus spread across JOI Company! After some investigation, he supposed that the modification took the following process:</p>
 <ul>
-<li>First, a contiguous segment in <var>S</var> changed as follows: for each character in the segment, if it was ‘<code>(</code>’ then it became ‘<code>)</code>’, and if it was ‘<code>)</code>’ then it became ‘<code>(</code>’. We denote the string after this change by <var>S^{\prime }</var>. The length of the changed segment might be 0, that is, <var>S = S^{\prime }</var>.</li>
-<li>Then, 0 or more characters in <var>S^{\prime }</var> became ‘<code>x</code>’. We denote the string after this change by <var>S^{\prime \prime }</var>.</li>
+<li>First, a contiguous segment in <var>S</var> changed as follows: for each character in the segment, if it was ‘<code>(</code>’ then it became ‘<code>)</code>’, and if it was ‘<code>)</code>’ then it became ‘<code>(</code>’. We denote the string after this change by <var>S^{\prime }</var>. The length of the changed segment might be <var>0</var>, that is, <var>S = S^{\prime }</var>.</li>
+<li>Then, <var>0</var> or more characters in <var>S^{\prime }</var> became ‘<code>x</code>’. We denote the string after this change by <var>S^{\prime \prime }</var>.</li>
 </ul>
 <p>IOI-kun does not remember <var>S</var> , so he tries to recover <var>S</var> from <var>S^{\prime \prime }</var>. For that, he wants first to count the number of strings which can be <var>S^{\prime }</var> (not <var>S</var> , be careful).</p>
 </section>
@@ -20,7 +20,7 @@
 <div class="part">
 <section>
 <h3>Task</h3>
-<p>Given string <var>S^{\prime \prime }</var>, write a program which calculates the number of strings which can be <var>S^{\prime }</var>, modulo 1 000 000 007.</p>
+<p>Given string <var>S^{\prime \prime }</var>, write a program which calculates the number of strings which can be <var>S^{\prime }</var>, modulo <var>1\,000\,000\,007</var>.</p>
 </section>
 </div>
 
@@ -41,7 +41,7 @@
 <div class="part">
 <section>
 <h3>Output</h3>
-<p>Write one line to the standard output. The output should contain the number of strings which can be <var>S^{\prime }</var>, modulo <var>1\,000\,000\,007</var>. If there is no such string, output 0.</p>
+<p>Write one line to the standard output. The output should contain the number of strings which can be <var>S^{\prime }</var>, modulo <var>1\,000\,000\,007</var>. If there is no such string, output <var>0</var>.</p>
 </section>
 </div>
 </div>
@@ -59,21 +59,21 @@
 <div class="part">
 <section>
 <h3>Subtasks</h3>
-<p>There are 5 subtasks. The score and additional constraints of each subtask are as follows:</p>
+<p>There are <var>5</var> subtasks. The score and additional constraints of each subtask are as follows:</p>
 <h4>Subtask 1 [<var>4</var> points]</h4>
 <ul>
 <li><var>N \le 100</var>．</li>
-<li>The number of ‘<code>x</code>’s in <var>S^{\prime \prime }</var> is at most 4.</li>
+<li>The number of ‘<code>x</code>’s in <var>S^{\prime \prime }</var> is at most <var>4</var>.</li>
 </ul>
 <h4>Subtask 2 [<var>8</var> points]</h4>
 <ul>
 <li><var>N \le 100</var>．</li>
-<li>The number of ‘<code>x</code>’s in <var>S^{\prime \prime }</var> is at most 12.</li>
+<li>The number of ‘<code>x</code>’s in <var>S^{\prime \prime }</var> is at most <var>12</var>.</li>
 </ul>
 <h4>Subtask 3 [<var>18</var> points]</h4>
 <ul>
 <li><var>N \le 100</var>．</li>
-<li>The number of ‘<code>x</code>’s in <var>S^{\prime \prime }</var> is at most 20.</li>
+<li>The number of ‘<code>x</code>’s in <var>S^{\prime \prime }</var> is at most <var>20</var>.</li>
 </ul>
 <h4>Subtask 4 [<var>43</var> points]</h4>
 <ul>
@@ -111,7 +111,7 @@ x))x
 <li><var>S^{\prime } = {}</var><code>()))</code>. For example, consider <var>S = {}</var><code>()()</code>.</li>
 <li><var>S^{\prime } = {}</var><code>))))</code>. For example, consider <var>S = {}</var><code>(())</code>.</li>
 </ul>
-<p>Since only these strings can be <var>S^{\prime }</var>, output 3.</p>
+<p>Since only these strings can be <var>S^{\prime }</var>, output <var>3</var>.</p>
 </section>
 </div>
 

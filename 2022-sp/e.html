@@ -10,13 +10,13 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>In Republic of JOI, there are <var>N</var> airports numbered from 0 to <var>N - 1</var>. There are <var>N - 1</var> airline routes numbered from 0 to <var>N - 2</var>. The airline route <var>i</var> (<var>0 \le i \le N - 2</var>) connects the airport <var>U_{i}</var> and the airport <var>V_{i}</var> bidirectionally. It is possible to travel from any airport to any other airport by connecting several airline routes. For every airport, there are at most 3 airline routes connecting it with another airport.</p>
+<p>In Republic of JOI, there are <var>N</var> airports numbered from <var>0</var> to <var>N - 1</var>. There are <var>N - 1</var> airline routes numbered from <var>0</var> to <var>N - 2</var>. The airline route <var>i</var> (<var>0 \le i \le N - 2</var>) connects the airport <var>U_{i}</var> and the airport <var>V_{i}</var> bidirectionally. It is possible to travel from any airport to any other airport by connecting several airline routes. For every airport, there are at most <var>3</var> airline routes connecting it with another airport.</p>
 <p>Benjamin is planning to take a trip in Republic of JOI. On the last day of the trip, he wants to arrive at the airport where the hot spring is located. The amusement park is located at the airport <var>x</var>, and the hot spring is located at the airport <var>y</var>. Since Benjamin does not know anything about the airline routes, he will communicate with Ali, a staff of the airplane company. Benjamin wants to know the minimum number of airline routes he has to take to travel from the airport where the amusement park is located to the airport where the hot spring is located. Ali knows information of the airplane routes. But Benjamin does not know which airline routes he has to take.</p>
 <ol>
-<li>Ali sets an ID code for each airport. An ID code is an integer between 0 and <var>2N + 19</var>, inclusive.</li>
+<li>Ali sets an ID code for each airport. An ID code is an integer between <var>0</var> and <var>2N + 19</var>, inclusive.</li>
 <li>Benjamin gets the ID code <var>X</var> of the airport where the amusement park is located, and the ID code <var>Y</var> of the airport where the hot spring is located.</li>
-<li>Benjamin sends an e-mail message to Ali. The message is a string whose length is exactly equal to 20. Every character of the message is either 0 or 1.</li>
-<li>Ali writes a letter to Benjamin. The letter contains a string whose length is between <var>1</var> and <var>300\,000</var>, inclusive. Every character of the letter is either 0 or 1.</li>
+<li>Benjamin sends an e-mail message to Ali. The message is a string whose length is exactly equal to <var>20</var>. Every character of the message is either <var>0</var> or <var>1</var>.</li>
+<li>Ali writes a letter to Benjamin. The letter contains a string whose length is between <var>1</var> and <var>300\,000</var>, inclusive. Every character of the letter is either <var>0</var> or <var>1</var>.</li>
 </ol>
 <p>Write programs which implement the strategy of Ali, a staff of the airplane company, and the strategy of Benjamin, a traveler. Note that in Step 2, Benjamin can get the ID codes <var>X, Y</var> of the airports where the amusement park and the hot spring are located. However, Benjamin cannot get the airport numbers <var>x, y</var>.</p>
 <p><img src="https://img.atcoder.jp/joisc2022/flights-en-p1-1.png" alt="Figure" style="max-width:100%;height:auto;"></p>
@@ -38,9 +38,9 @@
 </li>
 <li><code>std::string SendA(std::string S)</code>
     This function implements Ali’s strategy to send a letter to Benjamin. For each scenario (see Grading for details), this function is called exactly once after the function <code>SendB</code> (see below) is called.<ul>
-<li>The parameter <code>S</code> is a string of length 20. It is an e-mail message sent by Benjamin to Ali.</li>
+<li>The parameter <code>S</code> is a string of length <var>20</var>. It is an e-mail message sent by Benjamin to Ali.</li>
 <li>The function <code>SendA</code> should return a string. It is a latter written by Ali to Benjamin.</li>
-<li>The return value should be a string whose length is between 1 and 300 000, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [5].</li>
+<li>The return value should be a string whose length is between <var>1</var> and <var>300\,000</var>, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [5].</li>
 <li>Each character of the return value should be either <code>0</code> or <code>1</code>. If this condition is not satisfied, your program is judged as Wrong Answer [6].</li>
 </ul>
 </li>
@@ -64,13 +64,13 @@
 <li>The parameter <code>X</code> is the ID code of the airport where the amusement park is located.</li>
 <li>The parameter <code>Y</code> is the ID code of the airport where the hot spring is located.</li>
 <li>The function <code>SendB</code> should return a string which is the e-mail message sent by Benjamin to Ali.</li>
-<li>If the return value is not a string of length 20, your program is judged as Wrong Answer [7].</li>
+<li>If the return value is not a string of length <var>20</var>, your program is judged as Wrong Answer [7].</li>
 <li>Each character of the return value should be either <code>0</code> or <code>1</code>. If this condition is not satisfied, your program is judged as Wrong Answer [8].</li>
 </ul>
 </li>
 <li><code>int Answer(std::string T)</code>
     This function should calculate the minimum number of airline routes Benjamin has to take to travel from the airport <var>x</var> to the airport <var>y</var>. For each scenario (see Grading for details), this function is called exactly once after the function <code>SendA</code> is called.<ul>
-<li>The parameter <code>T</code> is a string whose length is between 1 and 300 000, inclusive. It is the letter sent by Ali to Benjamin.</li>
+<li>The parameter <code>T</code> is a string whose length is between <var>1</var> and <var>300\,000</var>, inclusive. It is the letter sent by Ali to Benjamin.</li>
 <li>This function should return the minimum number of airline routes Benjamin has to take to travel from the airport <var>x</var> to the airport <var>y</var>.</li>
 </ul>
 </li>
@@ -91,7 +91,7 @@
 <div class="part">
 <section>
 <h3>Grading</h3>
-<p>A test case consists of <var>Q</var> scenarios, numbered from 0 to <var>Q - 1</var>. The following values are specified for each scenario. For the range of these values, see Constraints.</p>
+<p>A test case consists of <var>Q</var> scenarios, numbered from <var>0</var> to <var>Q - 1</var>. The following values are specified for each scenario. For the range of these values, see Constraints.</p>
 <ul>
 <li>The number <var>N</var> of airports in Republic of JOI.</li>
 <li>The airport number <var>x</var> of the airport where the amusement park is located.</li>
@@ -129,8 +129,8 @@
 <h3>Input for the Sample Grader</h3>
 <p>The sample grader reads the following data from the standard input. The input values should be all integers.</p>
 <pre><var>Q</var>
-(Input for Scenario 0)
-(Input for Scenario 1)
+(Input for Scenario <var>0</var>)
+(Input for Scenario <var>1</var>)
 <var>\vdots</var>
 (Input for Scenario <var>Q - 1</var>)
 </pre>
@@ -176,7 +176,7 @@ Wrong Answer [8]
 <li><var>0 \le y \le N - 1</var>.</li>
 <li><var>x \ne y</var>.</li>
 <li>It is possible to travel from any airport to any other airport by connecting several airline routes.</li>
-<li>For every airport, there are at most 3 airline routes connecting it with another airport.</li>
+<li>For every airport, there are at most <var>3</var> airline routes connecting it with another airport.</li>
 </ul>
 </section>
 </div>
@@ -195,7 +195,7 @@ Wrong Answer [8]
 <section>
 <h3>Grading for Subtask 1</h3>
 <p>If your program is judged as Wrong Answer in any of the scenarios for Subtask 1, your score for this subtask is <var>0</var>.</p>
-<p>If your program answers all the test cases for Subtask 1 correctly, your score for this subtask is calculated as follows. Here, <var>L_{1}</var> is the maximum length of the strings sent by Ali to Benjamin.</p>
+<p>If your program answers all the test cases for Subtask <var>1</var> correctly, your score for this subtask is calculated as follows. Here, <var>L_{1}</var> is the maximum length of the strings sent by Ali to Benjamin.</p>
 <div class="joisc2022-flights-en-table">
 <table>
 <thead>
@@ -227,7 +227,7 @@ Wrong Answer [8]
 <section>
 <h3>Grading for Subtask 2</h3>
 <p>If your program is judged as Wrong Answer in any of the scenarios for Subtask 2, your score for this subtask is <var>0</var>.</p>
-<p>If your program answers all the test cases for Subtask 2 correctly, your score for this subtask is calculated as follows. Here, <var>L_{2}</var> is the maximum length of the strings sent by Ali to Benjamin. Note that if <var>1\,401 \le L_{2}</var>, your score for this subtask is <var>0</var>.</p>
+<p>If your program answers all the test cases for Subtask <var>2</var> correctly, your score for this subtask is calculated as follows. Here, <var>L_{2}</var> is the maximum length of the strings sent by Ali to Benjamin. Note that if <var>1\,401 \le L_{2}</var>, your score for this subtask is <var>0</var>.</p>
 <div class="joisc2022-flights-en-table">
 <table>
 <thead>
@@ -344,9 +344,9 @@ Wrong Answer [8]
 </div>
 <p>In this sample input, there are <var>N (= 4)</var> airports and three airline routes.</p>
 <ul>
-<li>An airline route connecting the airport 0 with the airport 1.</li>
-<li>An airline route connecting the airport 1 with the airport 2.</li>
-<li>An airline route connecting the airport 2 with the airport 3.</li>
+<li>An airline route connecting the airport <var>0</var> with the airport <var>1</var>.</li>
+<li>An airline route connecting the airport <var>1</var> with the airport <var>2</var>.</li>
+<li>An airline route connecting the airport <var>2</var> with the airport <var>3</var>.</li>
 </ul>
 <p>Since we need to take at least two airilne routes to travel from the airport <var>x (= 0)</var> to the airport <var>y (= 2)</var>, the function <code>Answer</code> should return <code>2</code>.</p>
 <p>Note that the return value of the function <code>SendB</code> is not the airport numbers <var>(x, y) = (0, 2)</var>. It returns the ID codes of the airports <var>(X, Y) = (12, 25)</var>.</p>
@@ -573,7 +573,7 @@ Wrong Answer [8]
 <div class="part">
 <section>
 <h3>小課題 1 の採点基準</h3>
-<p>小課題 1 に対応するテストケースについて，1 つでも不正解があった場合，この小課題の得点は <var>0</var> 点となる．</p>
+<p>小課題 1 に対応するテストケースについて，<var>1</var> つでも不正解があった場合，この小課題の得点は <var>0</var> 点となる．</p>
 <p>また，小課題 <var>1</var> に対応するすべてのテストケースに正解した場合，小課題 <var>1</var> のすべてのテストケースに対する「Ali から Benjamin へ送信された文字列の長さの最大値」を <var>L_{1}</var> として，この小課題の得点は以下のように与えられる．</p>
 <div class="joisc2022-flights-ja-table">
 <table>
@@ -605,7 +605,7 @@ Wrong Answer [8]
 <div class="part">
 <section>
 <h3>小課題 2 の採点基準</h3>
-<p>小課題 2 に対応するテストケースについて，1 つでも不正解があった場合，この小課題の得点は <var>0</var> 点となる．</p>
+<p>小課題 2 に対応するテストケースについて，<var>1</var> つでも不正解があった場合，この小課題の得点は <var>0</var> 点となる．</p>
 <p>また，小課題 <var>2</var> に対応するすべてのテストケースに正解した場合，小課題 <var>2</var> のすべてのテストケースに対する「Ali から Benjamin へ送信された文字列の長さの最大値」を <var>L_{2}</var> として，この小課題の得点は以下のように与えられる．特に <var>1\,401 \leqq L_{2}</var> であれば，この小課題の得点が <var>0</var> 点となることに注意せよ．</p>
 <div class="joisc2022-flights-ja-table">
 <table>

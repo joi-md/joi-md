@@ -5,17 +5,17 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>JOI-kun has <var>N</var> fishes, numbered from 1 to <var>N</var>. The size of the fish <var>i</var> (<var>1 \le i \le N</var>) is <var>A_{i}</var>.</p>
+<p>JOI-kun has <var>N</var> fishes, numbered from <var>1</var> to <var>N</var>. The size of the fish <var>i</var> (<var>1 \le i \le N</var>) is <var>A_{i}</var>.</p>
 <p>When we grow fish, we have to pay attention to the following fact: if we have two nearby fishes, one fish eats the other fish as time passes. Here, two fishes are nearby if there is no fish between them. More precisely, if the size of the fish <var>x</var> is larger than or equal to the size of the fish <var>y</var>, and the fish <var>x</var> and the fish <var>y</var> are nearby, then the fish <var>x</var> eats the fish <var>y</var>, and the size of <var>x</var> becomes the sum of the original size of <var>x</var> and the size of <var>y</var>. If the fish <var>x</var> and the fish <var>y</var> have the same size, any one of them may eat the other.</p>
 <p>JOI-kun will grow fishes for <var>Q</var> days. To kill time, he does the following thought experiment. On the <var>j</var>-th day (<var>1 \le j \le Q</var>), JOI-kun takes one of the following actions.</p>
 <ul>
-<li>Type 1 : JOI-kun gives a special feed to the fish <var>X_{j}</var>. After that, the size of the fish <var>X_{j}</var> becomes <var>Y_{j}</var>.</li>
+<li>Type <var>1</var> : JOI-kun gives a special feed to the fish <var>X_{j}</var>. After that, the size of the fish <var>X_{j}</var> becomes <var>Y_{j}</var>.</li>
 <li>
 <p>Type <var>2</var>: JOI-kun takes only the fishes whose indices are between <var>L_{j}</var> and <var>R_{j}</var>, inclusive. Then JOI-kun performs the following thought experiment:</p>
 <p>JOI-kun puts the fishes <var>L_{j}, L_{j} + 1, \ldots, R_{j}</var> into an aquarium from left to right. By the above properties of the fishes, only one fish will survive in the aquarium. The index of the surviving fish depends on the choice of eaten fishes and the time when a fish eats another fish. JOI-kun wants to know the number of possible indices of surviving fishes. During the thought experiment, the order of the fishes does not change, and no two fishes eat the same fish simultaneously.</p>
 </li>
 </ul>
-<p>Write a program which, given information of JOI-kun’s fishes and JOI-kun’s plan, calculates the number of possible indices of surviving fishes for each action of Type 2 in order to determine whether JOI-kun’s thought is correct or not. Note that this is just a thought experiment. Please be assured that no fishes are eaten actually.</p>
+<p>Write a program which, given information of JOI-kun’s fishes and JOI-kun’s plan, calculates the number of possible indices of surviving fishes for each action of Type <var>2</var> in order to determine whether JOI-kun’s thought is correct or not. Note that this is just a thought experiment. Please be assured that no fishes are eaten actually.</p>
 </section>
 </div>
 
@@ -34,8 +34,8 @@
 </pre>
 <p>Each (Query <var>j</var>) (<var>1 \le j \le Q</var>) consists of space separated integers. Let <var>T_{j}</var> be the first integer of (Query <var>j</var>). The content of this line is one of the following.</p>
 <ul>
-<li>If <var>T_{j} = 1</var>, this line contains two more space separated integers <var>X_{j}, Y_{j}</var>, in this order. This means JOI-kun takes an action of Type 1 on <var>j</var>-th day. The size of the fish <var>X_{j}</var> becomes <var>Y_{j}</var>.</li>
-<li>If <var>T_{j} = 2</var>, this line contains two more space separated integers <var>L_{j}, R_{j}</var>, in this order. This means JOI-kun takes an action of Type 2 on <var>j</var>-th day. JOI-kun performs a thought experiment for fishes whose indices are between <var>L_{j}</var> and <var>R_{j}</var>, inclusive.</li>
+<li>If <var>T_{j} = 1</var>, this line contains two more space separated integers <var>X_{j}, Y_{j}</var>, in this order. This means JOI-kun takes an action of Type <var>1</var> on <var>j</var>-th day. The size of the fish <var>X_{j}</var> becomes <var>Y_{j}</var>.</li>
+<li>If <var>T_{j} = 2</var>, this line contains two more space separated integers <var>L_{j}, R_{j}</var>, in this order. This means JOI-kun takes an action of Type <var>2</var> on <var>j</var>-th day. JOI-kun performs a thought experiment for fishes whose indices are between <var>L_{j}</var> and <var>R_{j}</var>, inclusive.</li>
 </ul>
 </section>
 </div>
@@ -45,7 +45,7 @@
 <div class="part">
 <section>
 <h3>Output</h3>
-<p>For each action of Type 2 (i.e., for each <var>j</var> (<var>1 \le j \le Q</var>) with <var>T_{j} = 2</var>), in order, write the number of possible indices of surviving fishes to the standard output. The outputs should be separated by line breaks.</p>
+<p>For each action of Type <var>2</var> (i.e., for each <var>j</var> (<var>1 \le j \le Q</var>) with <var>T_{j} = 2</var>), in order, write the number of possible indices of surviving fishes to the standard output. The outputs should be separated by line breaks.</p>
 </section>
 </div>
 </div>
@@ -57,7 +57,7 @@
 <li><var>1 \le N \le 100\,000</var>.</li>
 <li><var>1 \le Q \le 100\,000</var>.</li>
 <li><var>1 \le A_{i} \le 1\,000\,000\,000 (= 10^{9})</var> (<var>1 \le i \le N</var>).</li>
-<li><var>T_{j}</var> is either 1 or 2 (<var>1 \le j \le Q</var>).</li>
+<li><var>T_{j}</var> is either <var>1</var> or <var>2</var> (<var>1 \le j \le Q</var>).</li>
 <li><var>1 \le X_{j} \le N</var> (<var>1 \le j \le Q</var>).</li>
 <li><var>1 \le Y_{j} \le 1\,000\,000\,000 (= 10^{9})</var> (<var>1 \le j \le Q</var>).</li>
 <li><var>1 \le L_{j} \le R_{j} \le N</var> (<var>1 \le j \le Q</var>).</li>
@@ -110,11 +110,11 @@
 3
 1
 </pre>
-<p>For 6 days, JOI-kun takes the following actions.</p>
+<p>For <var>6</var> days, JOI-kun takes the following actions.</p>
 <ul>
 <li>On the first day, JOI-kun performs a thought experiment for the fishes <var>1</var>, <var>2</var>, <var>3</var>, <var>4</var>, <var>5</var>.</li>
 <li>On the second day, JOI-kun performs a thought experiment for the fishes <var>1</var>, <var>2</var>, <var>3</var>.</li>
-<li>On the third day, JOI-kun gives a special feed to the fish 3. After that, the size of the fish 3 becomes 1.</li>
+<li>On the third day, JOI-kun gives a special feed to the fish <var>3</var>. After that, the size of the fish <var>3</var> becomes <var>1</var>.</li>
 <li>On the fourth day, JOI-kun performs a thought experiment for the fishes <var>2</var>, <var>3</var>, <var>4</var>, <var>5</var>.</li>
 <li>On the fifth day, JOI-kun performs a thought experiment for the fishes <var>1</var>, <var>2</var>, <var>3</var>, <var>4</var>, <var>5</var>.</li>
 <li>On the sixth day, JOI-kun performs a thought experiment for the fishes <var>2</var>, <var>3</var>, <var>4</var></li>
@@ -123,7 +123,7 @@
 <ul>
 <li>The sizes of the fishes in the aquarium are <var>6</var>, <var>4</var>, <var>2</var>, <var>2</var>, <var>6</var> from left to right.</li>
 <li>
-<p>For example, the fish 2 survives in the aquarium by the following process. (An array specifies the sizes of the fishes in the aquarium from left to right. A bold face character specifies the size of the fish 2.)</p>
+<p>For example, the fish <var>2</var> survives in the aquarium by the following process. (An array specifies the sizes of the fishes in the aquarium from left to right. A bold face character specifies the size of the fish <var>2</var>.)</p>
 <p><var>[6, \mathbf{4}, 2, 2, 6]</var> (Initial State)<br />
 <var>\to [6, \mathbf{4}, 4, 6]</var> (The fish <var>4</var> eats the fish <var>3</var>)<br />
 <var>\to [6, \mathbf{8}, 6]</var> (The fish <var>2</var> eats the fish <var>4</var>)<br />
@@ -134,7 +134,7 @@
 <p>Similarly, the possible indices of surviving fishes are <var>1</var>, <var>2</var>, <var>3</var>, <var>4</var>, <var>5</var>. Hence there are five possibilities.</p>
 </li>
 </ul>
-<p>This sample input satisfies the constraints of Subtasks <var>1</var>, <var>3</var>, <var>6</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 3, 6</var>.</p>
 </section>
 </div>
 
@@ -186,7 +186,7 @@
 2
 1
 </pre>
-<p>This sample input satisfies the constraints of Subtasks <var>1</var>, <var>3</var>, <var>4</var>, <var>6</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 3, 4, 6</var>.</p>
 </section>
 </div>
 
@@ -216,7 +216,7 @@
 1
 6
 </pre>
-<p>This sample input satisfies the constraints of Subtasks <var>1</var>, <var>3</var>, <var>5</var>, <var>6</var>.</p></section>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 3, 5, 6</var>.</p></section>
 </div>
 </span>
 <span class="lang-ja">

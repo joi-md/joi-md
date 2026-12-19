@@ -92,7 +92,7 @@ The <code>GetAngle</code> is the same as the function used by the grader.</p>
 <section>
 <h3>Grading</h3>
 <p>For each output data, your score is calculated in the following way.</p>
-<p>If your output is incorrect, your score is <var>0</var>. For example, if the output sequence <var>P_{1}, P_{2}, \ldots, P_{N}</var> is not permutation of <var>1</var>, <var>2</var>, <var>\ldots</var>, <var>N</var> or the format of the output is incorrect, your score is <var>0</var>.</p>
+<p>If your output is incorrect, your score is <var>0</var>. For example, if the output sequence <var>P_{1}, P_{2}, \ldots, P_{N}</var> is not permutation of <var>1, 2, \ldots, N</var> or the format of the output is incorrect, your score is <var>0</var>.</p>
 <p>If your output is correct, your score is calculated as follows. Let <var>Z</var> (degree) be the minimum angle of the polygonal line at the <var>N - 2</var> checkpoints, except for the starting checkpoint and the last checkpoint. Then your score <var>S</var> is calculated by the following formula.</p>
 <ul>
 <li>If <var>Z \ge Z_{0}</var>, your score is <var>S</var>.</li>
@@ -100,7 +100,7 @@ The <code>GetAngle</code> is the same as the function used by the grader.</p>
 </ul>
 <p>Here the function <var>f(\alpha )</var> (<var>0 \le \alpha \le1</var>) is defined by</p>
 <p><var>f(\alpha) = 4\alpha^4 + \alpha</var>.</p>
-<p>Your score for this task is the sum of your scores for the 6 input data, rounded to the nearest integer.</p>
+<p>Your score for this task is the sum of your scores for the <var>6</var> input data, rounded to the nearest integer.</p>
 <p>For each input data, the values of <var>N, Z_{0}</var> and the score are given in the following table.</p>
 <div class="joisc2021-aerobatics-en-table" markdown="1">
 <table>

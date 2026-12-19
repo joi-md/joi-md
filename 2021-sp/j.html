@@ -5,9 +5,9 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>In IOI Park, <var>N</var> events will be held soon. The events are numbered from 1 to <var>N</var>. The <var>i</var>-th event (<var>1 \le i \le N</var>) will start at time <var>L_{i} + 0.1</var> and finish at time <var>R_{i} - 0.1</var>. Here <var>L_{i}</var> and <var>R_{i}</var> are integers.</p>
+<p>In IOI Park, <var>N</var> events will be held soon. The events are numbered from <var>1</var> to <var>N</var>. The <var>i</var>-th event (<var>1 \le i \le N</var>) will start at time <var>L_{i} + 0.1</var> and finish at time <var>R_{i} - 0.1</var>. Here <var>L_{i}</var> and <var>R_{i}</var> are integers.</p>
 <p>JOI-kun will attend exactly <var>K</var> events among them. It is forbidden to enter an event after it starts, or to leave an event before it finishes. We ignore the time to move between the locations of events.</p>
-<p>JOI-kun wants to attend events with small indices. More precisely, let <var>a_{1}, \ldots, a_{K}</var> (<var>1 \le a_{1} &lt; \cdots &lt; a_{K} \le N</var>) be the indices of the events JOI-kun will attend. Then (<var>a_{1}, \ldots, a_{K}</var>) should be the smallest possible sequence in lexicographic order. Here, a sequence (<var>a_{1}, \ldots, a_{K}</var>) is smaller than another sequence (<var>b_{1}, \ldots, b_{K}</var>) in lexicographic order iff there exists <var>j</var> (<var>1 \le j \le K</var>) satisfying both “<var>a_{ℓ}= b_{ℓ}</var> for every <var>1 \le ℓ\le j - 1</var>” and “<var>a_{j} &lt; b_{j}</var>.”</p>
+<p>JOI-kun wants to attend events with small indices. More precisely, let <var>a_{1}, \ldots, a_{K}</var> (<var>1 \le a_{1} &lt; \cdots &lt; a_{K} \le N</var>) be the indices of the events JOI-kun will attend. Then <var>(a_{1}, \ldots, a_{K})</var> should be the smallest possible sequence in lexicographic order. Here, a sequence <var>(a_{1}, \ldots, a_{K})</var> is smaller than another sequence <var>(b_{1}, \ldots, b_{K})</var> in lexicographic order iff there exists <var>j</var> (<var>1 \le j \le K</var>) satisfying both “<var>a_{ℓ}= b_{ℓ}</var> for every <var>1 \le ℓ\le j - 1</var>” and “<var>a_{j} &lt; b_{j}</var>.”</p>
 <p>Write a program which, given the information of the events and the number <var>K</var> of events JOI-kun will attend, determines whether JOI-kun will be able to attend <var>K</var> events or not. If it is possible for JOI-kun to attend <var>K</var> events, the program should calculate the <var>K</var> events JOI-kun will attend.</p>
 </section>
 </div>
@@ -31,7 +31,7 @@
 <section>
 <h3>Output</h3>
 <p>If JOI-kun will not be able to attend <var>K</var> events, output one line containing <code>-1</code> to the standard output.</p>
-<p>If JOI-kun will be able to attend <var>K</var> events, output <var>K</var> lines to the standard output. Let <var>a_{1}, \ldots, a_{K}</var> (<var>1 \le a_{1} &lt; \cdots &lt; a_{K} \le N</var>) be the indices of the events JOI-kun will attend. The <var>j</var>-th line (<var>1 \le j \le K</var>) of output should contain <var>a_{j}</var>. Here (<var>a_{1}, \ldots, a_{K}</var>) should be the smallest possible sequence in lexicographic order.</p>
+<p>If JOI-kun will be able to attend <var>K</var> events, output <var>K</var> lines to the standard output. Let <var>a_{1}, \ldots, a_{K}</var> (<var>1 \le a_{1} &lt; \cdots &lt; a_{K} \le N</var>) be the indices of the events JOI-kun will attend. The <var>j</var>-th line (<var>1 \le j \le K</var>) of output should contain <var>a_{j}</var>. Here <var>(a_{1}, \ldots, a_{K})</var> should be the smallest possible sequence in lexicographic order.</p>
 </section>
 </div>
 </div>
@@ -86,12 +86,12 @@
 4
 5
 </pre>
-<p>There are 2 ways for JOI-kun to attend exactly 4 events.</p>
+<p>There are <var>2</var> ways for JOI-kun to attend exactly <var>4</var> events.</p>
 <ul>
 <li>JOI-kun will attend the events <var>1</var>, <var>3</var>, <var>4</var>, <var>5</var>.</li>
 <li>JOI-kun will attend the events <var>2</var>, <var>3</var>, <var>4</var>, <var>5</var>.</li>
 </ul>
-<p>Since the sequence (<var>1</var>, <var>3</var>, <var>4</var>, <var>5</var>) is smaller than the sequence (<var>2</var>, <var>3</var>, <var>4</var>, <var>5</var>) in lexicographic order, output <var>1</var>, <var>3</var>, <var>4</var>, <var>5</var>.</p>
+<p>Since the sequence <var>(1, 3, 4, 5)</var> is smaller than the sequence <var>(2, 3, 4, 5)</var> in lexicographic order, output <var>1</var>, <var>3</var>, <var>4</var>, <var>5</var>.</p>
 </section>
 </div>
 
@@ -112,7 +112,7 @@
 <h3>Sample Output 2</h3>
 <pre>-1
 </pre>
-<p>Since it is impossible for JOI-kun to attend exactly 3 events, output <code>-1</code>.</p>
+<p>Since it is impossible for JOI-kun to attend exactly <var>3</var> events, output <code>-1</code>.</p>
 </section>
 </div>
 

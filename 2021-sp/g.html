@@ -11,7 +11,7 @@
 <section>
 <h3>Problem Statement</h3>
 <p>Anna and Bruno are archaeologists. They excavate ruins of IOI Kingdom. In the ruin A, Anna discovered the layout of an old machine. In the ruin B, Bruno discovered the actual machine.</p>
-<p>This machine consists of <var>N</var> devices. The devices are attached to an electric wire in a row. There are three types of devices called <code>X</code>, <code>Y</code>, <code>Z</code>. From the left, the devices are numbered from 0 through <var>N - 1</var>. The type of the device <var>i</var> (<var>0 \le i \le N - 1</var>) is <var>S_{i}</var>. In other words, <var>S_{i}</var> is either <code>X</code>, <code>Y</code>, or <code>Z</code>.</p>
+<p>This machine consists of <var>N</var> devices. The devices are attached to an electric wire in a row. There are three types of devices called <code>X</code>, <code>Y</code>, <code>Z</code>. From the left, the devices are numbered from <var>0</var> through <var>N - 1</var>. The type of the device <var>i</var> (<var>0 \le i \le N - 1</var>) is <var>S_{i}</var>. In other words, <var>S_{i}</var> is either <code>X</code>, <code>Y</code>, or <code>Z</code>.</p>
 <p>Since the machine is too big, Bruno decided to remove the devices, one by one, from the machine. However, since the devices interact with each other by an electric wire, he must be very careful about the order of removal.</p>
 <p>Concerning a way to remove a device from the machine, we define the following.</p>
 <ul>
@@ -19,7 +19,7 @@
 <li>Any other way to remove a device from the machine is not a good removal.</li>
 </ul>
 <p>Bruno has to remove all of the <var>N</var> devices from the machine so that the number of good removals is the maximum possible. However, since the three types of devices look similar, he cannot distinguish the types of the devices.</p>
-<p>Since Anna has the layout of the machine, she knows the type of each device attached to the machine. Thus, she will use a transmitter to help Bruno. Using the transmitter, she can send a sequence of characters. Each character she can send is either 0 or 1.</p>
+<p>Since Anna has the layout of the machine, she knows the type of each device attached to the machine. Thus, she will use a transmitter to help Bruno. Using the transmitter, she can send a sequence of characters. Each character she can send is either <var>0</var> or <var>1</var>.</p>
 <p>Write a program which implements Anna’s strategy and Bruno’s strategy so that the number of good removals is the maximum possible. In this task, if the number of characters sent by Anna to Bruno is smaller, your will get higher score.</p>
 </section>
 </div>
@@ -40,9 +40,9 @@
 <p>Your program can call the following function.</p>
 <ul>
 <li><code>void Send(int a)</code>
-    Using this function, Anna sends a character, 0 or 1, to Bruno.<ul>
-<li>The parameter <code>a</code> is an information sent to Bruno. It should be 0 or 1. If this condition is not satisfied, your program is judged as Wrong Answer [1].</li>
-<li>The function <code>Send</code> should not be called more than 200 000 times. If it is called more than 200 000 times, your program is judged as Wrong Answer [2].</li>
+    Using this function, Anna sends a character, <var>0</var> or <var>1</var>, to Bruno.<ul>
+<li>The parameter <code>a</code> is an information sent to Bruno. It should be <var>0</var> or <var>1</var>. If this condition is not satisfied, your program is judged as Wrong Answer [1].</li>
+<li>The function <code>Send</code> should not be called more than <var>200\,000</var> times. If it is called more than <var>200\,000</var> times, your program is judged as Wrong Answer [2].</li>
 </ul>
 </li>
 </ul>
@@ -51,8 +51,8 @@
 <li><code>void Bruno(int N, int L, std::vector&lt;int&gt; A)</code>
     After the function <code>Anna</code> is called, this function is called exactly once.<ul>
 <li>The parameter <code>N</code> is the number of devices <var>N</var>.</li>
-<li>The parameter <code>L</code> is the number <var>L</var> of characters, 0 or 1, sent by Anna.</li>
-<li>The parameter <code>A</code> is an array of length <var>L</var>. It means Anna sent the sequence <code>A[0],A[1],...,A[L-1]</code> of characters to Bruno, in this order. Each character of the sequence is either 0 or 1.</li>
+<li>The parameter <code>L</code> is the number <var>L</var> of characters, <var>0</var> or <var>1</var>, sent by Anna.</li>
+<li>The parameter <code>A</code> is an array of length <var>L</var>. It means Anna sent the sequence <code>A[0],A[1],...,A[L-1]</code> of characters to Bruno, in this order. Each character of the sequence is either <var>0</var> or <var>1</var>.</li>
 </ul>
 </li>
 </ul>
@@ -207,16 +207,16 @@ X Y X Z
 </tbody>
 </table>
 </div>
-<p>In these sample function calls, the 4 devices will be removed by the following way.</p>
+<p>In these sample function calls, the <var>4</var> devices will be removed by the following way.</p>
 <ol>
-<li>In the beginning, the 4 devices are <code>X Y X Z</code>.</li>
-<li>Bruno removes the device 2. The devices become <code>X Y - Z</code>. Here <code>-</code> means the device in this position was already removed.</li>
+<li>In the beginning, the <var>4</var> devices are <code>X Y X Z</code>.</li>
+<li>Bruno removes the device <var>2</var>. The devices become <code>X Y - Z</code>. Here <code>-</code> means the device in this position was already removed.</li>
 <li>Bruno removes the device <var>1</var>. The devices become <code>X - - Z</code>. Since <var>(x, y, z) = (0, 1, 3)</var> satisfies the condition, it is a good removal.</li>
-<li>Bruno removes the device 0. The devices become <code>- - - Z</code>.</li>
-<li>Finally, Bruno removes the device 3. The devices become <code>- - - -</code>.</li>
+<li>Bruno removes the device <var>0</var>. The devices become <code>- - - Z</code>.</li>
+<li>Finally, Bruno removes the device <var>3</var>. The devices become <code>- - - -</code>.</li>
 </ol>
-<p>The number of good removals is 1.</p>
-<p>In this sample input, the number of good removals cannot be greater than 1.</p>
+<p>The number of good removals is <var>1</var>.</p>
+<p>In this sample input, the number of good removals cannot be greater than <var>1</var>.</p>
 <style>
 .joisc2021-ancient-machine-en-table { position:relative;max-width:100%;overflow-x:auto;margin:1em 0; }
 .joisc2021-ancient-machine-en-table table { display:table;width:auto;max-width:none;overflow:visible;border-collapse:collapse;margin:0; }

@@ -10,9 +10,9 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>JOI Store sells <var>N</var> items, numbered from 0 through <var>N - 1</var>. The price of the item <var>i</var> (<var>0 \le i \le N - 1</var>) is <var>P_{i}</var>. The prices of any two items are different.</p>
+<p>JOI Store sells <var>N</var> items, numbered from <var>0</var> through <var>N - 1</var>. The price of the item <var>i</var> (<var>0 \le i \le N - 1</var>) is <var>P_{i}</var>. The prices of any two items are different.</p>
 <p>Anna comes to JOI Store for shopping. Among the items whose indices are between <var>L</var> and <var>R</var>, inclusive, Anna wants to buy the cheapest one. Since Anna does not know the price of each item, she will communicate with Bruno, a clerk of JOI Store, to decide which item to buy. Bruno knows the price of every item, but he does not know the values of <var>L</var> and <var>R</var>.</p>
-<p>Anna and Bruno will use a telecommunication device to send characters. Every character they will send is 0 or 1. Anna can send at most 18 characters to Bruno, and Bruno can send at most 10 000 characters to Anna. Bruno wants to send as few characters as possible.</p>
+<p>Anna and Bruno will use a telecommunication device to send characters. Every character they will send is <var>0</var> or <var>1</var>. Anna can send at most <var>18</var> characters to Bruno, and Bruno can send at most <var>10\,000</var> characters to Anna. Bruno wants to send as few characters as possible.</p>
 <p>The values of <var>N, L</var>, and <var>R</var> will be given to Anna, and the value of <var>N</var> and the price of each item will be given to Bruno. Write program which implements Anna’s strategy and Bruno’s strategy so that Anna can decide which item to buy.</p>
 </section>
 </div>
@@ -31,7 +31,7 @@
 </li>
 <li><code>void ReceiveA(bool x)</code>
     This function is called every time when Bruno sends a character to Anna.<ul>
-<li>The parameter <code>x</code> denotes the character sent by Bruno to Anna. Here <code>true</code> denotes the character 1, and <code>false</code> denotes the character 0.</li>
+<li>The parameter <code>x</code> denotes the character sent by Bruno to Anna. Here <code>true</code> denotes the character <var>1</var>, and <code>false</code> denotes the character <var>0</var>.</li>
 </ul>
 </li>
 <li><code>int Answer()</code>
@@ -44,7 +44,7 @@
 <ul>
 <li><code>void SendA(bool y)</code>
     Anna can send a character to Bruno by this function.<ul>
-<li>The parameter <code>y</code> denotes the character sent by Anna to Bruno. Here <code>true</code> denotes the character 1, and <code>false</code> denotes the character 0.</li>
+<li>The parameter <code>y</code> denotes the character sent by Anna to Bruno. Here <code>true</code> denotes the character <var>1</var>, and <code>false</code> denotes the character <var>0</var>.</li>
 </ul>
 </li>
 </ul>
@@ -58,7 +58,7 @@
 </li>
 <li><code>void ReceiveB(bool y)</code>
     This function is called every time when Anna sends a character to Bruno.<ul>
-<li>The parameter <code>y</code> denotes the character sent by Anna to Bruno. Here <code>true</code> denotes the character 1, and <code>false</code> denotes the character 0</li>
+<li>The parameter <code>y</code> denotes the character sent by Anna to Bruno. Here <code>true</code> denotes the character <var>1</var>, and <code>false</code> denotes the character <var>0</var></li>
 </ul>
 </li>
 </ul>
@@ -66,7 +66,7 @@
 <ul>
 <li><code>void SendB(bool x)</code>
     Bruno can send a character to Anna by this function.<ul>
-<li>The parameter <code>x</code> denotes the character sent by Bruno to Anna. Here <code>true</code> denotes the character 1, and <code>false</code> denotes the character 0</li>
+<li>The parameter <code>x</code> denotes the character sent by Bruno to Anna. Here <code>true</code> denotes the character <var>1</var>, and <code>false</code> denotes the character <var>0</var></li>
 </ul>
 </li>
 </ul>
@@ -77,7 +77,7 @@
 <li>Whenever <code>SendB</code> is called during executions of <code>ReceiveB</code>, the sent character is pushed to <var>Q_{X}</var>.</li>
 <li>If both of the queues are empty, <code>Answer</code> is called, and the program will be terminated.</li>
 </ul>
-<p>Anna should not send more than <var>18</var> characters to Bruno. If it exceeds, your program is judged as Wrong Answer [3]. Bruno should not send more than 10 000 characters to Anna. If it exceeds, your program is judged as Wrong Answer [4].</p>
+<p>Anna should not send more than <var>18</var> characters to Bruno. If it exceeds, your program is judged as Wrong Answer [3]. Bruno should not send more than <var>10\,000</var> characters to Anna. If it exceeds, your program is judged as Wrong Answer [4].</p>
 </section>
 </div>
 

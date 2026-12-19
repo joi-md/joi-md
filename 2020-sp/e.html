@@ -7,7 +7,7 @@
 <h3>Problem Statement</h3>
 <p>Joitter is a trending social media where you can share your memories with your friends.</p>
 <p>In Joitter, you can follow other users. For example, when a user <var>a</var> follows another user <var>b</var>, user <var>a</var> can read user <var>b</var>’s posts on the timeline. In this case, it is possible that user <var>b</var> follows back user <var>a</var> or not. However, it is impossible that user <var>a</var> follows him/herself or user <var>a</var> follows a particular user <var>b</var> more than once.</p>
-<p><var>N</var> users, consisting of user 1, user 2, <var>\ldots</var>, user <var>N</var>, have started using Joitter. At first, none of them follows any other users.</p>
+<p><var>N</var> users, consisting of user <var>1</var>, user <var>2</var>, <var>\ldots</var>, user <var>N</var>, have started using Joitter. At first, none of them follows any other users.</p>
 <p>From now on, for <var>M</var> days, following events occur: user <var>A_{i}</var> follows user <var>B_{i}</var> on the <var>i</var>-th day (<var>1 \le i \le M</var>).</p>
 <p>The official of Joitter is planning to hold a social exchange event on its service once during the <var>M</var> days. A social exchange event occurs as follows:</p>
 <ol>
@@ -101,12 +101,12 @@
 9
 </pre>
 <ul>
-<li>On day 1, user 1 follows user 2. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is 1.</li>
-<li>On day 2, user 2 follows user 3. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is 2.</li>
-<li>On day 3, user 3 follows user 2. User 1 would follow user 3 in the social exchange event falling on the day. In this case, the total sum is 4 and this is the largest possible value of the total sum.</li>
-<li>On day 4, user 1 follows user 3. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is 4.</li>
-<li>On day 5, user 3 follows user 4. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is 5.</li>
-<li>On day <var>6</var>, user <var>4</var> follows user <var>3</var>. User <var>1</var> would follow user <var>4</var>, user <var>2</var> would follow user <var>4</var>, and user <var>4</var> would follow user 2 in the social exchange event falling on the day. In this case, the total sum is 9 and this is the largest possible value of the total sum.</li>
+<li>On day <var>1</var>, user <var>1</var> follows user <var>2</var>. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is <var>1</var>.</li>
+<li>On day <var>2</var>, user <var>2</var> follows user <var>3</var>. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is <var>2</var>.</li>
+<li>On day <var>3</var>, user <var>3</var> follows user <var>2</var>. User <var>1</var> would follow user <var>3</var> in the social exchange event falling on the day. In this case, the total sum is <var>4</var> and this is the largest possible value of the total sum.</li>
+<li>On day <var>4</var>, user <var>1</var> follows user <var>3</var>. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is <var>4</var>.</li>
+<li>On day <var>5</var>, user <var>3</var> follows user <var>4</var>. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is <var>5</var>.</li>
+<li>On day <var>6</var>, user <var>4</var> follows user <var>3</var>. User <var>1</var> would follow user <var>4</var>, user <var>2</var> would follow user <var>4</var>, and user <var>4</var> would follow user <var>2</var> in the social exchange event falling on the day. In this case, the total sum is <var>9</var> and this is the largest possible value of the total sum.</li>
 </ul>
 </section>
 </div>

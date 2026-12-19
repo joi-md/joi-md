@@ -10,7 +10,7 @@
 <li>Let <var>T_{i}</var> (<var>1 \le i \le N</var>) be the string obtained from <var>S</var> by deleting the <var>i</var>-th character and removing the gap. For each <var>j</var> (<var>1 \le j \le M</var>), the relation <var>T_{A_{j}} \le T_{B_{j}}</var> holds.</li>
 </ul>
 <p>Here, <var>T_{A_{j}} \le T_{B_{j}}</var> means either <var>T_{A_{j}}</var> is equal to <var>T_{B_{j}}</var>, or <var>T_{A_{j}}</var> is smaller than <var>T_{B_{j}}</var> in the lexicographic order (alphabetical order).</p>
-<p>Write a program which, given information on the string <var>S</var> remembered by President K, calculates the number of strings <var>S</var> modulo 1 000 000 007 which do not contradict given information.</p>
+<p>Write a program which, given information on the string <var>S</var> remembered by President K, calculates the number of strings <var>S</var> modulo <var>1\,000\,000\,007</var> which do not contradict given information.</p>
 </section>
 </div>
 
@@ -33,7 +33,7 @@
 <div class="part">
 <section>
 <h3>Output</h3>
-<p>Write one line to the standard output. The output should contain the number of strings <var>S</var> modulo 1 000 000 007 which do not contradict given information.</p>
+<p>Write one line to the standard output. The output should contain the number of strings <var>S</var> modulo <var>1\,000\,000\,007</var> which do not contradict given information.</p>
 </section>
 </div>
 </div>
@@ -86,7 +86,7 @@
 <h3>Sample Output 1</h3>
 <pre>5876
 </pre>
-<p>For example, if the string <var>S</var> is <code>bab</code>, we have <var>T_{1} = {}</var><code>ab</code>，<var>T_{2} = {}</var><code>bb</code>，<var>T_{3} = {}</var><code>ba</code>. The relations <var>T_{1} \le T_{3}</var> and <var>T_{3} \le T_{2}</var> hold. This string does not contradict given information. In total, there are 5876 strings <var>S</var> which do not contradict given information. Therefore, output 5876.</p>
+<p>For example, if the string <var>S</var> is <code>bab</code>, we have <var>T_{1} = {}</var><code>ab</code>，<var>T_{2} = {}</var><code>bb</code>，<var>T_{3} = {}</var><code>ba</code>. The relations <var>T_{1} \le T_{3}</var> and <var>T_{3} \le T_{2}</var> hold. This string does not contradict given information. In total, there are <var>5876</var> strings <var>S</var> which do not contradict given information. Therefore, output <var>5876</var>.</p>
 <p>On the other hand, for example, if the strings <var>S</var> is <code>aab</code>, we have <var>T_{1} = {}</var><code>ab</code>，<var>T_{2} = {}</var><code>ab</code>，<var>T_{3} = {}</var><code>aa</code>. The relation <var>T_{1} \le T_{3}</var> does not hold. Therefore, this string contradicts given information.</p>
 <p>This sample input satisfies the constraints of all the subtasks.</p>
 </section>
@@ -111,7 +111,7 @@
 <h3>Sample Output 2</h3>
 <pre>656981
 </pre>
-<p>This sample input satisfies the constraints of Subtasks <var>1</var>, <var>2</var>, <var>4</var>, <var>5</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 4, 5</var>.</p>
 </section>
 </div>
 
@@ -137,8 +137,8 @@
 <h3>Sample Output 3</h3>
 <pre>206289833
 </pre>
-<p>The number of strings <var>S</var> which do not contradict given information is <var>824\,206\,295\,601</var>. Therefore, output 206 289 833, which is the remainder of 824 206 295 601 when divided by 1 000 000 007.</p>
-<p>This sample input satisfies the constraints of Subtasks <var>1</var>, <var>2</var>, <var>4</var>, <var>5</var>.</p>
+<p>The number of strings <var>S</var> which do not contradict given information is <var>824\,206\,295\,601</var>. Therefore, output <var>206\,289\,833</var>, which is the remainder of <var>824\,206\,295\,601</var> when divided by <var>1\,000\,000\,007</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 4, 5</var>.</p>
 </section>
 </div>
 

@@ -10,12 +10,12 @@
 <li> The skewer consists of <var>s_N</var> dumplings arranged in a single column from top to bottom.
 <li> Each dumpling is either <strong>sweet</strong> or <strong>spicy</strong>. The taste of each dumpling can be described as follows.
 <ul>
-<li> If <var>i</var> is an odd integer satisfying <var>1 \leq i \leq N</var>, then the dumplings from the <var>(s_{i-1} + 1)</var>-th to the <var>s_i</var>-th from the top are sweet.
-<li> If <var>i</var> is an even integer satisfying <var>1 \leq i \leq N</var>, then the dumplings from the <var>(s_{i-1} + 1)</var>-th to the <var>s_i</var>-th from the top are spicy.
+<li> If <var>i</var> is an odd integer satisfying <var>1 \leq i \leq N</var>, then the dumplings from the <span style="white-space: nowrap;"><var>(s_{i-1} + 1)</var>-th</span> to the <var>s_i</var>-th from the top are sweet.
+<li> If <var>i</var> is an even integer satisfying <var>1 \leq i \leq N</var>, then the dumplings from the <span style="white-space: nowrap;"><var>(s_{i-1} + 1)</var>-th</span> to the <var>s_i</var>-th from the top are spicy.
 </ul>
 </ul>
 
-<p>When eating this skewer of dumplings, Bitaro made <var>Q</var> possible plans. The <var>j</var>-th plan (<var>1 \leq j \leq Q</var>) is represented by integers <var>L_j</var> and <var>R_j</var> satisfying <var>1 \leq L_j \leq R_j \leq N</var>, and in this plan he eats the dumplings from the <var>(s_{L_j-1}+1)</var>-th from the top through the <var>s_{R_j}</var>-th from the top.</p>
+<p>When eating this skewer of dumplings, Bitaro made <var>Q</var> possible plans. The <var>j</var>-th plan (<var>1 \leq j \leq Q</var>) is represented by integers <var>L_j</var> and <var>R_j</var> satisfying <var>1 \leq L_j \leq R_j \leq N</var>, and in this plan he eats the dumplings from the <span style="white-space: nowrap;"><var>(s_{L_j-1}+1)</var>-th</span> from the top through the <var>s_{R_j}</var>-th from the top.</p>
 <p>Also, when eating this skewer, Bitaro decided to divide it into several bites in the following manner. Here, <var>K</var> is a positive integer representing Bitaro's preference for sweetness.</p>
 <ul>
 <li> He eats the dumplings from top to bottom, and each dumpling is eaten exactly once.
@@ -181,7 +181,7 @@
 </ul>
 </ul>
 
-<p>ビ太郎はこの串団子を食べるにあたり，<var>Q</var> 通りの計画を立てた．<var>j</var> 番目 (<var>1 \leqq j \leqq Q</var>) の計画は，<var>1 \leqq L_j \leqq R_j \leqq N</var> を満たす整数 <var>L_j</var>，<var>R_j</var> によって表され，上から <var>s_{L_j - 1} + 1</var> 番目から <var>s_{R_j}</var> 番目までの団子を食べるというものである．</p>
+<p>ビ太郎はこの串団子を食べるにあたり，<var>Q</var> 通りの計画を立てた．<var>j</var> 番目 (<var>1 \leqq j \leqq Q</var>) の計画は，<var>1 \leqq L_j \leqq R_j \leqq N</var> を満たす整数 <var>L_j, R_j</var> によって表され，上から <var>s_{L_j - 1} + 1</var> 番目から <var>s_{R_j}</var> 番目までの団子を食べるというものである．</p>
 <p>また，ビ太郎はこの串団子を食べるにあたり，以下のように何口かに分けて食べることにした．ここで，<var>K</var> はビ太郎の甘さの好みを表す正整数である．</p>
 <ul>
 <li> 団子は上から順に食べ進め，どの団子もちょうど <var>1</var> 回食べる．

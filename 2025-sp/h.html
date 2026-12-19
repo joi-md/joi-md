@@ -7,10 +7,10 @@
 <h3>Problem Statement</h3>
 <p>Chairman K is going to host a series of conferences over <var>N</var> days. Each day, exactly one conference is held, and it takes place in one of the three venues: the main venue A or one of the sub-venues B and C.</p>
 <p>The venue information for each conference is given as a string <var>S</var> consisting of ‘<code>A</code>’, ‘<code>B</code>’, ‘<code>C</code>’, and ‘<code>?</code>’. For the <var>i</var>-th day (<var>1 \le i \le N</var>), if the <var>i</var>-th character of <var>S</var> is ‘<code>A</code>’, the conference is held in venue A. If it is ‘<code>B</code>’, it is held in venue B. If it is ‘<code>C</code>’, it is held in venue C. If it is ‘<code>?</code>’, the venue for the <var>i</var>-th day has not been decided yet. However, since the conferences on the first and <var>N</var>-th days are expected to have many participants, it has already been determined that venue A will be used on those days.</p>
-<p>Chairman K now needs to assign a venue to each undecided conference, choosing one of A, B, or C for each. Additionally, in order to minimize the burden of moving between venues, he wants to minimize the number of indices <var>j</var> (<var>1 \le j \le N - 1</var>) such that the venue for the <var>j</var>-th day differs from the venue for the <var>(j + 1)</var>-th day.</p>
+<p>Chairman K now needs to assign a venue to each undecided conference, choosing one of A, B, or C for each. Additionally, in order to minimize the burden of moving between venues, he wants to minimize the number of indices <var>j</var> (<var>1 \le j \le N - 1</var>) such that the venue for the <var>j</var>-th day differs from the venue for the <span style="white-space: nowrap;"><var>(j + 1)</var>-th</span> day.</p>
 <p>There are <var>Q</var> scenarios to consider regarding the assignment of venues. The <var>k</var>-th scenario (<var>1 \le k \le Q</var>) and the corresponding question are as follows:</p>
 <ul>
-<li>Chairman K has to assign <var>X_{k}</var> undecided conferences to venue A, <var>Y_{k}</var> to venue B, and <var>Z_{k}</var> to venue C. Determine the minimum possible number of indices <var>j</var> such that the venue for the <var>j</var>-th day differs from the venue for the <var>(j + 1)</var>-th day.</li>
+<li>Chairman K has to assign <var>X_{k}</var> undecided conferences to venue A, <var>Y_{k}</var> to venue B, and <var>Z_{k}</var> to venue C. Determine the minimum possible number of indices <var>j</var> such that the venue for the <var>j</var>-th day differs from the venue for the <span style="white-space: nowrap;"><var>(j + 1)</var>-th</span> day.</li>
 </ul>
 <p>Given the information about the venues and scenarios to consider, write a program to answer the questions.</p>
 </section>
@@ -37,7 +37,7 @@
 <div class="part">
 <section>
 <h3>Output</h3>
-<p>Write <var>Q</var> lines to the standard output. In the <var>k</var>-th line (<var>1 \le k \le Q</var>), output the minimum number of indices <var>j</var> such that the venue for the <var>j</var>-th day differs from the venue for the <var>( j + 1)</var>-th day, under the condition that Chairman K assigns <var>X_{k}</var> undecided conferences to venue A, <var>Y_{k}</var> to venue B, and <var>Z_{k}</var> to venue C.</p>
+<p>Write <var>Q</var> lines to the standard output. In the <var>k</var>-th line (<var>1 \le k \le Q</var>), output the minimum number of indices <var>j</var> such that the venue for the <var>j</var>-th day differs from the venue for the <span style="white-space: nowrap;"><var>( j + 1)</var>-th</span> day, under the condition that Chairman K assigns <var>X_{k}</var> undecided conferences to venue A, <var>Y_{k}</var> to venue B, and <var>Z_{k}</var> to venue C.</p>
 </section>
 </div>
 </div>
@@ -63,7 +63,7 @@
 <section>
 <h3>Subtasks</h3>
 <ol>
-<li>(<var>4</var> points) <var>N \le 50</var> and the number of ‘<code>?</code>’ in <var>S</var> is less than or equal to 13.</li>
+<li>(<var>4</var> points) <var>N \le 50</var> and the number of ‘<code>?</code>’ in <var>S</var> is less than or equal to <var>13</var>.</li>
 <li>(<var>7</var> points) <var>N \le 500</var>.</li>
 <li>(<var>13</var> points) <var>N \le 5\,000</var>, <var>Q \le 10</var>.</li>
 <li>(<var>18</var> points) <var>N \le 5\,000</var>.</li>
@@ -95,10 +95,10 @@ A??B??C?A
 4
 4
 </pre>
-<p>In the first scenario, Chairman K has to assign 1 of the 5 undecided conferences to venue A, 3 to venue B, and 1 to venue C. For example, one possible assignment results in the venue information string “<code>ABBBBCCAA</code>”. In this case, the indices <var>j</var> such that the venue for the <var>j</var>-th day differs from the venue for the <var>(j + 1)</var>-th day are <var>1, 5, 7</var>, which means there are <var>3</var> such indices. Since it is impossible to reduce this number to <var>2</var> or fewer, the correct output for the first line is 3.</p>
-<p>In the second scenario, Chairman K has to assign 4 of the 5 undecided conferences to venue A and 1 to venue B. For example, one possible assignment results in the venue information string “<code>AAABBACAA</code>”. In this case, the indices <var>j</var> such that the venue for the <var>j</var>-th day differs from the venue for the <var>(j + 1)</var>-th day are 3, 5, 6, 7, which means there are 4 such indices. Since it is impossible to reduce this number to 3 or fewer, the correct output for the second line is 4.</p>
-<p>In the third scenario, Chairman K has to assign all 5 undecided conferences to venue C. The indices <var>j</var> such that the venue for the <var>j</var>-th day differs from the venue for the <var>(j + 1)</var>-th day are 1, 3, 4, 8, which means there are 4 such indices. Therefore, the correct output for the third line is 4.</p>
-<p>This sample input satisfies the constraints of subtasks 1, 2, 3, 4, 5, and 8.</p>
+<p>In the first scenario, Chairman K has to assign <var>1</var> of the <var>5</var> undecided conferences to venue A, <var>3</var> to venue B, and <var>1</var> to venue C. For example, one possible assignment results in the venue information string “<code>ABBBBCCAA</code>”. In this case, the indices <var>j</var> such that the venue for the <var>j</var>-th day differs from the venue for the <span style="white-space: nowrap;"><var>(j + 1)</var>-th</span> day are <var>1, 5, 7</var>, which means there are <var>3</var> such indices. Since it is impossible to reduce this number to <var>2</var> or fewer, the correct output for the first line is <var>3</var>.</p>
+<p>In the second scenario, Chairman K has to assign <var>4</var> of the <var>5</var> undecided conferences to venue A and <var>1</var> to venue B. For example, one possible assignment results in the venue information string “<code>AAABBACAA</code>”. In this case, the indices <var>j</var> such that the venue for the <var>j</var>-th day differs from the venue for the <span style="white-space: nowrap;"><var>(j + 1)</var>-th</span> day are <var>3, 5, 6, 7</var>, which means there are <var>4</var> such indices. Since it is impossible to reduce this number to <var>3</var> or fewer, the correct output for the second line is <var>4</var>.</p>
+<p>In the third scenario, Chairman K has to assign all <var>5</var> undecided conferences to venue C. The indices <var>j</var> such that the venue for the <var>j</var>-th day differs from the venue for the <span style="white-space: nowrap;"><var>(j + 1)</var>-th</span> day are <var>1, 3, 4, 8</var>, which means there are <var>4</var> such indices. Therefore, the correct output for the third line is <var>4</var>.</p>
+<p>This sample input satisfies the constraints of subtasks <var>1, 2, 3, 4, 5, 8</var>.</p>
 </section>
 </div>
 
@@ -194,7 +194,7 @@ ACB??B???BCB??B????B?AAA?BBA
 15
 17
 </pre>
-<p>This sample input satisfies the constraints of subtasks 1, 2, 4, and 8.</p></section>
+<p>This sample input satisfies the constraints of subtasks <var>1, 2, 4, 8</var>.</p></section>
 </div>
 </span>
 <span class="lang-ja">

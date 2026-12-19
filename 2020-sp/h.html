@@ -6,9 +6,9 @@
 <section>
 <h3>Problem Statement</h3>
 <p>IOI Farm is an agricultural farm growing apples. It is famous for being located around a large circular lake.</p>
-<p>In IOI Farm, there are <var>N</var> employees, numbered from 1 to <var>N</var>. There are <var>M</var> apple trees, numbered from 1 to <var>M</var>. The perimeter of the lake is <var>L</var> meter.</p>
+<p>In IOI Farm, there are <var>N</var> employees, numbered from <var>1</var> to <var>N</var>. There are <var>M</var> apple trees, numbered from <var>1</var> to <var>M</var>. The perimeter of the lake is <var>L</var> meter.</p>
 <p>In the beginning, the employee <var>i</var> (<var>1 \le i \le N</var>) is waiting at the distance of <var>A_{i}</var> meter from the northernmost point of the lake, in the clockwise direction. The values of <var>A_{i}</var> (<var>1 \le i \le N</var>) are distinct. The apple tree <var>j</var> (<var>1 \le j \le M</var>) is grown up at the distance of <var>B_{j}</var> meter from the northernmost point of the lake, in the clockwise direction. The values of <var>B_{j}</var> (<var>1 \le j \le M</var>) are distinct. Moreover, there is no apple tree at the initial position of any employee.</p>
-<p>Due to a special breed improvement of the apple trees in IOI Farm, every apple tree can have at most one apple at the same time. Moreover, if an apple is harvested from the apple tree, it will have a new apple exactly after <var>C</var> seconds. At time 0, every apple tree has an apple, and every employee starts walking around the lake in the clockwise direction. The speed of every employee is <var>1</var> meter per second. If an employee arrives at an apple tree with an apple, then the employee will always harvest it (If an apple tree has a new apple at the same time when an employee arrives there, then the employee will harvest it too). We ignore the time it takes for an employee to harvest an apple.</p>
+<p>Due to a special breed improvement of the apple trees in IOI Farm, every apple tree can have at most one apple at the same time. Moreover, if an apple is harvested from the apple tree, it will have a new apple exactly after <var>C</var> seconds. At time <var>0</var>, every apple tree has an apple, and every employee starts walking around the lake in the clockwise direction. The speed of every employee is <var>1</var> meter per second. If an employee arrives at an apple tree with an apple, then the employee will always harvest it (If an apple tree has a new apple at the same time when an employee arrives there, then the employee will harvest it too). We ignore the time it takes for an employee to harvest an apple.</p>
 <p>President K is an stock holder of IOI Farm. Since you are a manager of IOI Farm, President K asked you to report on the efficiency of the employees. More precisely, President K wants to know the following <var>Q</var> values.</p>
 <ul>
 <li>For each <var>k</var> (<var>1 \le k \le Q</var>), the number of apples harvested by the employee <var>V_{k}</var> until time <var>T_{k}</var> (including an apple harvested exactly at time <var>T_{k}</var> if it exists).</li>
@@ -102,13 +102,13 @@
 1
 </pre>
 <ul>
-<li>At time 1, the employee 2 harvests an apple from the apple tree 2, and the employee 3 harvests an apple from the apple tree 1.</li>
+<li>At time <var>1</var>, the employee <var>2</var> harvests an apple from the apple tree <var>2</var>, and the employee <var>3</var> harvests an apple from the apple tree <var>1</var>.</li>
 <li>At time <var>3</var>, the employee <var>2</var> arrives at the apple tree <var>1</var>. Since it has no apple at that time, the employee does no harvest an apple.</li>
-<li>At time 4, the employee 1 harvests an apple from the apple tree 2.</li>
-<li>At time 6, the employee 1 harvests an apple from the apple tree 1. The employee 3 arrives at the apple tree 2, but does not harvest an apple since the apple tree has no apple at that time.</li>
-<li>At time 8, the employee 2 harvests an apple from the apple tree 2. The employee 3 arrives at the apple tree 1, but does not harvest an apple since the apple tree has no apple at that time.</li>
+<li>At time <var>4</var>, the employee <var>1</var> harvests an apple from the apple tree <var>2</var>.</li>
+<li>At time <var>6</var>, the employee <var>1</var> harvests an apple from the apple tree <var>1</var>. The employee <var>3</var> arrives at the apple tree <var>2</var>, but does not harvest an apple since the apple tree has no apple at that time.</li>
+<li>At time <var>8</var>, the employee <var>2</var> harvests an apple from the apple tree <var>2</var>. The employee <var>3</var> arrives at the apple tree <var>1</var>, but does not harvest an apple since the apple tree has no apple at that time.</li>
 </ul>
-<p>As the number of apples harvested by the employee 1 until time 7 (including an apple harvested at time 7) is 2, output 2 in the first line.</p>
+<p>As the number of apples harvested by the employee <var>1</var> until time <var>7</var> (including an apple harvested at time <var>7</var>) is <var>2</var>, output <var>2</var> in the first line.</p>
 </section>
 </div>
 

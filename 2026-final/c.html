@@ -8,7 +8,7 @@
 <h3>Problem Statement</h3>
 <p>President K has prepared a game for the contestants of the JOI Final Stage.
 President K secretly has an <var>N \times N</var> table <var>A</var>, each of whose cells contains a non-negative integer.
-Let <var>A_{i,j}</var> denote the integer written in the cell in the <var>(i + 1)</var>-st row from the top (<var>0 \leq i \leq N - 1</var>) and the <var>(j + 1)</var>-st column from the left (<var>0 \leq j \leq N - 1</var>).
+Let <var>A_{i,j}</var> denote the integer written in the cell in the <span style="white-space: nowrap;"><var>(i + 1)</var>-st</span> row from the top (<var>0 \leq i \leq N - 1</var>) and the <span style="white-space: nowrap;"><var>(j + 1)</var>-st</span> column from the left (<var>0 \leq j \leq N - 1</var>).
 The table <var>A</var> satisfies the following conditions.</p>
 <ul>
 <li> For each <var>i</var> such that <var>0 \leq i \leq N - 1</var>, we have <var>A_{i,i} = 0</var>.
@@ -50,7 +50,7 @@ During the game, the contestants are not allowed to communicate with one another
 <li> President K gives contestant <var>(r, i)</var> the following information.
 <ul>
 <li> the contestant's number <var>(r, i)</var>,
-<li> the information in the <var>(i + 1)</var>-st row of the table <var>A</var>, namely <var>A_{i,0}, A_{i,1}, \dots, A_{i,N-1}</var>,
+<li> the information in the <span style="white-space: nowrap;"><var>(i + 1)</var>-st</span> row of the table <var>A</var>, namely <var>A_{i,0}, A_{i,1}, \dots, A_{i,N-1}</var>,
 <li> the integers <var>B_{r,i,0}, B_{r,i,1}, \dots, B_{r,i,N-1}</var>, each of which is an integer between <var>0</var> and <var>2^{64}-1</var>, inclusive, sent to contestant <var>(r, i)</var> from the contestants in the previous round.
 <ul>
 <li> If <var>r > 0</var>, these integers are determined in interaction 3 described below.
@@ -81,7 +81,7 @@ A smaller number of rounds used yields a higher score
 <ul>
 <li> The argument <code>N</code> represents the number of rows and columns of the table <var>A</var>.
 <li> The arguments <code>r</code> and <code>i</code> represent the contestant number <var>(r, i)</var>.
-<li> The argument <code>A</code> is a sequence of non-negative integers of length <var>N</var>, where <code>A[j]</code> (<var>0 \leq j \leq N - 1</var>) represents the integer <var>A_{i,j}</var> written in the cell in the <var>(i + 1)</var>-st row from the top and the <var>(j + 1)</var>-st column from the left of the table <var>A</var>.
+<li> The argument <code>A</code> is a sequence of non-negative integers of length <var>N</var>, where <code>A[j]</code> (<var>0 \leq j \leq N - 1</var>) represents the integer <var>A_{i,j}</var> written in the cell in the <span style="white-space: nowrap;"><var>(i + 1)</var>-st</span> row from the top and the <span style="white-space: nowrap;"><var>(j + 1)</var>-st</span> column from the left of the table <var>A</var>.
 <li> The argument <code>B</code> is a sequence of non-negative integers of length <var>N</var>, where <code>B[j]</code> (<var>0 \leq j \leq N - 1</var>) represents the integer <var>B_{r,i,j}</var> sent from contestant <var>(r-1, j)</var> to contestant <var>(r, i)</var>.
 If <var>r = 0</var>, then <var>\texttt{B[j]} = 0</var>.
 <li> This function must return a sequence of non-negative integers of length <var>1</var> or <var>N</var>, representing the action taken by contestant <var>(r, i)</var> given the information in the arguments <code>A</code>, <code>B</code>.
@@ -250,13 +250,13 @@ Since the value of <var>X</var> has been answered, the game ends at this point.
 
 <p>Because the answered value of <var>X</var> is correct, the game succeeds.
 The number of rounds used in this game is <var>2</var>.</p>
-<p>This sample input satisfies the constraints of Subtasks <var>3, 4, 5,</var> and <var>6</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>3, 4, 5, 6</var>.</p>
 <p>Among the files downloadable from the contest site, <code>sample-01-in.txt</code> corresponds to Sample Input 1.
 The archive downloadable from the contest site also contains further sample inputs:
 <code>sample-02-in.txt</code>, <code>sample-03-in.txt</code>, and <code>sample-04-in.txt</code>.
 <code>sample-02-in.txt</code> satisfies the constraints of all subtasks,
-<code>sample-03-in.txt</code> satisfies the constraints of Subtasks <var>3, 4, 5,</var> and <var>6</var>,
-and <code>sample-04-in.txt</code> satisfies the constraints of Subtasks <var>4, 5,</var> and <var>6</var>.</p></section>
+<code>sample-03-in.txt</code> satisfies the constraints of Subtasks <var>3, 4, 5, 6</var>,
+and <code>sample-04-in.txt</code> satisfies the constraints of Subtasks <var>4, 5, 6</var>.</p></section>
 </div>
 </span>
 <span class="lang-ja">
@@ -352,7 +352,7 @@ JOI ファイナルステージには <var>R \times N</var> 人の参加者が�
 この関数が同じ引数に対して異なる値を返した場合，<strong>不正解[4]</strong> と判定される．
 <li> 与えられる引数は，ある表 <var>A</var> と提出された関数 <code>strategy</code> を使用してゲームを行った際に実際に表れるものであることが保証される．
 ただし，<strong>ラウンド <var>0, 1, \dots, R - 1</var> の順に呼び出されるとは限らないことに注意せよ．</strong>
-<li> <strong>採点プログラムは 1 回の実行で 1 回以上のゲームを行う．</strong><var>1</var> 回の実行において，この関数は最大 <var>10\,240</var> 回呼び出される．
+<li> <strong>採点プログラムは <var>1</var> 回の実行で <var>1</var> 回以上のゲームを行う．</strong><var>1</var> 回の実行において，この関数は最大 <var>10\,240</var> 回呼び出される．
 </ul>
 </ul>
 

@@ -6,8 +6,8 @@
 <section>
 <h3>Problem Statement</h3>
 <p>Cook Bitaro is participating in a cooking contest. In this contest, a contestant is required to cook two dishes: IOI Donburi and JOI Curry.</p>
-<p>The cooking process of IOI Donburi consists of <var>N</var> steps. The <var>i</var>-th (<var>1 \le i \le N</var>) step takes exactly <var>A_{i}</var> minutes. Initially, he can perform only the first step. To perform the <var>i</var>-th (<var>2 \le i \le N</var>) step, he needs to have finished the <var>(i - 1)</var>-th step.</p>
-<p>The cooking process of JOI Curry consists of <var>M</var> steps. The <var>j</var>-th (<var>1 \le j \le M</var>) step takes exactly <var>B_{j}</var> minutes. Initially, he can perform only the first step. To perform the <var>j</var>-th (<var>2 \le j \le M</var>) step, he needs to have finished the <var>( j - 1)</var>-th step.</p>
+<p>The cooking process of IOI Donburi consists of <var>N</var> steps. The <var>i</var>-th (<var>1 \le i \le N</var>) step takes exactly <var>A_{i}</var> minutes. Initially, he can perform only the first step. To perform the <var>i</var>-th (<var>2 \le i \le N</var>) step, he needs to have finished the <span style="white-space: nowrap;"><var>(i - 1)</var>-th</span> step.</p>
+<p>The cooking process of JOI Curry consists of <var>M</var> steps. The <var>j</var>-th (<var>1 \le j \le M</var>) step takes exactly <var>B_{j}</var> minutes. Initially, he can perform only the first step. To perform the <var>j</var>-th (<var>2 \le j \le M</var>) step, he needs to have finished the <span style="white-space: nowrap;"><var>( j - 1)</var>-th</span> step.</p>
 <p>The steps need concentration, so if he starts performing a step, he cannot perform other steps until he finishes it. Between steps, he may switch from a dish to the other dish. Once the contest starts, he cannot take a rest until he completes two dishes.</p>
 <p>By the way, in this contest, a contestant is given artistic scores as follows.</p>
 <ul>
@@ -103,18 +103,18 @@
 <h3>Sample Output 1</h3>
 <pre>6
 </pre>
-<p>This sample input satisfies the constraints for Subtask 2.</p>
+<p>This sample input satisfies the constraints for Subtask <var>2</var>.</p>
 <p>In this sample input, Bitaro can perform the steps of cooking as follows, for example:</p>
 <ol>
-<li>He performs the 1st step of JOI Curry. He finishes it <var>3</var> minutes after the contest starts. Since this is within 6 minutes, he gains 1 point.</li>
-<li>He performs the 1st step of IOI Donburi. He finishes it 5 minutes after the contest starts. Since this is not within 1 minute, he gains no artistic scores.</li>
-<li>He performs the 2nd step of IOI Donburi. He finishes it 8 minutes after the contest starts. Since this is within 8 minutes, he gains 1 point.</li>
-<li>He performs the 2nd step of JOI Curry. He finishes it <var>10</var> minutes after the contest starts. Since this is within 11 minutes, he gains 1 point.</li>
-<li>He performs the 3rd step of IOI Donburi. He finishes it 12 minutes after the contest starts. Since this is within 13 minutes, he gains 1 point.</li>
-<li>He performs the 4th step of IOI Donburi. He finishes it 13 minutes after the contest starts. Since this is within 13 minutes, he gains 1 point.</li>
-<li>He performs the 3rd step of JOI Curry. He finishes it <var>15</var> minutes after the contest starts. Since this is within 15 minutes, he gains 1 point.</li>
+<li>He performs the 1st step of JOI Curry. He finishes it <var>3</var> minutes after the contest starts. Since this is within <var>6</var> minutes, he gains <var>1</var> point.</li>
+<li>He performs the 1st step of IOI Donburi. He finishes it <var>5</var> minutes after the contest starts. Since this is not within <var>1</var> minute, he gains no artistic scores.</li>
+<li>He performs the 2nd step of IOI Donburi. He finishes it <var>8</var> minutes after the contest starts. Since this is within <var>8</var> minutes, he gains <var>1</var> point.</li>
+<li>He performs the 2nd step of JOI Curry. He finishes it <var>10</var> minutes after the contest starts. Since this is within <var>11</var> minutes, he gains <var>1</var> point.</li>
+<li>He performs the 3rd step of IOI Donburi. He finishes it <var>12</var> minutes after the contest starts. Since this is within <var>13</var> minutes, he gains <var>1</var> point.</li>
+<li>He performs the 4th step of IOI Donburi. He finishes it <var>13</var> minutes after the contest starts. Since this is within <var>13</var> minutes, he gains <var>1</var> point.</li>
+<li>He performs the 3rd step of JOI Curry. He finishes it <var>15</var> minutes after the contest starts. Since this is within <var>15</var> minutes, he gains <var>1</var> point.</li>
 </ol>
-<p>Here the total artistic scores are 6 points. He cannot gain more than 6 points, so output 6.</p>
+<p>Here the total artistic scores are <var>6</var> points. He cannot gain more than <var>6</var> points, so output <var>6</var>.</p>
 </section>
 </div>
 
@@ -143,7 +143,7 @@
 <h3>Sample Output 2</h3>
 <pre>63
 </pre>
-<p>This sample input satisfies the constraints for Subtask 1.</p>
+<p>This sample input satisfies the constraints for Subtask <var>1</var>.</p>
 </section>
 </div>
 

@@ -22,13 +22,13 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>JOI-kun is a professional confectioner making dangos (Japanese dumplings). In JOI-kun’s shop, the colors of dangos are specified. There are <var>N</var> colors of dangos, numbered from 1 to <var>N</var>.</p>
+<p>JOI-kun is a professional confectioner making dangos (Japanese dumplings). In JOI-kun’s shop, the colors of dangos are specified. There are <var>N</var> colors of dangos, numbered from <var>1</var> to <var>N</var>.</p>
 <p>A beautiful dango stick is a famous item in JOI-kun’s shop. A beautiful dango stick is made of <var>N</var> dangos of different colors skewered with a stick.</p>
 <p>For each of the <var>N</var> colors, JOI-kun has <var>M</var> dangos of that color. Therefore, JOI-kun has <var>N \times M</var> dangos in total. These dangos are numbered from <var>1</var> to <var>N \times M</var>. Using these dangos and <var>M</var> sticks, JOI-kun wants to make <var>M</var> beautiful skewered dango sticks.</p>
 <p>To avoid a mistake about the colors of the dangos, JOI-kun will use a dango checker. If JOI-kun inputs the indices of some dangos, the dango checker answers the maximum number of beautiful dango sticks he can make using the dangos in the input and sufficiently many sticks.</p>
 <p>Using the dango checker several times, JOI-kun wants to divide the <var>N \times M</var> dangos into <var>M</var> groups. Every group should consist of <var>N</var> dangos, and contain a dango of each color.</p>
-<p>JOI-kun wants to divide the <var>N \times M</var> dangos into <var>M</var> groups using the dango checker at most 50 000 times.</p>
-<p>Write a program which, given information of the dangos, implements JOI-kun’s strategy to divide the dangos into groups using the the dango checker at most 50 000 times.</p>
+<p>JOI-kun wants to divide the <var>N \times M</var> dangos into <var>M</var> groups using the dango checker at most <var>50\,000</var> times.</p>
+<p>Write a program which, given information of the dangos, implements JOI-kun’s strategy to divide the dangos into groups using the the dango checker at most <var>50\,000</var> times.</p>
 </section>
 </div>
 
@@ -50,16 +50,16 @@
     Using this function, your program asks questions to the dango checker.<ul>
 <li>The parameter <code>x</code> is the list of the indices of the dangos sent to the dango checker.</li>
 <li>The return value is the maximum number of beautiful dango sticks JOI-kun can make using the dangos specified by the parameter <code>x</code> and sufficiently many sticks.</li>
-<li>Each element of the parameter <code>x</code> should be between 1 and <var>N \times M</var>, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [1].</li>
+<li>Each element of the parameter <code>x</code> should be between <var>1</var> and <var>N \times M</var>, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [1].</li>
 <li>The elements of the parameter <code>x</code> should be different from each other. If this condition is not satisfied, your program is judged as Wrong Answer [2].</li>
-<li>It is not allowed to call the function <code>Query</code> more than 50 000 times. If the function <code>Query</code> is called more than 50 000 times, your program is judged as Wrong Answer [3].</li>
+<li>It is not allowed to call the function <code>Query</code> more than <var>50\,000</var> times. If the function <code>Query</code> is called more than <var>50\,000</var> times, your program is judged as Wrong Answer [3].</li>
 </ul>
 </li>
 <li><code>void Answer(const std::vector&lt;int&gt; &amp;a)</code>
     Using this function, your program answers groups of dangos to make beautiful dango sticks.<ul>
 <li>The parameter <code>a</code> is the list of the indices of dangos for a beautiful dango stick.</li>
 <li>The length of the parameter <code>a</code> should be <var>N</var>. If this condition is not satisfied, your program is judged as Wrong Answer [4].</li>
-<li>Every element of the parameter <code>a</code> should be between 1 and <var>N \times M</var>, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [5].</li>
+<li>Every element of the parameter <code>a</code> should be between <var>1</var> and <var>N \times M</var>, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [5].</li>
 <li>Throughout the process, no value should appear in a more than once. If this condition is not satisfied, your program is judged as Wrong Answer [6].</li>
 <li>If it is impossible to make a beautiful dango stick using the dangos specified by <code>a</code> and a stick, your program is judged as Wrong Answer [7].</li>
 <li>The function <code>Answer</code> should be called exactly <var>M</var> times. If the number of function calls to <code>Answer</code> is different from <var>M</var> when the function <code>Solve</code> terminates, your program is judged as Wrong Answer <var>[8]</var>.</li>
@@ -98,7 +98,7 @@
 <pre><var>N</var> <var>M</var>
 <var>C_{1}</var> <var>C_{2}</var> <var>\cdots</var> <var>C_{N\times M}</var>
 </pre>
-<p>Here <var>C_{i}</var> (<var>1 \le i \le N \times M</var>) is the color of the dango <var>i</var>. It is an integer between 1 and <var>N</var>, inclusive.</p>
+<p>Here <var>C_{i}</var> (<var>1 \le i \le N \times M</var>) is the color of the dango <var>i</var>. It is an integer between <var>1</var> and <var>N</var>, inclusive.</p>
 </section>
 </div>
 
@@ -207,7 +207,7 @@
 </table>
 </div>
 <p>Note that this sample input does not satisfy the constraints of any subtask.</p>
-<p>Among the files which can be downloaded from the contest webpage, <code>sample-02.txt</code> satisfies the constraints of Subtask 1.</p>
+<p>Among the files which can be downloaded from the contest webpage, <code>sample-02.txt</code> satisfies the constraints of Subtask <var>1</var>.</p>
 <style>
 .joisc2022-dango3-en-table { position:relative;max-width:100%;overflow-x:auto;margin:1em 0; }
 .joisc2022-dango3-en-table table { display:table;width:auto;max-width:none;overflow:visible;border-collapse:collapse;margin:0; }

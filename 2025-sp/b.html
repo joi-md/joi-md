@@ -40,7 +40,7 @@
 <h3>Problem Statement</h3>
 <p>Anna and Bruno like fortune-telling and enjoy playing various styles of fortune-telling together. Today, they will play fortune-telling using cards, which is described below. They will play it for <var>Q</var> times.</p>
 <ol>
-<li>They prepare many cards with 0 or 1 written on each one, shuffle them, and pile them up on the deck.</li>
+<li>They prepare many cards with <var>0</var> or <var>1</var> written on each one, shuffle them, and pile them up on the deck.</li>
 <li>
 <p>Anna draws <var>N (= 900)</var> cards from the deck, one at a time. Anna and Bruno know the value of <var>N</var>. Every time she draws a card, she decides whether to discard the card or put the card on the table.</p>
 <ul>
@@ -49,7 +49,7 @@
 </ul>
 </li>
 <li>
-<p>The procedure for Anna finishes when she draws and processes <var>N</var> cards. The result of the fortune-telling is the number of cards with 1 among the <var>N</var> cards.</p>
+<p>The procedure for Anna finishes when she draws and processes <var>N</var> cards. The result of the fortune-telling is the number of cards with <var>1</var> among the <var>N</var> cards.</p>
 </li>
 <li>After Anna finishes her procedure, Bruno sees the sequence of cards on the table. Using the information, he needs to guess the result of the fortune-telling. If he guesses correctly, the fortune-telling is a success.</li>
 </ol>
@@ -75,12 +75,12 @@
 <ul>
 <li>
 <p><code>int DrawCard(int x)</code></p>
-<p>Using this function, Anna draws the card from the deck, and selects whether to discard it or put it on the table. She obtains the number written on the <var>j</var>-th card via the return value of the <var>j</var>-th call (<var>1 \le j \le N</var>) of this function. She designates the operation for the <var>(k - 1)</var>-th card via the parameter for the <var>k</var>-th call (<var>2 \le k \le N + 1</var>) of this function.</p>
+<p>Using this function, Anna draws the card from the deck, and selects whether to discard it or put it on the table. She obtains the number written on the <var>j</var>-th card via the return value of the <var>j</var>-th call (<var>1 \le j \le N</var>) of this function. She designates the operation for the <span style="white-space: nowrap;"><var>(k - 1)</var>-th</span> card via the parameter for the <var>k</var>-th call (<var>2 \le k \le N + 1</var>) of this function.</p>
 <ul>
 <li>The return value of the <var>j</var>-th call (<var>1 \le j \le N</var>) of this function is <var>0</var> or <var>1</var>, representing the number written on the <var>j</var>-th card.</li>
-<li>The return value of the <var>(N + 1)</var>-th call of this function is <var>- 1</var>, representing that Anna finished drawing cards.</li>
+<li>The return value of the <span style="white-space: nowrap;"><var>(N + 1)</var>-th</span> call of this function is <var>- 1</var>, representing that Anna finished drawing cards.</li>
 <li>The parameter <var>x</var> for the 1-st call of this function must satisfy <var>x = -1</var>. If not, your program will be judged as Wrong Answer [1].</li>
-<li>The parameter <var>x</var> for the <var>k</var>-th call of this function represents the operation for the <var>(k - 1)</var>-th card. If <var>x = - 1</var>, the <var>(k - 1)</var>-th card will be discarded. If <var>0 \le x</var>, the <var>(k - 1)</var>-th card will be put immediately right to the <var>x</var>-th leftmost card on the table. In the case of <var>x = 0</var>, the card will be put on the leftmost of the sequence of cards on the table. Here, the parameter must satisfy <var>-1 \le x \le l</var>, where <var>l</var> is the current number of cards on the table. If not, your program will be judged as Wrong Answer [2].</li>
+<li>The parameter <var>x</var> for the <var>k</var>-th call of this function represents the operation for the <span style="white-space: nowrap;"><var>(k - 1)</var>-th</span> card. If <var>x = - 1</var>, the <span style="white-space: nowrap;"><var>(k - 1)</var>-th</span> card will be discarded. If <var>0 \le x</var>, the <span style="white-space: nowrap;"><var>(k - 1)</var>-th</span> card will be put immediately right to the <var>x</var>-th leftmost card on the table. In the case of <var>x = 0</var>, the card will be put on the leftmost of the sequence of cards on the table. Here, the parameter must satisfy <var>-1 \le x \le l</var>, where <var>l</var> is the current number of cards on the table. If not, your program will be judged as Wrong Answer [2].</li>
 <li>If the number of calls of the function DrawCard is not <var>N + 1</var>, your program will be judged as Wrong Answer [3].</li>
 </ul>
 </li>
@@ -89,12 +89,12 @@
 <ul>
 <li>
 <p><code>int Bruno(int N, int L, std::vector&lt;int&gt; C)</code></p>
-<p>This function is called exactly once after each call of the function Anna, totaling <var>Q</var> times. The <var>i</var>-th call (<var>1 \le i \le Q</var>) of this function corresponds to Bruno’s procedure in the <var>i</var>-th fortune-telling. It must return the number of cards with 1 among the cards Anna drew.</p>
+<p>This function is called exactly once after each call of the function Anna, totaling <var>Q</var> times. The <var>i</var>-th call (<var>1 \le i \le Q</var>) of this function corresponds to Bruno’s procedure in the <var>i</var>-th fortune-telling. It must return the number of cards with <var>1</var> among the cards Anna drew.</p>
 <ul>
 <li>The parameter <code>N</code> is the number of cards that Anna drew.</li>
 <li>The parameter <code>L</code> is the number of cards on the table.</li>
 <li>The parameter <code>C</code> is the array of length <var>L</var>, where <var>\texttt{C}[l - 1]</var> is the number written on the <var>l</var>-th leftmost card (<var>1 \le l \le L</var>) on the table.</li>
-<li>If the return value of the function Bruno is not equal to the number of cards with 1 among the cards Anna drew, your program will be judged as Wrong Answer [4].</li>
+<li>If the return value of the function Bruno is not equal to the number of cards with <var>1</var> among the cards Anna drew, your program will be judged as Wrong Answer [4].</li>
 </ul>
 </li>
 </ul>
@@ -166,7 +166,7 @@
 <ul>
 <li><var>1 \le Q \le 100</var>.</li>
 <li><var>N = 900</var>.</li>
-<li><var>A_{i,j}</var> is either 0 or 1 (<var>1 \le i \le Q</var>, <var>1 \le j \le N</var>).</li>
+<li><var>A_{i,j}</var> is either <var>0</var> or <var>1</var> (<var>1 \le i \le Q</var>, <var>1 \le j \le N</var>).</li>
 </ul>
 </section>
 </div>
@@ -311,14 +311,14 @@
 </div>
 <p>The sample input consists of <var>Q (= 2)</var> plays of fortune-telling, and the number of cards Anna draws from the deck is <var>N (= 5)</var>. In this example, in the first fortune-telling, Anna plays in the following procedure:</p>
 <ol>
-<li>Anna draws a card from the deck. The number written on the card is 0.</li>
-<li>Anna selects to put the card on the table, and puts it on the left of the sequence of cards on the table. Then, the sequence of cards becomes 0. Anna draws another card from the deck, and 1 is written on it.</li>
-<li>Anna selects to discard the card. Then, Anna draws another card from the deck, and 0 is written on it.</li>
-<li>Anna selects to put the card on the table, and puts the card immediately right to the 1-st leftmost card on the table. Then, the sequence of cards becomes <var>0, 0</var>. Anna draws another card from the deck, and 0 is written on it.</li>
-<li>Anna selects to discard the card. Then, Anna draws another card from the deck, and 1 is written on it.</li>
+<li>Anna draws a card from the deck. The number written on the card is <var>0</var>.</li>
+<li>Anna selects to put the card on the table, and puts it on the left of the sequence of cards on the table. Then, the sequence of cards becomes <var>0</var>. Anna draws another card from the deck, and <var>1</var> is written on it.</li>
+<li>Anna selects to discard the card. Then, Anna draws another card from the deck, and <var>0</var> is written on it.</li>
+<li>Anna selects to put the card on the table, and puts the card immediately right to the 1-st leftmost card on the table. Then, the sequence of cards becomes <var>0, 0</var>. Anna draws another card from the deck, and <var>0</var> is written on it.</li>
+<li>Anna selects to discard the card. Then, Anna draws another card from the deck, and <var>1</var> is written on it.</li>
 <li>Anna selects to put the card on the table, and puts the card immediately right to the 1-st leftmost card on the table. Then, the sequence of cards becomes <var>0, 1, 0</var>.</li>
 </ol>
-<p>Then, Bruno sees the sequence of cards: <var>0, 1, 0</var>. Based on this information, Bruno guesses that the number of cards with 1 among the cards Anna drew is 2. Since this is correct, fortune-telling is a success. The number of cards Anna put on the table is <var>L = 3</var>.</p>
+<p>Then, Bruno sees the sequence of cards: <var>0, 1, 0</var>. Based on this information, Bruno guesses that the number of cards with <var>1</var> among the cards Anna drew is <var>2</var>. Since this is correct, fortune-telling is a success. The number of cards Anna put on the table is <var>L = 3</var>.</p>
 <p>In the second fortune-telling, the number of cards Anna put on the table is <var>L = 4</var>.</p>
 <p>Note that this sample input does not satisfy the constraints of the problem. The file <code>sample-01-in.txt</code>, which can be downloaded from the contest site, corresponds to Sample Input 1. The file <code>sample-02-in.txt</code>, which can be downloaded from the contest site, is a sample input that satisfies the constraints.</p>
 <style>
@@ -670,7 +670,7 @@
 <li>Anna は引いたカードを場に出して並べることを選択し，場に並べてあるカードの列の左から <var>1</var> 枚目のカードのすぐ右に挿入する．場に並べられたカードの列は <var>0,1,0</var> になる．</li>
 </ol>
 <p>Bruno は <var>N</var> の値と場に並べられたカードの列 <var>0,1,0</var> をもとに，Anna が引いた <var>1</var> の書かれたカードの枚数が <var>2</var> であると答える．
-これは正しいため，占いは成功である．1 回目の占いで Anna が場に出したカードの枚数 <var>L</var> は <var>3</var> である．</p>
+これは正しいため，占いは成功である．<var>1</var> 回目の占いで Anna が場に出したカードの枚数 <var>L</var> は <var>3</var> である．</p>
 <p><var>2</var> 回目の占いで Anna が場に出したカードの枚数 <var>L</var> は <var>4</var> である．</p>
 <p>この入力例は<strong>制約を満たさない</strong>ことに注意すること．
 コンテストサイトからダウンロードできるファイルのうち，<code>sample-01-in.txt</code> は入力例 <var>1</var> に対応する．

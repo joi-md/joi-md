@@ -7,7 +7,7 @@
 <h3>Problem Statement</h3>
 <p>In the JOI plain, people are living with dragons.</p>
 <p>The JOI plain is a wide coordinate plane with <var>X</var> and <var>Y</var> coordinates. The point with <var>X</var>-coordinate <var>x</var> and <var>Y</var>-coordinate <var>y</var> is denoted by <var>(x, y)</var>.</p>
-<p>There are <var>N</var> dragons in the JOI plain, numbered from <var>1</var> to <var>N</var>. There are <var>M</var> tribes of dragons. The tribes are numbered from 1 to <var>M</var>. The dragon <var>i</var> (<var>1 \le i \le N</var>) is always staying at the point (<var>A_{i}, B_{i}</var>) in the JOI plain, and its tribe is <var>C_{i}</var>. It is not always the case that dragons of all kinds live in the JOI plain.</p>
+<p>There are <var>N</var> dragons in the JOI plain, numbered from <var>1</var> to <var>N</var>. There are <var>M</var> tribes of dragons. The tribes are numbered from <var>1</var> to <var>M</var>. The dragon <var>i</var> (<var>1 \le i \le N</var>) is always staying at the point <var>(A_{i}, B_{i})</var> in the JOI plain, and its tribe is <var>C_{i}</var>. It is not always the case that dragons of all kinds live in the JOI plain.</p>
 <p>In the JOI plain, there are two villages of human beings at the points <var>(D_{1}, E_{1})</var>, <var>(D_{2}, E_{2})</var>. The two villages are connected by a road, which is a line segment connecting the two points of the villages.</p>
 <p>The points <var>(A_{1}, B_{1}), \ldots, (A_{N}, B_{N})</var> and the points <var>(D_{1}, E_{1}), (D_{2}, E_{2})</var> are different from each other. No three of them lie on a straight line.</p>
 <p>Sometimes, there are conflicts between tribes of dragons. If the tribe <var>a</var> (<var>1 \le a \le M</var>) gets hostile to the tribe <var>b</var> (<var>1 \le b \le M</var>, <var>a \ne b</var>), every dragon of tribe <var>a</var> launches balls of fire toward all dragons of tribe <var>b</var>. A ball of fire goes straight toward the target. After it gets to the target, it keeps going toward the same direction. Hence the track of a ball of fire is a half-line.</p>
@@ -29,7 +29,7 @@
 <p>Read the following data from the standard input.</p>
 <ul>
 <li>The first line of input contains two space separated integers <var>N, M</var>. This means there are <var>N</var> dragons in the JOI plain, and there are <var>M</var> tribes of dragons.</li>
-<li>The <var>i</var>-th line (<var>1 \le i \le N</var>) of the following <var>N</var> lines contains three space separated integers <var>A_{i}, B_{i},C_{i}</var>. This means the dragon <var>i</var> (<var>1 \le i \le N</var>) is staying at the point (<var>A_{i}, B_{i}</var>) in the JOI plain, and its tribe is <var>C_{i}</var>.</li>
+<li>The <var>i</var>-th line (<var>1 \le i \le N</var>) of the following <var>N</var> lines contains three space separated integers <var>A_{i}, B_{i},C_{i}</var>. This means the dragon <var>i</var> (<var>1 \le i \le N</var>) is staying at the point <var>(A_{i}, B_{i})</var> in the JOI plain, and its tribe is <var>C_{i}</var>.</li>
 <li>The following line contains four space separated integers <var>D_{1}, E_{1}, D_{2}, E_{2}</var>. This means there are two villages of human beings at the points <var>(D_{1}, E_{1})</var>, <var>(D_{2}, E_{2})</var> in the JOI plain.</li>
 <li>The following line contains an integer <var>Q</var>, the number of possible conflicts between tribes of dragons.</li>
 <li>The <var>j</var>-th line (<var>1 \le j \le Q</var>) of the following <var>Q</var> lines contains two space separated integers <var>F_{j},G_{j}</var>. This means, in the <var>j</var>-th possible conflict, the tribe <var>F_{j}</var> gets hostile to the tribe <var>G_{j}</var>.</li>
@@ -61,7 +61,7 @@
 <li><var>-1\,000\,000\,000 \le E_{1} \le 1\,000\,000\,000</var>.</li>
 <li><var>-1\,000\,000\,000 \le D_{2} \le 1\,000\,000\,000</var>.</li>
 <li><var>-1\,000\,000\,000 \le E_{2} \le 1\,000\,000\,000</var>.</li>
-<li>The <var>N+2</var> points <var>(A_1,B_1)</var>, <var>\ldots</var>, <var>(A_N,B_N)</var>, <var>(D_1,E_1)</var>, and <var>(D_2,E_2)</var> are different from each other. No three of them lie on a straight line.</li>
+<li>The <var>N+2</var> points <var>(A_1, B_1), \ldots, (A_N, B_N), (D_1, E_1)</var>, and <var>(D_2,E_2)</var> are different from each other. No three of them lie on a straight line.</li>
 <li><var>1 \le Q \le 100\,000</var>.</li>
 <li><var>1 \le F_{j} \le M</var> (<var>1 \le j \le Q</var>).</li>
 <li><var>1 \le G_{j} \le M</var> (<var>1 \le j \le Q</var>).</li>
@@ -74,7 +74,7 @@
 <div class="part">
 <section>
 <h3>Subtask</h3>
-<p>There are 3 subtasks. The score and additional constraints of each subtask are as follows:</p>
+<p>There are <var>3</var> subtasks. The score and additional constraints of each subtask are as follows:</p>
 <h4>Subtask 1 [<var>15</var> points]</h4>
 <ul>
 <li><var>N \le 3\,000</var>.</li>
@@ -118,18 +118,18 @@
 </pre>
 <p>In the first conflict between tribes, the following are satisfied:</p>
 <ul>
-<li>The ball of fire launched by the dragon 1 toward the dragon 3 does not come across the road.</li>
-<li>The ball of fire launched by the dragon 1 toward the dragon 4 does not come across the road.</li>
-<li>The ball of fire launched by the dragon 2 toward the dragon 3 comes across the road.</li>
-<li>The ball of fire launched by the dragon 2 toward the dragon 4 does not come across the road.</li>
+<li>The ball of fire launched by the dragon <var>1</var> toward the dragon <var>3</var> does not come across the road.</li>
+<li>The ball of fire launched by the dragon <var>1</var> toward the dragon <var>4</var> does not come across the road.</li>
+<li>The ball of fire launched by the dragon <var>2</var> toward the dragon <var>3</var> comes across the road.</li>
+<li>The ball of fire launched by the dragon <var>2</var> toward the dragon <var>4</var> does not come across the road.</li>
 </ul>
 <p>Hence one ball of fire comes across the road.</p>
 <p>In the second conflict between tribes, the following are satisfied:</p>
 <ul>
-<li>The ball of fire launched by the dragon 3 toward the dragon 1 comes across the road.</li>
-<li>The ball of fire launched by the dragon 3 toward the dragon 2 comes across the road.</li>
-<li>The ball of fire launched by the dragon 4 toward the dragon 1 does not come across the road.</li>
-<li>The ball of fire launched by the dragon 4 toward the dragon 2 does not come across the road.</li>
+<li>The ball of fire launched by the dragon <var>3</var> toward the dragon <var>1</var> comes across the road.</li>
+<li>The ball of fire launched by the dragon <var>3</var> toward the dragon <var>2</var> comes across the road.</li>
+<li>The ball of fire launched by the dragon <var>4</var> toward the dragon <var>1</var> does not come across the road.</li>
+<li>The ball of fire launched by the dragon <var>4</var> toward the dragon <var>2</var> does not come across the road.</li>
 </ul>
 <p>Hence two balls of fire come across the road.</p>
 </section>
@@ -252,7 +252,7 @@
 <li><var>-1\,000\,000\,000 \leqq E_{1} \leqq 1\,000\,000\,000</var>．</li>
 <li><var>-1\,000\,000\,000 \leqq D_{2} \leqq 1\,000\,000\,000</var>．</li>
 <li><var>-1\,000\,000\,000 \leqq E_{2} \leqq 1\,000\,000\,000</var>．</li>
-<li><var>N + 2</var> 個の点 <var>(A_{1}, B_{1})</var>, <var>\ldots</var>, <var>(A_{N}, B_{N})</var>, <var>(D_{1}, E_{1})</var>, <var>(D_{2}, E_{2})</var> は互いに異なり，どの <var>3</var> 点も同一直線上にない．</li>
+<li><var>N + 2</var> 個の点 <var>(A_{1}, B_{1}), \ldots, (A_{N}, B_{N}), (D_{1}, E_{1}), (D_{2}, E_{2})</var> は互いに異なり，どの <var>3</var> 点も同一直線上にない．</li>
 <li><var>1 \leqq Q \leqq 100\,000</var>．</li>
 <li><var>1 \leqq F_{j} \leqq M</var> (<var>1 \leqq j \leqq Q</var>)．</li>
 <li><var>1 \leqq G_{j} \leqq M</var> (<var>1 \leqq j \leqq Q</var>)．</li>

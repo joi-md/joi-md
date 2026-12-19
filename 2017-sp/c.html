@@ -6,7 +6,7 @@
 <section>
 <h3>Problem Statement</h3>
 <p>JOI-kun and his friends will play with sparklers. In total, there are <var>N</var> people including JOI-kun and his friends. If one sets fire to a sparkler, it keeps the fire for exactly <var>T</var> seconds.</p>
-<p>In the beginning, JOI-kun and his friends are standing separately along a straight street running from east to west. JOI-kun and his friends are numbered from 1 to <var>N</var>. For each <var>i, j</var> with <var>i &lt; j</var>, the <var>i</var>-th person is standing in the west of the <var>j</var>-th person, or the <var>i</var>-th person and the <var>j</var>-th person are standing in the same place. The distance from the <var>i</var>-th person to the westernmost person (i.e. the first person) is <var>X_{i}</var> meters. JOI-kun is the <var>K</var>-th person.</p>
+<p>In the beginning, JOI-kun and his friends are standing separately along a straight street running from east to west. JOI-kun and his friends are numbered from <var>1</var> to <var>N</var>. For each <var>i, j</var> with <var>i &lt; j</var>, the <var>i</var>-th person is standing in the west of the <var>j</var>-th person, or the <var>i</var>-th person and the <var>j</var>-th person are standing in the same place. The distance from the <var>i</var>-th person to the westernmost person (i.e. the first person) is <var>X_{i}</var> meters. JOI-kun is the <var>K</var>-th person.</p>
 <p>When they start to play with sparklers, they notice that the lighter does not have enough fuel. They can set fire to one sparkler only.</p>
 <p>So, they decide to set fire to JOI-kun’s sparkler first. Then, they will set fire to other sparklers by touching them to burning sparklers.</p>
 <p>Since a sparkler keeps the fire for <var>T</var> seconds only, JOI-kun and his friends have to cooperate together to spread the fire to sparklers. When they set fire to a sparkler from a burning sparkler, the following conditions must be satisfied:</p>
@@ -67,7 +67,7 @@
 <div class="part">
 <section>
 <h3>Subtask</h3>
-<p>There are 3 subtasks. The score and additional constraints of each subtask are as follows:</p>
+<p>There are <var>3</var> subtasks. The score and additional constraints of each subtask are as follows:</p>
 <h4>Subtask 1 [<var>30</var> points]</h4>
 <ul>
 <li><var>N \le 20</var>.</li>
@@ -103,10 +103,10 @@
 <h3>Sample Output 1</h3>
 <pre>2
 </pre>
-<p>In this sample input, the speed limit can be 2 meters per second.</p>
-<p>The first person moves to the east, the second person moves to the west, and the third person moves to the west; their speed is 2 meters per second. After 50 seconds, the second person gives fire to the first person.</p>
-<p>Then, the first person moves to the east, and the third person moves to the west; their speed is <var>2</var> meters per second. After 25 seconds, the first person gives fire to the third person.</p>
-<p>If the speed limit is 1 meter per second, they can not spread fire to all sparklers.</p>
+<p>In this sample input, the speed limit can be <var>2</var> meters per second.</p>
+<p>The first person moves to the east, the second person moves to the west, and the third person moves to the west; their speed is <var>2</var> meters per second. After <var>50</var> seconds, the second person gives fire to the first person.</p>
+<p>Then, the first person moves to the east, and the third person moves to the west; their speed is <var>2</var> meters per second. After <var>25</var> seconds, the first person gives fire to the third person.</p>
+<p>If the speed limit is <var>1</var> meter per second, they can not spread fire to all sparklers.</p>
 </section>
 </div>
 
@@ -126,13 +126,13 @@
 <h3>Sample Output 2</h3>
 <pre>8
 </pre>
-<p>In this sample input, the speed limit can be 8 meters per second.</p>
-<p>The first person moves to the east, the second person moves to the east, and the third person moves to the west; their speed is 8 meters per second.</p>
-<p>After 3 seconds, the second person stops moving. The first and third people keep moving.</p>
+<p>In this sample input, the speed limit can be <var>8</var> meters per second.</p>
+<p>The first person moves to the east, the second person moves to the east, and the third person moves to the west; their speed is <var>8</var> meters per second.</p>
+<p>After <var>3</var> seconds, the second person stops moving. The first and third people keep moving.</p>
 <p>After <var>6.5</var> more seconds, the second and third people come to the same place. But they do not spread fire. The second and third people stop moving. The first person keeps moving.</p>
-<p>After <var>0.5</var> more second, the second person gives fire to the third person. The first person keeps moving. The third person moves to the west; his speed is 8 meters per second.</p>
-<p>After 9 more seconds, the first and third people come to the same place. The third person gives fire to the first person.</p>
-<p>If the speed limit is 7 meters per second, they can not spread fire to all sparklers.</p>
+<p>After <var>0.5</var> more second, the second person gives fire to the third person. The first person keeps moving. The third person moves to the west; his speed is <var>8</var> meters per second.</p>
+<p>After <var>9</var> more seconds, the first and third people come to the same place. The third person gives fire to the first person.</p>
+<p>If the speed limit is <var>7</var> meters per second, they can not spread fire to all sparklers.</p>
 </section>
 </div>
 

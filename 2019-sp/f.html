@@ -10,10 +10,10 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>There are <var>N</var> cities in JOI country, numbered from 0 to <var>N - 1</var>. There are <var>A</var> railway lines, numbered from 0 to <var>A - 1</var>. The railway line <var>i</var> (<var>0 \le i \le A - 1</var>) connects the city <var>U_{i}</var> and the city <var>V_{i}</var> bidirectionally, and its fare is <var>C_{i}</var>. Different railway lines connect different pairs of cities. There are <var>B</var> bus lines, numbered from 0 to <var>B - 1</var>. The bus line <var>j</var> (<var>0 \le j \le B - 1</var>) connects the city <var>S_{j}</var> and the city <var>T_{j}</var> bidirectionally, and its fare is <var>D_{j}</var>. Different bus lines connect different pairs of cities, but a railway line and a bus line might connect the same pair of cities. It is possible to travel between any pair of cities by taking railways and/or buses.</p>
-<p>Azer wants to know the minimum total fare needed to travel from the city 0 to each city. As Azer knows only about railway lines, he cooperates with Baijan, who knows only about bus lines.</p>
-<p>They communicate with each other by sending and receiving characters 0 or 1. The total number of the sent characters should be less than or equal to 58 000.</p>
-<p>Write programs which, Azer’s program given the information of railway lines, and Baijan’s given the information of bus lines, communicating with each other, help Azer find the minimum total fare needed to travel from the city 0 to each city.</p>
+<p>There are <var>N</var> cities in JOI country, numbered from <var>0</var> to <var>N - 1</var>. There are <var>A</var> railway lines, numbered from <var>0</var> to <var>A - 1</var>. The railway line <var>i</var> (<var>0 \le i \le A - 1</var>) connects the city <var>U_{i}</var> and the city <var>V_{i}</var> bidirectionally, and its fare is <var>C_{i}</var>. Different railway lines connect different pairs of cities. There are <var>B</var> bus lines, numbered from <var>0</var> to <var>B - 1</var>. The bus line <var>j</var> (<var>0 \le j \le B - 1</var>) connects the city <var>S_{j}</var> and the city <var>T_{j}</var> bidirectionally, and its fare is <var>D_{j}</var>. Different bus lines connect different pairs of cities, but a railway line and a bus line might connect the same pair of cities. It is possible to travel between any pair of cities by taking railways and/or buses.</p>
+<p>Azer wants to know the minimum total fare needed to travel from the city <var>0</var> to each city. As Azer knows only about railway lines, he cooperates with Baijan, who knows only about bus lines.</p>
+<p>They communicate with each other by sending and receiving characters <var>0</var> or <var>1</var>. The total number of the sent characters should be less than or equal to <var>58\,000</var>.</p>
+<p>Write programs which, Azer’s program given the information of railway lines, and Baijan’s given the information of bus lines, communicating with each other, help Azer find the minimum total fare needed to travel from the city <var>0</var> to each city.</p>
 </section>
 </div>
 
@@ -33,11 +33,11 @@
 </li>
 <li><code>void ReceiveA(bool x)</code>
     This function is executed every time a character is sent from Baijan.<ul>
-<li>The parameter <code>x</code> represents the character sent from Baijan: <code>true</code> for character <var>1</var>, and <code>false</code> for character 0.</li>
+<li>The parameter <code>x</code> represents the character sent from Baijan: <code>true</code> for character <var>1</var>, and <code>false</code> for character <var>0</var>.</li>
 </ul>
 </li>
-<li><code>std::vector&lt;int&gt; Answer()</code> This function is executed exactly once when all the sent characters have been received. This function must return an array <code>Z</code> containing the minimum total fare needed to travel from the city 0 to each city.<ul>
-<li>The return value <code>Z</code> must be an array of length <var>N</var>. If its length is not <var>N</var>, your program is judged as Wrong Answer [1]. <code>Z[k]</code> (<var>0 \le k \le N - 1</var>) must be the minimum total fare needed to travel from the city 0 to the city <var>k</var>. In particular, note that <var>\texttt{Z}[0] = 0</var> must be satisfied.</li>
+<li><code>std::vector&lt;int&gt; Answer()</code> This function is executed exactly once when all the sent characters have been received. This function must return an array <code>Z</code> containing the minimum total fare needed to travel from the city <var>0</var> to each city.<ul>
+<li>The return value <code>Z</code> must be an array of length <var>N</var>. If its length is not <var>N</var>, your program is judged as Wrong Answer [1]. <code>Z[k]</code> (<var>0 \le k \le N - 1</var>) must be the minimum total fare needed to travel from the city <var>0</var> to the city <var>k</var>. In particular, note that <var>\texttt{Z}[0] = 0</var> must be satisfied.</li>
 </ul>
 </li>
 </ul>
@@ -45,7 +45,7 @@
 <ul>
 <li><code>void SendA(bool y)</code>
     Use this function to send a character to Baijan.<ul>
-<li>The parameter <code>y</code> represents the character to send to Baijan: <code>true</code> for character <var>1</var>, and <code>false</code> for character 0.</li>
+<li>The parameter <code>y</code> represents the character to send to Baijan: <code>true</code> for character <var>1</var>, and <code>false</code> for character <var>0</var>.</li>
 </ul>
 </li>
 </ul>
@@ -61,7 +61,7 @@
 </li>
 <li><code>void ReceiveB(bool y)</code>
     This function is executed every time a character is sent from Azer.<ul>
-<li>The parameter <code>y</code> represents the character sent from Azer: <code>true</code> for character <var>1</var>, and <code>false</code> for character 0.</li>
+<li>The parameter <code>y</code> represents the character sent from Azer: <code>true</code> for character <var>1</var>, and <code>false</code> for character <var>0</var>.</li>
 </ul>
 </li>
 </ul>
@@ -69,7 +69,7 @@
 <ul>
 <li><code>void SendB(bool x)</code>
     Use this function to send a character to Azer.<ul>
-<li>The parameter <code>x</code> represents the character to send to Azer: <code>true</code> for character <var>1</var>, and <code>false</code> for character 0.</li>
+<li>The parameter <code>x</code> represents the character to send to Azer: <code>true</code> for character <var>1</var>, and <code>false</code> for character <var>0</var>.</li>
 </ul>
 </li>
 </ul>

@@ -5,9 +5,9 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>JOI Railways is a company operating one railway. In the railway of JOI Railways, there are <var>N</var> stations on a straight line numbered from 1 to <var>N</var>. For each <var>i</var> (<var>1 \le i \le N - 1</var>), the station <var>i</var> and the station <var>i + 1</var> are connected by a railway track.</p>
-<p>JOI Railways has <var>K</var> types of trains running in both directions. The types of trains are expressed as integers between <var>1</var> and <var>K</var> inclusive. Each station has a level which is an integer between <var>1</var> and <var>K</var> inclusive. For each <var>i</var> (<var>1 \le i \le N</var>), the station <var>i</var> has level <var>L_{i}</var>. The stations in both ends, namely the station 1 and the station <var>N</var>, have level <var>K</var>.</p>
-<p>A train of type <var>j</var> (<var>1 \le j \le K</var>) stops at every station whose level is greater than or equal to <var>j</var>, and it does not stop at any other stations. Since the stations in both ends, namely the station 1 and the station <var>N</var>, have level <var>K</var>, every train stops at these stations.</p>
+<p>JOI Railways is a company operating one railway. In the railway of JOI Railways, there are <var>N</var> stations on a straight line numbered from <var>1</var> to <var>N</var>. For each <var>i</var> (<var>1 \le i \le N - 1</var>), the station <var>i</var> and the station <var>i + 1</var> are connected by a railway track.</p>
+<p>JOI Railways has <var>K</var> types of trains running in both directions. The types of trains are expressed as integers between <var>1</var> and <var>K</var> inclusive. Each station has a level which is an integer between <var>1</var> and <var>K</var> inclusive. For each <var>i</var> (<var>1 \le i \le N</var>), the station <var>i</var> has level <var>L_{i}</var>. The stations in both ends, namely the station <var>1</var> and the station <var>N</var>, have level <var>K</var>.</p>
+<p>A train of type <var>j</var> (<var>1 \le j \le K</var>) stops at every station whose level is greater than or equal to <var>j</var>, and it does not stop at any other stations. Since the stations in both ends, namely the station <var>1</var> and the station <var>N</var>, have level <var>K</var>, every train stops at these stations.</p>
 <p>Many passengers use JOI Railways every day. During travel, they can take a train whose direction is opposite to the destination, or they can pass the destination. In the end of the travel, they have to stop at the destination. They do not like to stop at stations very much. Hence they try to take a route with minimum number of intermediate stops regardless of the number of passed stations or the number of connections. If a passenger stops at a station to change trains, we count it as one stop. The first stop at the starting station and the last stop at the destination are not considered as intermediate stops.</p>
 <p>Your task is to write a program which answers queries on the minimum number of intermediate stops for each passenger.</p>
 </section>
@@ -62,7 +62,7 @@
 <div class="part">
 <section>
 <h3>Subtask</h3>
-<p>There are 4 subtasks. The score and additional constraints of each subtask are as follows:</p>
+<p>There are <var>4</var> subtasks. The score and additional constraints of each subtask are as follows:</p>
 <h4>Subtask 1 [<var>5</var> points]</h4>
 <ul>
 <li><var>N \le 100</var>.</li>
@@ -117,9 +117,9 @@
 </pre>
 <p>In this sample input, three queries about travels between two stations are given.</p>
 <ul>
-<li>The first query is about the travel from the station 2 to the station 4. If a passenger takes a train of type 1 from the station 2 to the station 4, there is only one intermediate stop, the station 3.</li>
-<li>The second query is about the travel from the station 4 to the station 9. If a passenger takes a train of type 1 from the station 4 to the station 5, then a train of type 2 from the station 5 to the station 1, and finally a train of type 3 from the station 1 to the station 9, there are three intermediate stops, the stations 5, 1, 8.</li>
-<li>The third query is about the travel from the station 6 to the station 7. If a passenger takes a train of type 2 from the station 6 to the station 7, there are no intermediate stops.</li>
+<li>The first query is about the travel from the station <var>2</var> to the station <var>4</var>. If a passenger takes a train of type <var>1</var> from the station <var>2</var> to the station <var>4</var>, there is only one intermediate stop, the station <var>3</var>.</li>
+<li>The second query is about the travel from the station <var>4</var> to the station <var>9</var>. If a passenger takes a train of type <var>1</var> from the station <var>4</var> to the station <var>5</var>, then a train of type <var>2</var> from the station <var>5</var> to the station <var>1</var>, and finally a train of type <var>3</var> from the station <var>1</var> to the station <var>9</var>, there are three intermediate stops, the stations <var>5, 1, 8</var>.</li>
+<li>The third query is about the travel from the station <var>6</var> to the station <var>7</var>. If a passenger takes a train of type <var>2</var> from the station <var>6</var> to the station <var>7</var>, there are no intermediate stops.</li>
 </ul>
 </section>
 </div>

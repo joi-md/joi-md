@@ -5,13 +5,13 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>JOI Kingdom is represented by a <var>xy</var>-plane. There are <var>N</var> houses in JOI Kingdom numbered from 1 to <var>N</var>. The coordinate of the house <var>i</var> (<var>1 \le i \le N</var>) is <var>(X_{i}, Y_{i})</var>. Different houses have different coordinates. A citizen lives in each house. The citizen in the house <var>i</var> is called the citizen <var>i</var>.</p>
-<p>A long holiday season begins in JOI Kingdom. At time 0, every citizen leaves the house, and starts traveling. In the beginning, every citizen chooses one of ‘east’, ‘west’, ‘south’, ‘north’, which is the direction for traveling. The citizens will travel in the following way.</p>
+<p>JOI Kingdom is represented by a <var>xy</var>-plane. There are <var>N</var> houses in JOI Kingdom numbered from <var>1</var> to <var>N</var>. The coordinate of the house <var>i</var> (<var>1 \le i \le N</var>) is <var>(X_{i}, Y_{i})</var>. Different houses have different coordinates. A citizen lives in each house. The citizen in the house <var>i</var> is called the citizen <var>i</var>.</p>
+<p>A long holiday season begins in JOI Kingdom. At time <var>0</var>, every citizen leaves the house, and starts traveling. In the beginning, every citizen chooses one of ‘east’, ‘west’, ‘south’, ‘north’, which is the direction for traveling. The citizens will travel in the following way.</p>
 <ul>
-<li>If the citizen <var>i</var> chooses ‘east’, the citizen moves along the <var>x</var>-axis toward the positive direction with speed 1. In other words, at time <var>t</var> (<var>t \ge0</var>), the coordinates of the citizen <var>i</var> becomes <var>(X_{i} + t, Y_{i})</var>.</li>
-<li>If the citizen <var>i</var> chooses ‘west’, the citizen moves along the <var>x</var>-axis toward the negative direction with speed 1. In other words, at time <var>t</var> (<var>t \ge0</var>), the coordinates of the citizen <var>i</var> becomes <var>(X_{i} - t, Y_{i})</var>.</li>
-<li>If the citizen <var>i</var> chooses ‘south’, the citizen moves along the <var>y</var>-axis toward the negative direction with speed 1. In other words, at time <var>t</var> (<var>t \ge0</var>), the coordinates of the citizen <var>i</var> becomes <var>(X_{i}, Y_{i} - t)</var>.</li>
-<li>If the citizen <var>i</var> chooses ‘north’, the citizen moves along the <var>y</var>-axis toward the positive direction with speed 1. In other words, at time <var>t</var> (<var>t \ge0</var>), the coordinates of the citizen <var>i</var> becomes <var>(X_{i}, Y_{i} + t)</var>.</li>
+<li>If the citizen <var>i</var> chooses ‘east’, the citizen moves along the <var>x</var>-axis toward the positive direction with speed <var>1</var>. In other words, at time <var>t</var> (<var>t \ge0</var>), the coordinates of the citizen <var>i</var> becomes <var>(X_{i} + t, Y_{i})</var>.</li>
+<li>If the citizen <var>i</var> chooses ‘west’, the citizen moves along the <var>x</var>-axis toward the negative direction with speed <var>1</var>. In other words, at time <var>t</var> (<var>t \ge0</var>), the coordinates of the citizen <var>i</var> becomes <var>(X_{i} - t, Y_{i})</var>.</li>
+<li>If the citizen <var>i</var> chooses ‘south’, the citizen moves along the <var>y</var>-axis toward the negative direction with speed <var>1</var>. In other words, at time <var>t</var> (<var>t \ge0</var>), the coordinates of the citizen <var>i</var> becomes <var>(X_{i}, Y_{i} - t)</var>.</li>
+<li>If the citizen <var>i</var> chooses ‘north’, the citizen moves along the <var>y</var>-axis toward the positive direction with speed <var>1</var>. In other words, at time <var>t</var> (<var>t \ge0</var>), the coordinates of the citizen <var>i</var> becomes <var>(X_{i}, Y_{i} + t)</var>.</li>
 </ul>
 <p>Unfortunately, at time <var>0</var>, the citizen <var>1</var> is infected with IOI fever, which is a newly discovered infectious disease. At time <var>0</var>, there are no infected people other than the citizen <var>1</var>. The IOI fever is transmitted among citizens in the following way.</p>
 <blockquote>
@@ -97,10 +97,10 @@
 <p>In this sample input, the positions of the houses are as follows.</p>
 <p><img src="https://img.atcoder.jp/joisc2021/fever-en-p3-1.png" alt="Figure" style="max-width:100%;height:auto;"></p>
 
-<p>For example, assume that the citizen 1 chooses ‘east’ and the citizen 2 chooses ‘west.’</p>
-<p>Then, at any time, the coordinates of citizens <var>1</var> and <var>2</var> are different. Thus the citizen <var>2</var> will not be infected. Therefore the citizen 1 is the only infected citizen at time <var>10^{100}</var>. The number of infected citizens is 1.</p>
-<p>Regardless of the choices of the directions of the citizens 1 and 2, the number of infected citizens cannot be larger than 1. Hence the largest possible number of infected citizens is 1, and output 1.</p>
-<p>This sample input satisfies the constraints of Subtasks 1, 2, 3, 4, 5, 6, 7.</p>
+<p>For example, assume that the citizen <var>1</var> chooses ‘east’ and the citizen <var>2</var> chooses ‘west.’</p>
+<p>Then, at any time, the coordinates of citizens <var>1</var> and <var>2</var> are different. Thus the citizen <var>2</var> will not be infected. Therefore the citizen <var>1</var> is the only infected citizen at time <var>10^{100}</var>. The number of infected citizens is <var>1</var>.</p>
+<p>Regardless of the choices of the directions of the citizens <var>1</var> and <var>2</var>, the number of infected citizens cannot be larger than <var>1</var>. Hence the largest possible number of infected citizens is <var>1</var>, and output <var>1</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 3, 4, 5, 6, 7</var>.</p>
 </section>
 </div>
 
@@ -125,12 +125,12 @@
 
 <p>For example, assume that the citizen <var>1</var> chooses ‘east,’ the citizen <var>2</var> chooses ‘north,’ the citizen <var>3</var> chooses ‘west.’ Then the IOI fever is transmitted among citizens in the following way.</p>
 <ul>
-<li>At time 0, the citizen 1 is the only infected citizen.</li>
-<li>At time 1, the coordinates of the citizens <var>1</var>, <var>2</var>, <var>3</var> are <var>(2, 2)</var>, <var>(2, 2)</var>, <var>(3, 3)</var>, respectively. The coordinates of the citizens 1 and 2 are the same. At that time, the citizen 1 is infected with IOI fever, and the citizen 2 is not infected with IOI fever. Hence the citizen 2 becomes infected with IOI fever.</li>
-<li>At time 2, the coordinates of the citizens <var>1</var>, <var>2</var>, <var>3</var> are <var>(3, 2)</var>, <var>(2, 3)</var>, <var>(2, 3)</var>, respectively. The coordinates of the citizens 2 and 3 are the same. At that time, the citizen 2 is infected with IOI fever, and the citizen 3 is not infected with IOI fever. Hence the citizen 3 becomes infected with IOI fever.</li>
+<li>At time <var>0</var>, the citizen <var>1</var> is the only infected citizen.</li>
+<li>At time <var>1</var>, the coordinates of the citizens <var>1</var>, <var>2</var>, <var>3</var> are <var>(2, 2)</var>, <var>(2, 2)</var>, <var>(3, 3)</var>, respectively. The coordinates of the citizens <var>1</var> and <var>2</var> are the same. At that time, the citizen <var>1</var> is infected with IOI fever, and the citizen <var>2</var> is not infected with IOI fever. Hence the citizen <var>2</var> becomes infected with IOI fever.</li>
+<li>At time <var>2</var>, the coordinates of the citizens <var>1</var>, <var>2</var>, <var>3</var> are <var>(3, 2)</var>, <var>(2, 3)</var>, <var>(2, 3)</var>, respectively. The coordinates of the citizens <var>2</var> and <var>3</var> are the same. At that time, the citizen <var>2</var> is infected with IOI fever, and the citizen <var>3</var> is not infected with IOI fever. Hence the citizen <var>3</var> becomes infected with IOI fever.</li>
 </ul>
-<p>Finally, the number of infected citizens becomes 3. Since it is the largest possible value, output 3.</p>
-<p>This sample input satisfies the constraints of Subtasks 1, 2, 4, 5, 6, 7.</p>
+<p>Finally, the number of infected citizens becomes <var>3</var>. Since it is the largest possible value, output <var>3</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 4, 5, 6, 7</var>.</p>
 </section>
 </div>
 
@@ -149,13 +149,13 @@
 <h3>Sample Output 3</h3>
 <pre>2
 </pre>
-<p>Assume that the citizen 1 chooses ‘north’ and the citizen 2 chooses ‘south.’ Then the IOI fever is transmitted among citizens in the following way.</p>
+<p>Assume that the citizen <var>1</var> chooses ‘north’ and the citizen <var>2</var> chooses ‘south.’ Then the IOI fever is transmitted among citizens in the following way.</p>
 <ul>
-<li>At time 0, the citizen 1 is the only infected citizen.</li>
-<li>At time <var>0.5</var>, both of the coordinates of the citizens <var>1</var>, <var>2</var> are <var>(20, 20.5)</var>. At that time, the citizen 1 is infected with IOI fever, and the citizen 2 is not infected with IOI fever. Hence the citizen 2 becomes infected with IOI fever.</li>
+<li>At time <var>0</var>, the citizen <var>1</var> is the only infected citizen.</li>
+<li>At time <var>0.5</var>, both of the coordinates of the citizens <var>1</var>, <var>2</var> are <var>(20, 20.5)</var>. At that time, the citizen <var>1</var> is infected with IOI fever, and the citizen <var>2</var> is not infected with IOI fever. Hence the citizen <var>2</var> becomes infected with IOI fever.</li>
 </ul>
-<p>Finally, the number of infected citizens becomes 2. Since it is the largest possible value, output 2.</p>
-<p>This sample input satisfies the constraints of Subtasks 5, 7.</p>
+<p>Finally, the number of infected citizens becomes <var>2</var>. Since it is the largest possible value, output <var>2</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>5, 7</var>.</p>
 </section>
 </div>
 
@@ -187,7 +187,7 @@
 <h3>Sample Output 4</h3>
 <pre>9
 </pre>
-<p>This sample input satisfies the constraints of Subtasks 2, 4, 5, 6, 7.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 4, 5, 6, 7</var>.</p>
 </section>
 </div>
 
@@ -234,7 +234,7 @@
 <h3>Sample Output 5</h3>
 <pre>11
 </pre>
-<p>This sample input satisfies the constraints of Subtasks 4, 5, 6, 7.</p></section>
+<p>This sample input satisfies the constraints of Subtasks <var>4, 5, 6, 7</var>.</p></section>
 </div>
 </span>
 <span class="lang-ja">

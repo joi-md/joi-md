@@ -5,7 +5,7 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>JOI-kun is a wild boar living in IOI Forest, which has <var>N</var> food stations and <var>M</var> roads. The food stations are numbered 1 through <var>N</var>. The <var>i</var>-th road (<var>1 \le i \le M</var>) connects food stations <var>A_{i}</var> and <var>B_{i}</var> in both directions, and it takes <var>C_{i}</var> hours for JOI-kun to go along this road in either direction. It is possible to go from any food station to any other using one or more roads.</p>
+<p>JOI-kun is a wild boar living in IOI Forest, which has <var>N</var> food stations and <var>M</var> roads. The food stations are numbered <var>1</var> through <var>N</var>. The <var>i</var>-th road (<var>1 \le i \le M</var>) connects food stations <var>A_{i}</var> and <var>B_{i}</var> in both directions, and it takes <var>C_{i}</var> hours for JOI-kun to go along this road in either direction. It is possible to go from any food station to any other using one or more roads.</p>
 <p>JOI-kun is poor at U-turning. He cannot U-turn halfway on a road to return to the food station where he was. Moreover, when he arrives at a food station using a road, he cannot go along that road to return to the food station where he was just before.</p>
 <p>Every day, JOI-kun supplies food at food stations according to the supply plan. The supply plan for a day consists of a sequence of <var>L</var> food stations <var>X_{1}, X_{2}, \ldots, X_{L}</var>. He starts supplying at food station <var>X_{1}</var>, visits food stations in this order, and ends supplying at food station <var>X_{L}</var>. He is allowed to go via other food stations in the middle. It is possible that he is to supply at a food station multiple times, but <var>X_{j} \ne X_{j+1}</var> holds for each <var>j</var> (<var>1 \le j \le L - 1</var>). Note that there might exist a supply plan which he cannot execute.</p>
 <p>At the beginning, JOI-kun determines the initial supply plan <var>X_{1}, X_{2}, \ldots, X_{L}</var>. He will change the <var>P_{k}</var>-th value of the supply plan into <var>Q_{k}</var> (i.e. <var>X_{P_{k}}</var> becomes <var>Q_{k}</var>) on the morning of the <var>k</var>-th day (<var>1 \le k \le T</var>), and then supply food according to the new supply plan. It is assured that <var>X_{j} \ne X_{j+1}</var> holds for each <var>j</var> (<var>1 \le j \le L - 1</var>) after the change.</p>
@@ -68,7 +68,7 @@
 <div class="part">
 <section>
 <h3>Subtasks</h3>
-<p>There are 4 subtasks. The score and additional constraints of each subtask are as follows:</p>
+<p>There are <var>4</var> subtasks. The score and additional constraints of each subtask are as follows:</p>
 <h4>Subtask 1 [<var>12</var> points]</h4>
 <ul>
 <li><var>N \le 10</var>．</li>
@@ -118,8 +118,8 @@
 <h3>Sample Output 1</h3>
 <pre>3
 </pre>
-<p>In Sample Input 1, the initial supply plan is <var>1</var>, <var>2</var>, <var>3</var>. JOI-kun changes the 3rd value of this supply plan into 1 on the morning of the 1st day. Therefore, the supply plan on the 1st day is <var>1</var>, <var>2</var>, <var>1</var>.</p>
-<p>At first, JOI-kun will supply food at food station 1. Next, he will use the 1st road to go from the food station 1 to the food station 2 and supply food at food station 2. Then, he will use the 2nd road to go from the food station 2 to the food station 3. Finally, he will use the 3rd road to go from the food station 3 to the food station 1 and supply food at food station <var>1</var>. In this way, it will take <var>3</var> hours to execute the supply plan. Since this is the minimum possible time, output 3.</p>
+<p>In Sample Input 1, the initial supply plan is <var>1</var>, <var>2</var>, <var>3</var>. JOI-kun changes the 3rd value of this supply plan into <var>1</var> on the morning of the 1st day. Therefore, the supply plan on the 1st day is <var>1</var>, <var>2</var>, <var>1</var>.</p>
+<p>At first, JOI-kun will supply food at food station <var>1</var>. Next, he will use the 1st road to go from the food station <var>1</var> to the food station <var>2</var> and supply food at food station <var>2</var>. Then, he will use the 2nd road to go from the food station <var>2</var> to the food station <var>3</var>. Finally, he will use the 3rd road to go from the food station <var>3</var> to the food station <var>1</var> and supply food at food station <var>1</var>. In this way, it will take <var>3</var> hours to execute the supply plan. Since this is the minimum possible time, output <var>3</var>.</p>
 <p>Note that JOI-kun cannot move food stations <var>1 \to 2 \to 1</var> because he cannot U-turn.</p>
 </section>
 </div>
@@ -151,7 +151,7 @@
 3
 -1
 </pre>
-<p>In Sample Input 2, the supply plan on the 1st day is <var>4</var>, <var>1</var>, <var>4</var>. First, JOI-kun will supply at food station 4. Next, he will use the 4th road to go from food station 4 to food station 1 and supply food at food station 1. Then, he will use the 1st, 2nd, 3rd and 4th roads in this order to move food stations <var>1 \to 2 \to 3 \to 1 \to 4</var> and supply food at food station 4. This takes the minimum possible time.</p>
+<p>In Sample Input 2, the supply plan on the 1st day is <var>4</var>, <var>1</var>, <var>4</var>. First, JOI-kun will supply at food station <var>4</var>. Next, he will use the 4th road to go from food station <var>4</var> to food station <var>1</var> and supply food at food station <var>1</var>. Then, he will use the 1st, 2nd, 3rd and 4th roads in this order to move food stations <var>1 \to 2 \to 3 \to 1 \to 4</var> and supply food at food station <var>4</var>. This takes the minimum possible time.</p>
 <p>The supply plan on the 4th day is <var>2</var>, <var>4</var>, <var>2</var>. Since JOI-kun cannot execute this supply plan, output <code>-1</code>.</p>
 </section>
 </div>

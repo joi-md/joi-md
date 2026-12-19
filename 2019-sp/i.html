@@ -5,8 +5,8 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>Beaverland consists of <var>N</var> cities, numbered from <var>1</var> to <var>N</var>. There are <var>N - 1</var> roads connecting cities. The <var>i</var>-th (<var>1 \le i \le N - 1</var>) road connects the city <var>i</var> and the city <var>i+1</var> bidirectionally. In Beaverland, they use Byou as the unit of time. Each day in Beaverland is 1 000 000 000 Byous long. The moment <var>x</var> Byous (<var>0 \le x &lt; 1\,000\,000\,000</var>) after the beginning of a day is called time <var>x</var>. It takes 1 Byou to pass through any of the roads, and the <var>i</var>-th road can be passed through only between time <var>L_{i}</var> and time <var>R_{i}</var> every day. Specifically, to pass through the <var>i</var>-th road, we must leave the city <var>i</var> or the city <var>i + 1</var> at time <var>x</var> satisfying <var>L_{i} \le x \le R_{i} - 1</var>, and must arrive at the other city at time <var>x + 1</var>.</p>
-<p>Bitaro used to be an ordinary Beaver living in Beaverland. However, as he tries to cope with his lateness, he has finally acquired the skill of leaping through time. By using this skill once, he can go back 1 Byou ago. He cannot go back to the day before: if he uses the skill between time 0 and time 1, he will go back to time 0 of the day. He can use this skill only when he is at a city. The position of Bitaro does not change on using the skill.</p>
+<p>Beaverland consists of <var>N</var> cities, numbered from <var>1</var> to <var>N</var>. There are <var>N - 1</var> roads connecting cities. The <var>i</var>-th (<var>1 \le i \le N - 1</var>) road connects the city <var>i</var> and the city <var>i+1</var> bidirectionally. In Beaverland, they use Byou as the unit of time. Each day in Beaverland is <var>1\,000\,000\,000</var> Byous long. The moment <var>x</var> Byous (<var>0 \le x &lt; 1\,000\,000\,000</var>) after the beginning of a day is called time <var>x</var>. It takes <var>1</var> Byou to pass through any of the roads, and the <var>i</var>-th road can be passed through only between time <var>L_{i}</var> and time <var>R_{i}</var> every day. Specifically, to pass through the <var>i</var>-th road, we must leave the city <var>i</var> or the city <var>i + 1</var> at time <var>x</var> satisfying <var>L_{i} \le x \le R_{i} - 1</var>, and must arrive at the other city at time <var>x + 1</var>.</p>
+<p>Bitaro used to be an ordinary Beaver living in Beaverland. However, as he tries to cope with his lateness, he has finally acquired the skill of leaping through time. By using this skill once, he can go back <var>1</var> Byou ago. He cannot go back to the day before: if he uses the skill between time <var>0</var> and time <var>1</var>, he will go back to time <var>0</var> of the day. He can use this skill only when he is at a city. The position of Bitaro does not change on using the skill.</p>
 <p>Bitaro gets tired when he uses the skill. To find ways to travel with fewer number of usage of the skill, he decided to do a thought experiment consisting of <var>Q</var> steps. In the <var>j</var>-th (<var>1 \le j \le Q</var>) step in the thought experiment, he does one of the followings:</p>
 <ul>
 <li>Change the duration in which the <var>P_{j}</var>-th road can be traveled. After the modification, it can be passed through only between time <var>S_{j}</var> and time <var>E_{j}</var>.</li>
@@ -30,10 +30,10 @@
 <var>\vdots</var>
 (Query <var>Q</var>)
 </pre>
-<p>Here, each (Query j) consists of 4 or 5 integers separated by a space. Let <var>T_{j}</var> be the first integer in it. Then,</p>
+<p>Here, each (Query j) consists of <var>4</var> or <var>5</var> integers separated by a space. Let <var>T_{j}</var> be the first integer in it. Then,</p>
 <ul>
-<li>If <var>T_{j} = 1</var>, (Query <var>j</var>) consists of 4 integers <var>T_{j}, P_{j}, S_{j}</var> and <var>E_{j}</var>. This means that, in the <var>j</var>-th step of the thought experiment, the duration in which the <var>P_{j}</var>-th road can be passed is changed to the interval between time <var>S_{j}</var> and time <var>E_{j}</var>.</li>
-<li>If <var>T_{j} = 2</var>, (Query <var>j</var>) consists of 5 integers <var>T_{j}, A_{j}, B_{j}, C_{j}</var> and <var>D_{j}</var>. This means that, in the <var>j</var>-th step of the thought experiment, your program should compute the minimum number of usage of the skill to be at the city <var>C_{j}</var> at time <var>D_{j}</var> on the day, on the assumption that Bitaro is at the city <var>A_{j}</var> at time <var>B_{j}</var>.</li>
+<li>If <var>T_{j} = 1</var>, (Query <var>j</var>) consists of <var>4</var> integers <var>T_{j}, P_{j}, S_{j}</var> and <var>E_{j}</var>. This means that, in the <var>j</var>-th step of the thought experiment, the duration in which the <var>P_{j}</var>-th road can be passed is changed to the interval between time <var>S_{j}</var> and time <var>E_{j}</var>.</li>
+<li>If <var>T_{j} = 2</var>, (Query <var>j</var>) consists of <var>5</var> integers <var>T_{j}, A_{j}, B_{j}, C_{j}</var> and <var>D_{j}</var>. This means that, in the <var>j</var>-th step of the thought experiment, your program should compute the minimum number of usage of the skill to be at the city <var>C_{j}</var> at time <var>D_{j}</var> on the day, on the assumption that Bitaro is at the city <var>A_{j}</var> at time <var>B_{j}</var>.</li>
 </ul>
 </section>
 </div>
@@ -102,9 +102,9 @@
 <pre>2
 4
 </pre>
-<p>In the 1st step of the thought experiment, Bitaro moves from the city 1 to the city 2 in 1 Byou, then moves from the city 2 to the city 3 in 1 Byou to be at the city 3 at time 5. Therefore, by using the skill twice, he can be at the city 3 at time 3.</p>
-<p>In the 2nd step of the thought experiment, the duration in which the 2nd road can be passed is changed to the interval between time 0 and time 1.</p>
-<p>In the 3rd step of the thought experiment, Bitaro moves from the city 1 to the city 2 in 1 Byou to be at the city 2 at time 4. Then, he uses the skill four times, moves to the city 3 in 1 Byou and wait 2 Byous to be at the city 3 at time 3.</p>
+<p>In the 1st step of the thought experiment, Bitaro moves from the city <var>1</var> to the city <var>2</var> in <var>1</var> Byou, then moves from the city <var>2</var> to the city <var>3</var> in <var>1</var> Byou to be at the city <var>3</var> at time <var>5</var>. Therefore, by using the skill twice, he can be at the city <var>3</var> at time <var>3</var>.</p>
+<p>In the 2nd step of the thought experiment, the duration in which the 2nd road can be passed is changed to the interval between time <var>0</var> and time <var>1</var>.</p>
+<p>In the 3rd step of the thought experiment, Bitaro moves from the city <var>1</var> to the city <var>2</var> in <var>1</var> Byou to be at the city <var>2</var> at time <var>4</var>. Then, he uses the skill four times, moves to the city <var>3</var> in <var>1</var> Byou and wait <var>2</var> Byous to be at the city <var>3</var> at time <var>3</var>.</p>
 </section>
 </div>
 

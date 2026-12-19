@@ -5,11 +5,11 @@
 <div class="part">
 <section>
 <h3>Problem Statement</h3>
-<p>Bitaro, the brave hero, is about to take on the Defense Battle quest to protect the village from monsters. The difficulty of the Defense Battle is represented by an integer between 1 and <var>L</var>, inclusive, and this value can be chosen at the start of the challenge. In a Defense Battle of difficulty <var>\ell</var> (<var>1 \le \ell \le L</var>), the HP of monsters is multiplied by <var>\ell</var> compared to that at difficulty 1.</p>
-<p>The Defense Battle lasts for <var>T</var> seconds, and <var>N</var> monsters will appear throughout the battle. Each monster is assigned a unique number from 1 to <var>N</var>. Time <var>t</var> (<var>0 \le t \le T</var>) refers to the moment <var>t</var> seconds after the battle starts. Monster <var>i</var> (<var>1 \le i \le N</var>) appears at time <var>S_{i}</var> (<var>0 \le S_{i} &lt; T</var>), has strength <var>P_{i}</var>, and its HP at difficulty <var>\ell</var> is given by <var>\ell \times H_{i}</var>.</p>
+<p>Bitaro, the brave hero, is about to take on the Defense Battle quest to protect the village from monsters. The difficulty of the Defense Battle is represented by an integer between <var>1</var> and <var>L</var>, inclusive, and this value can be chosen at the start of the challenge. In a Defense Battle of difficulty <var>\ell</var> (<var>1 \le \ell \le L</var>), the HP of monsters is multiplied by <var>\ell</var> compared to that at difficulty <var>1</var>.</p>
+<p>The Defense Battle lasts for <var>T</var> seconds, and <var>N</var> monsters will appear throughout the battle. Each monster is assigned a unique number from <var>1</var> to <var>N</var>. Time <var>t</var> (<var>0 \le t \le T</var>) refers to the moment <var>t</var> seconds after the battle starts. Monster <var>i</var> (<var>1 \le i \le N</var>) appears at time <var>S_{i}</var> (<var>0 \le S_{i} &lt; T</var>), has strength <var>P_{i}</var>, and its HP at difficulty <var>\ell</var> is given by <var>\ell \times H_{i}</var>.</p>
 <p>During the Defense Battle, Bitaro can perform the following action any number of times.</p>
 <ul>
-<li>Select one of the monsters currently present and attack it, which takes <var>1</var> second. The monster’s HP decreases by 1. Once a monster’s HP reaches 0, it is considered defeated and will no longer be attacked.</li>
+<li>Select one of the monsters currently present and attack it, which takes <var>1</var> second. The monster’s HP decreases by <var>1</var>. Once a monster’s HP reaches <var>0</var>, it is considered defeated and will no longer be attacked.</li>
 </ul>
 <p>When time reaches <var>T</var>, the Defense Battle ends, and the penalty score is computed as follows.</p>
 <ul>
@@ -106,7 +106,7 @@
 1
 2
 </pre>
-<p>In the Defense Battle of difficulty 1, the following actions can be taken to achieve a penalty score of 4. It is not possible to achieve a penalty score of 3 or lower.</p>
+<p>In the Defense Battle of difficulty <var>1</var>, the following actions can be taken to achieve a penalty score of <var>4</var>. It is not possible to achieve a penalty score of <var>3</var> or lower.</p>
 <div class="joisp2025-brave3-en-table">
 <table>
 <thead>
@@ -147,7 +147,7 @@
 </tbody>
 </table>
 </div>
-<p>Additionally, in the Defense Battle of difficulty <var>2</var>, the following actions can be taken to achieve a penalty score of 26. It is not possible to achieve a penalty score of 25 or lower.</p>
+<p>Additionally, in the Defense Battle of difficulty <var>2</var>, the following actions can be taken to achieve a penalty score of <var>26</var>. It is not possible to achieve a penalty score of <var>25</var> or lower.</p>
 <div class="joisp2025-brave3-en-table">
 <table>
 <thead>
@@ -180,13 +180,13 @@
 </tbody>
 </table>
 </div>
-<p>Furthermore, in this input example, since <var>L = 2</var>, it is not possible to choose a Defense Battle of difficulty 3 or higher. Therefore, the output will be as follows:</p>
+<p>Furthermore, in this input example, since <var>L = 2</var>, it is not possible to choose a Defense Battle of difficulty <var>3</var> or higher. Therefore, the output will be as follows:</p>
 <ul>
 <li>For the first threshold value <var>M_{1} = 0</var>, it is not possible to complete the quest at any difficulty, so output <code>0</code> on the first line.</li>
-<li>For the second threshold value <var>M_{2} = 20</var>, it is possible to complete the quest at most at difficulty <var>1</var>, so output 1 on the second line.</li>
-<li>For the third threshold value <var>M_{3} = 40</var>, it is possible to complete the quest at most at difficulty <var>2</var>, so output 2 on the third line.</li>
+<li>For the second threshold value <var>M_{2} = 20</var>, it is possible to complete the quest at most at difficulty <var>1</var>, so output <var>1</var> on the second line.</li>
+<li>For the third threshold value <var>M_{3} = 40</var>, it is possible to complete the quest at most at difficulty <var>2</var>, so output <var>2</var> on the third line.</li>
 </ul>
-<p>This sample input satisfies the constraints of subtasks <var>3, 4, 5, 6, 7</var>, and 8.</p>
+<p>This sample input satisfies the constraints of subtasks <var>3, 4, 5, 6, 7, 8</var>.</p>
 </section>
 </div>
 
@@ -230,7 +230,7 @@
 <h3>Sample Output 3</h3>
 <pre>7000000
 </pre>
-<p>This sample input satisfies the constraints of subtasks <var>2, 3, 4, 5, 6, 7</var>, and 8.</p>
+<p>This sample input satisfies the constraints of subtasks <var>2, 3, 4, 5, 6, 7, 8</var>.</p>
 </section>
 </div>
 
@@ -274,7 +274,7 @@
 20
 20
 </pre>
-<p>This sample input satisfies the constraints of subtasks <var>5, 6, 7</var>, and 8.</p>
+<p>This sample input satisfies the constraints of subtasks <var>5, 6, 7, 8</var>.</p>
 </section>
 </div>
 
@@ -326,7 +326,7 @@
 6594716
 8448125
 </pre>
-<p>This sample input satisfies the constraints of subtasks <var>5, 6, 7</var>, and 8.</p>
+<p>This sample input satisfies the constraints of subtasks <var>5, 6, 7, 8</var>.</p>
 <style>
 .joisp2025-brave3-en-table { position:relative; max-width:100%;overflow-x:auto;margin:1em 0; }
 .joisp2025-brave3-en-table table { display:table;width:auto;max-width:none;overflow:visible;border-collapse:collapse;margin:0; }
