@@ -1,4 +1,134 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>JOI-kun is playing on a sand beach. He makes a sandcastle. The sandcastle made by JOI-kun is contained in a rectangular region in the sand beach. The rectangular region consists of cells of <var>H</var> horizontal rows and <var>W</var> vertical columns. The cell in the <var>i</var>-th row (<var>1 \le i \le H</var>) from the north and the <var>j</var>-th column (<var>1 \le j \le W</var>) from the west has height <var>A_{i,j}</var>. <strong>Note that the values of <var>A_{i,j}</var> are different from each other.</strong></p>
+<p>To the sandcastle, JOI-kun performed the following actions.</p>
+<ol>
+<li>First, JOI-kun chose a cell, and he started moving from the chosen cell.</li>
+<li>Then, he moved from the current cell to an adjacent cell in one of the four direction. He had to move to a cell which is lower than the current cell. He repeated this zero or more times.</li>
+</ol>
+<p>Finally, if we view the cells he visited from above, the cells form a rectangle.</p>
+<p>Given the information of the height <var>A_{i,j}</var> of each cell, write a program which calculates the number of possible rectangles formed by the the cells JOI-kun visited.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input. Given values are all integers.</p>
+<pre><var>H</var> <var>W</var>
+<var>A_{1,1}</var> <var>A_{1,2}</var> <var>\cdots</var> <var>A_{1,W}</var>
+<var>A_{2,1}</var> <var>A_{2,2}</var> <var>\cdots</var> <var>A_{2,W}</var>
+<var>\vdots</var>
+<var>A_{H,1}</var> <var>A_{H,2}</var> <var>\cdots</var> <var>A_{H,W}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output should contain the number of possible rectangles formed by the cells JOI-kun visited.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>H \ge 1</var>.</li>
+<li><var>W \ge 1</var>.</li>
+<li><var>H \times W \le 50\,000</var>.</li>
+<li><var>1 \le A_{i,j} \le 10\,000\,000</var> (<var>1 \le i \le H</var>, <var>1 \le j \le W</var>).</li>
+<li><var>A_{i_1,j_1} \ne A_{i_2,j_2}</var> (<var>1 \le i_1 \le H</var>, <var>1 \le j_1 \le W</var>, <var>1 \le i_2 \le H</var>, <var>1 \le j_2 \le W</var>, <var>(i_1, j_1) \ne (i_2, j_2)</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>9</var> points) <var>H = 1</var>.</li>
+<li>(<var>10</var> points) <var>H \times W \le 100</var>.</li>
+<li>(<var>5</var> points) <var>H \times W \le 1\,500</var>.</li>
+<li>(<var>56</var> points) <var>H \times W \le 7\,000</var>.</li>
+<li>(<var>20</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>1 5
+2 4 7 1 5
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>10
+</pre>
+<p>Since there are <var>10</var> possible rectangles formed by the cells JOI-kun visited, output <var>10</var>.</p>
+<p><img alt="" src="https://img.atcoder.jp/joi2022ho/t5-1.png" /></p>
+<p>This sample input satisfies the constraints of all Subtasks.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>3 2
+18 10
+19 12
+17 13
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>15
+</pre>
+<p>Since there are <var>15</var> possible rectangles formed by the cells JOI-kun visited, output <var>15</var>.</p>
+<p><img alt="" src="https://img.atcoder.jp/joi2022ho/t5-2.png" /></p>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3, 4, 5</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>3 5
+83 47 36 38 40
+13 10 26 68 67
+15 19 20 70 90
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>65
+</pre>
+<p>For example, the following rectangles can be formed by the cells JOI-kun visited. Since there are <var>65</var> possible rectangles in total, output <var>65</var>.</p>
+<p><img alt="" src="https://img.atcoder.jp/joi2022ho/t5-3.png" /></p>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3, 4, 5</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

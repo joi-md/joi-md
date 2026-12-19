@@ -1,4 +1,121 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>President K is taking on the role of adjusting the room temperature of the officers’ room. He wants to make the officers as comfortable as possible.</p>
+<p>Now there are <var>N</var> officers in the room. Each officer is numbered from <var>1</var> to <var>N</var>, and the appropriate temperature for officers <var>i</var> (<var>1 \le i \le N</var>) is <var>A_i</var> degrees when (s)he is not wearing jackets. For each officer, the appropriate temperature drops by <var>T</var> degrees every time (s)he wears a jacket. In other words, when the officer <var>i</var> is wearing <var>k</var> jackets, her/his appropriate temperature is <var>A_i - kT</var> degrees.</p>
+<p>When the room temperature is <var>x</var> degrees and the appropriate temperature of a certain officer is <var>y</var> degrees, the <strong>discomfort index</strong> of the officer is expressed as <var>|x - y|</var>. Note that <var>|t|</var> represents the absolute value of <var>t</var>. Each officer wears the appropriate number of jackets of <var>0</var> or more to minimize discomfort index, depending on the room temperature.</p>
+<p>Here, president K decided to call the maximum discomfort index among all officers as <strong>room’s unpleasantness</strong>, and set the room temperature so that the room’s unpleasantness was minimized. Note that the room temperature must be an integer.</p>
+<p>Write a program which, given information about the officers and the appropriate temperature, calculates the minimum room’s unpleasantness.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<pre><var>N</var> <var>T</var>
+<var>A_{1}</var> <var>A_{2}</var> <var>\cdots</var> <var>A_{N}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output should contain the minimum room’s unpleasantness.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>2 \le N \le 500\,000</var>.</li>
+<li><var>1 \le T \le 10^9</var>.</li>
+<li><var>1 \le A_i \le 10^9</var> (<var>1 \le i \le N</var>).</li>
+<li>Given values are all integers.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>15</var> points) <var>N = 2</var>.</li>
+<li>(<var>5</var> points) <var>N \le 3\,000</var>, <var>T = 1</var>.</li>
+<li>(<var>30</var> points) <var>N \le 3\,000</var>, <var>T \le 2</var>.</li>
+<li>(<var>35</var> points) <var>N \le 3\,000</var>, <var>T \le 3\,000</var>.</li>
+<li>(<var>15</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>2 4
+19 24
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>1
+</pre>
+<p>For example, if the room temperature is set to <var>16</var> degrees, the appropriate temperature for officer <var>1</var> will be <var>15</var> degrees by wearing one jacket; the discomfort index is <var>|16 - 15| = 1</var>. The appropriate temperature for officer <var>2</var> will be <var>16</var> degrees by wearing two jackets; the discomfort index is <var>|16 - 16| = 0</var>. At this time, the room’s unpleasantness becomes <var>1</var>.</p>
+<p>Since the room’s unpleasantness cannot be made smaller than <var>1</var>, output <var>1</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 4, 5</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>3 1
+21 19 23
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>0
+</pre>
+<p>For example, if the room temperature is set to <var>19</var> degrees, the room’s unpleasantness becomes <var>0</var>. Output <var>0</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3, 4, 5</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>6 8
+24 22 21 25 29 17
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>2
+</pre>
+<p>For example, if the room temperature is set to <var>15</var> degrees, the room’s unpleasantness becomes <var>2</var>. Since the room’s unpleasantness cannot be made smaller than <var>2</var>, output <var>2</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>4, 5</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

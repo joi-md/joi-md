@@ -1,4 +1,98 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>20</var> points</p>
+
+<div class="part">
+<section>
+<h3>Task</h3>
+<p>You place white and black go stones on a table. You place the first stone on the left of the table. Then, you place the second stone in the second place from the left. You repeat it <var>n</var> times, and, finally, you place <var>n</var> stones in a line. When you place the <var>i</var>-th stone, you replace the stones on the table by the following rule:</p>
+<ul>
+<li>When <var>i</var> is odd: You do not replace the stones on the table. You put the <var>i</var>-th stone in the <var>i</var>-th place from the left.</li>
+<li>When <var>i</var> is even: If the <var>i</var>-th stone and the rightmost stone on the table have the same color, you do not replace the stones on the table, and put the <var>i</var>-th stone in the <var>i</var>-th place from the left. Otherwise, i.e. if the <var>i</var>-th stone and the rightmost stone on the table have different colors, you remove all consecutive stones of the same color on the right, replace them by stones of the same color as the <var>i</var>-th stone, and place the <var>i</var>-th stone in the rightmost place on the table.</li>
+</ul>
+<p>For example, suppose the stones on the table are</p>
+<p>○○●●○○○</p>
+<p>after placing <var>7</var> stones. (Here ○ denotes a white stone, and ● denotes a black stone.)</p>
+<ul>
+<li>
+<p>If the <var>8</var>-th stone is white (○), since its color and the color of the rightmost stone are the same, you put it on the table. Therefore, the stones on the table become as follows:</p>
+<p>○○●●○○○○</p>
+</li>
+<li>
+<p>If the <var>8</var>-th stone is black (●), since its color and the color of the rightmost stone (○) are different, you remove <var>3</var> consecutive white stones (○) on the right, and replace them by black stones (●). Then, you put the <var>8</var>-th stone on the rightmost place on the table. Therefore, the stones on the table become as follows:</p>
+<p>○○●●●●●●</p>
+</li>
+</ul>
+<p>Write a program which, when the order of stones you place is given, calculates the number of white stones on the table after you place <var>n</var> stones.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>The first line contains a positive integer <var>n</var> (<var>1 \le n \le 100000</var>). The <span style="white-space: nowrap;"><var>(i + 1)</var>-st</span> line (<var>1 \le i \le n</var>) contains <var>c_i</var>, which denotes the color of the <var>i</var>-th stone; if <var>c_i</var> is equal to <var>0</var>, the color of the <var>i</var>-th stone is white; if <var>c_i</var> is equal to <var>1</var>, the color of the <var>i</var>-th stone is black.</p>
+<p>Among the data used for evaluation, <var>50</var>% of the mark is given for test cases satisfying <var>n \le 10000</var>.</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>The output should consist of one line, and the line should contain only the number of white stones on the table after you place <var>n</var> stones.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>8
+1
+0
+1
+1
+0
+0
+0
+0
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>8
+1
+0
+1
+1
+0
+0
+0
+1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>2
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>20</var> 点</p>
 

@@ -1,4 +1,157 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>In the third semester of the first grade of JOI High School, <var>N</var> courses are given for <var>M</var> weeks from the first week to the <var>M</var>-th week. The courses are numbered from <var>1</var> to <var>N</var>. In each week, <var>N</var> classes are given. The <var>i</var>-th class in each week is a class for Course <var>i</var>.</p>
+<p>Bitaro is a student of the first grade. In each of the <var>N \times M</var> classes, he takes one of the following actions.</p>
+<ul>
+<li>Action <var>1</var>: Bitaro attends the class. If he attends a class for Course <var>i</var> (<var>1 \le i \le N</var>), the comprehension level of Course <var>i</var> will be increased by <var>A_i</var>.</li>
+<li>Action <var>2</var>: Bitaro does not attend the class. Instead, he chooses any one of the courses, and studies for the chosen course by himself. If he studies for Course <var>i</var> (<var>1 \le i \le N</var>) by himself for the duration of a class, the comprehension level of Course <var>i</var> will be increased by <var>B_i</var>.</li>
+</ul>
+<p>In the beginning, the comprehension level of every course is <var>0</var>. Since Bitaro wants to practice competitive programming after school, he will not study outside the duration of the classes. When all the classes in the third semester finish, the final examination will be held.</p>
+<p>Bitaro does not want to get a failing grade. Therefore, he wants to maximize the minimum comprehension level of the courses at the moment of the final examination.</p>
+<p>Given the length of the semester, the number of the courses, and the incremental values of the comprehension levels, write a program which calculates the maximum possible value of the minimum comprehension level of the courses at the moment of the final examination.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input. Given values are all integers.</p>
+<pre><var>N</var> <var>M</var>
+<var>A_{1}</var> <var>A_{2}</var> <var>\cdots</var> <var>A_{N}</var>
+<var>B_{1}</var> <var>B_{2}</var> <var>\cdots</var> <var>B_{N}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output should contain the maximum possible value of the minimum comprehension level of the courses at the moment of the final examination.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>1 \le N \le 300\,000</var>.</li>
+<li><var>1 \le M \le 1\,000\,000\,000</var>.</li>
+<li><var>1 \le A_i \le 1\,000\,000\,000</var> (<var>1 \le i \le N</var>).</li>
+<li><var>1 \le B_i \le 1\,000\,000\,000</var> (<var>1 \le i \le N</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>10</var> points) <var>M = 1</var>.</li>
+<li>(<var>25</var> points) <var>N \times M \le 300\,000</var>, <var>A_i = B_i</var> (<var>1 \le i \le N</var>).</li>
+<li>(<var>27</var> points) <var>N \times M \le 300\,000</var>.</li>
+<li>(<var>29</var> points) <var>A_i = B_i</var> (<var>1 \le i \le N</var>).</li>
+<li>(<var>9</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>3 3
+19 4 5
+2 6 2
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>18
+</pre>
+<p>For example, if Bitaro studies in the following way, the compehension level of Course <var>1</var>, <var>2</var>, <var>3</var> will be <var>19</var>, <var>18</var>, <var>19</var>, respectively.</p>
+<ul>
+<li>In the first week, at the time of Course <var>1</var>, he studies for Course <var>2</var> by himself.</li>
+<li>In the first week, at the time of Course <var>2</var>, he studies for Course <var>2</var> by himself.</li>
+<li>In the first week, at the time of Course <var>3</var>, he attends the class for Course <var>3</var>.</li>
+<li>In the second week, at the time of Course <var>1</var>, he attends the class for Course <var>1</var>.</li>
+<li>In the second week, at the time of Course <var>2</var>, he studies for Course <var>3</var> by himself.</li>
+<li>In the second week, at the time of Course <var>3</var>, he attends the class for Course <var>3</var>.</li>
+<li>In the third week, at the time of Course <var>1</var>, he studies for Course <var>3</var> by himself.</li>
+<li>In the third week, at the time of Course <var>2</var>, he studies for Course <var>2</var> by himself.</li>
+<li>In the third week, at the time of Course <var>3</var>, he attends the class for Course <var>3</var>.</li>
+</ul>
+<p>Since the minimum comprehension level of the courses cannot be larger than or equal to <var>19</var>, output <var>18</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>3, 5</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>2 1
+9 7
+2 6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>7
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 3, 5</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>5 60000
+630510219 369411957 874325200 990002527 567203997
+438920902 634940661 593780254 315929832 420627496
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>41397427274960
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>3, 5</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 4</h3>
+<pre>4 25
+1 2 3 4
+1 2 3 4
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 4</h3>
+<pre>48
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3, 4, 5</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

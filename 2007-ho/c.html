@@ -1,0 +1,150 @@
+<span class="lang">
+<span class="lang-en">
+<p>Score : <var>20</var> points</p>
+
+<div class="part">
+<section>
+<h3>Task</h3>
+<p>A long time ago lived many people in a settlement here. The people built structures of various shapes and various sizes. However, those structures have long been lost, and the only clues to deduce the position of the structures are some literature and the columns found in the ruin.</p>
+<p>The literature describes a temple. The temple were precisely square-shaped when viewed from the above, and columns were located at the four corners of the temple. We do not know in which direction the temple was built or whether any columns were on the edges of or inside the temple. Archaeologists deduced that the temple must be the square made of columns found in the ruin with the maximum area.</p>
+<p>Write a program which, given the coordinates of positions of columns, finds the square made of four columns with the maximum area and reports its area. Note that the edges of the square are not necessarily parallel to the coordinate axes.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Example</h3>
+<p>In the example depicted in the figure below, there are ten columns among which four columns at <var>(4, 2)</var>, <var>(5, 2)</var>, <var>(5, 3)</var>, <var>(4, 3)</var> and four columns at <var>(1, 1)</var>, <var>(4, 0)</var>, <var>(5, 3)</var>, <var>(2, 4)</var> compose squares. The latter is larger and its area is <var>10</var>.</p>
+<div style="text-align: center;">
+<img alt="c-en-61193fa18e.png" src="https://img.atcoder.jp/joi2007ho/c-en-61193fa18e.png" style="max-width: 100%; width: 259px;" />
+</div>
+
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>The first line contains <var>n</var>, the number of the columns found in the ruin.</p>
+<p>Each of the following <var>n</var> lines contains two space-separated integers that are the <var>x</var>- and <var>y</var>-coordinates of a column.</p>
+<p>No columns appear more than once.</p>
+<p><var>n</var> is an integer in the range <var>1 \le n \le 3000</var>, and the <var>x</var>- and <var>y</var>-coordinates of columns are integers between <var>0</var> and <var>5000</var>, inclusive.</p>
+<p><var>30\%</var> of the mark is given for test cases with <var>1 \le n \le 100</var> and <var>60\%</var> of the mark is given for test cases with <var>1 \le n \le 500</var>.</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>The output should contain a single integer, which is the maximum area of a square made of four columns if one exists, or <var>0</var> otherwise.</p>
+<p>The following are the input and the output corresponding to the example above.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>10
+9 4
+4 3
+1 1
+4 2
+2 4
+5 8
+4 0
+5 3
+0 5
+5 2
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>10
+</pre></section>
+</div>
+</span>
+<span class="lang-ja">
+<p>配点 : <var>20</var> 点</p>
+
+<div class="part">
+<section>
+<h3>問題</h3>
+<p>昔，そこには集落があり，多くの人が暮らしていた．人々は形も大きさも様々な建物を建てた．だが，それらの建造物は既に失われ，文献と，遺跡から見つかった柱だけが建造物の位置を知る手がかりだった．</p>
+<p>文献には神殿の記述がある．神殿は上から見ると正確に正方形になっており，その四隅には柱があった．神殿がどの向きを向いていたかはわからない．また，辺上や内部に柱があったかどうかもわからない．考古学者たちは，遺跡から見つかった柱の中で，正方形になっているもののうち，面積が最大のものが神殿に違いないと考えた．</p>
+<p>柱の位置の座標が与えられるので，<var>4</var> 本の柱でできる正方形のうち面積が最大のものを探し，その面積を出力するプログラムを書け．なお，正方形の辺は座標軸に平行とは限らないことに注意せよ．</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>例</h3>
+<p>下の図の例では，<var>10</var> 本の柱があり，座標 <var>(4, 2), (5, 2), (5, 3), (4, 3)</var> にある <var>4</var> 本と座標 <var>(1, 1), (4, 0), (5, 3), (2, 4)</var> にある <var>4</var> 本が正方形をなしている．面積が最大の正方形は後者で，その面積は <var>10</var> である．</p>
+<div style="text-align: center;">
+<img alt="c-ja-71879a8050.png" src="https://img.atcoder.jp/joi2007ho/c-ja-71879a8050.png" style="max-width: 100%; width: 260px;" />
+</div>
+
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>入力</h3>
+<p><var>1</var> 行目には，遺跡から見つかった柱の本数 <var>n</var> が書かれている．</p>
+<p><var>2</var> 行目から <var>n + 1</var> 行目までの <var>n</var> 行の各々には，柱の <var>x</var> 座標と <var>y</var> 座標が空白区切りで書かれている．</p>
+<p><var>1</var> 本の柱が <var>2</var> 度以上現れることはない．</p>
+<p><var>n</var> は <var>1 \leqq n \leqq 3000</var> を満たす整数であり，柱の <var>x</var> 座標と <var>y</var> 座標は <var>0</var> 以上 <var>5000</var> 以下の整数である．</p>
+<p>採点用データのうち，配点の <var>30\%</var> 分は <var>1 \leqq n \leqq 100</var> を満たし，配点の <var>60\%</var> 分は <var>1 \leqq n \leqq 500</var> を満たす．</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>出力</h3>
+<p>出力には <var>1</var> 個の整数を出力する．<var>4</var> 本の柱からなる正方形が存在する場合は，そのような正方形のうち面積が最大のものの面積を出力し，そのような正方形が存在しない場合は <var>0</var> を出力せよ．</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>入出力の例</h3>
+<p>例に対応する入出力は以下の通りである．</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 1</h3>
+<pre>10
+9 4
+4 3
+1 1
+4 2
+2 4
+5 8
+4 0
+5 3
+0 5
+5 2
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 1</h3>
+<pre>10
+</pre></section>
+</div>
+</span>
+</span>

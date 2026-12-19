@@ -1,4 +1,208 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>IOI Railway Company is operating lines on a railway track. There are <var>N</var> stations in a straight line, numbered from <var>1</var> to <var>N</var>. For each <var>i</var> (<var>1 \le i \le N - 1</var>), Station <var>i</var> and Station <var>i + 1</var> are connected directly by a railway track.</p>
+<p>IOI Railway Company is operating <var>M</var> lines, numbered from <var>1</var> to <var>M</var>. In Line <var>j</var> (<var>1 \le j \le M</var>), the starting station is Station <var>A_j</var>, and the terminal station is Station <var>B_j</var>. A train stops at every station. Namely, if <var>A_j &lt; B_j</var> a train of Line <var>j</var> stops at Station <var>A_j</var>, Station <var>A_j + 1, \ldots</var>, Station <var>B_j</var>, in this order. If <var>A_j &gt; B_j</var>, a train of Line <var>j</var> stops at Station <var>A_j</var>, Station <var>A_j - 1, \ldots</var>, Station <var>B_j</var>, in this order.</p>
+<p>JOI-kun is a traveler. He has <var>Q</var> travel plans. In the <var>k</var>-th plan (<var>1 \le k \le Q</var>), he travels from Station <var>S_k</var> to Station <var>T_k</var> by taking lines.</p>
+<p>However, JOI-kun is tired from a long journey. He wants to take a vacant train and get a seat. Thus, JOI-kun decided that he takes a train of a line at a station only if it is the <var>K</var>-th or earlier stop from the starting station of the line. In other words, if <var>A_j &lt; B_j</var>, he can take a train of Line <var>j</var> only at Station <var>A_j</var>, Station <var>A_j + 1, \ldots</var>, Station <var>\min{A_j + K - 1, B_j - 1}</var>. If <var>A_j &gt; B_j</var>, he can take a train of Line <var>j</var> only at Station <var>A_j</var>, Station <var>A_j - 1, \ldots</var>, Station <var>\max{A_j - K + 1, B_j + 1}</var>. JOI-kun will get out of the train at a station between the station next to where he takes the train and the terminal station, inclusive.</p>
+<p>Under these conditions, JOI-kun wants to minimize the number of times of taking trains.</p>
+<p>Given the information of the lines of IOI Railway Company and JOI-kun’s plans, write a program which calculates, for each of JOI-kun’s plans, the minimum number of times of taking trains needed for JOI-kun to achieve it.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input. Given values are all integers.</p>
+<pre><var>N</var> <var>K</var>
+<var>M</var>
+<var>A_{1}</var> <var>B_{1}</var>
+<var>A_{2}</var> <var>B_{2}</var>
+<var>\vdots</var>
+<var>A_{M}</var> <var>B_{M}</var>
+<var>Q</var>
+<var>S_{1}</var> <var>T_{1}</var>
+<var>S_{2}</var> <var>T_{2}</var>
+<var>\vdots</var>
+<var>S_{Q}</var> <var>T_{Q}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write <var>Q</var> lines to the standard output. The <var>k</var>-th line (<var>1 \le k \le Q</var>) should contain the minimum number of times of taking trains needed for JOI-kun to achieve the <var>k</var>-th plan. If it is not possible to achieve the <var>k</var>-th plan, output <code>-1</code>.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>2 \le N \le 100\,000</var>.</li>
+<li><var>1 \le K \le N - 1</var>.</li>
+<li><var>1 \le M \le 200\,000</var>.</li>
+<li><var>1 \le A_j \le N</var> (<var>1 \le j \le M</var>).</li>
+<li><var>1 \le B_j \le N</var> (<var>1 \le j \le M</var>).</li>
+<li><var>A_j \ne B_j</var> (<var>1 \le j \le M</var>).</li>
+<li><var>(A_j, B_j) \ne (A_k, B_k)</var> (<var>1 \le j &lt; k \le M</var>).</li>
+<li><var>1 \le Q \le 50\,000</var>.</li>
+<li><var>1 \le S_k \le N</var> (<var>1 \le k \le Q</var>).</li>
+<li><var>1 \le T_k \le N</var> (<var>1 \le k \le Q</var>).</li>
+<li><var>S_k \ne T_k</var> (<var>1 \le k \le Q</var>).</li>
+<li><var>(S_k, T_k) \ne (S_l, T_l)</var> (<var>1 \le k &lt; l \le Q</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>8</var> points) <var>N \le 300</var>, <var>M \le 300</var>, <var>Q \le 300</var>.</li>
+<li>(<var>8</var> points) <var>N \le 2\,000</var>, <var>M \le 2\,000</var>, <var>Q \le 2\,000</var>.</li>
+<li>(<var>11</var> points) <var>Q = 1</var>.</li>
+<li>(<var>25</var> points) <var>K = N - 1</var>.</li>
+<li>(<var>35</var> points) <var>A_j &lt; B_j</var> (<var>1 \le j \le M</var>), <var>S_k &lt; T_k</var> (<var>1 \le k \le Q</var>).</li>
+<li>(<var>13</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>5 2
+2
+5 1
+3 5
+3
+5 3
+3 2
+2 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>1
+2
+-1
+</pre>
+<p>In the first plan, JOI-kun travels from Station <var>5</var> to Station <var>3</var>. For example, this plan is achieved if JOI-kun takes a train of Line <var>1</var> at Station <var>5</var>, and get out of the train at Station <var>3</var>. In total, JOI-kun will take one train. Since it is impossible to achieve the plan by taking less than one train, output <var>1</var> in the first line.</p>
+<p>In the second plan, JOI-kun travels from Station <var>3</var> to Station <var>2</var>. For example, this plan is achieved if JOI-kun takes a train of Line <var>2</var> at Station <var>3</var>, get out of the train at Station <var>4</var>, takes a train of Line <var>1</var> at Station <var>4</var>, and get out of the train at Station <var>2</var>. In total, JOI-kun will take two trains. Since it is impossible to achieve the plan by taking less than two trains, output <var>2</var> in the second line.</p>
+<p>In the third plan, JOI-kun travels from Station <var>2</var> to Station <var>1</var>. Since it is impossible for JOI-kun to achieve this plan, output <code>-1</code> in the third line.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 6</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>6 3
+2
+1 6
+5 1
+4
+5 1
+6 3
+3 6
+2 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>1
+-1
+1
+2
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 6</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>6 5
+4
+3 1
+2 4
+5 3
+4 6
+5
+1 5
+3 2
+2 6
+6 3
+5 4
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>-1
+1
+2
+-1
+1
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 4, 6</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 4</h3>
+<pre>12 1
+5
+1 7
+10 12
+3 5
+8 10
+5 9
+7
+2 11
+5 8
+3 12
+4 6
+1 9
+9 10
+1 4
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 4</h3>
+<pre>-1
+1
+4
+-1
+2
+-1
+1
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 5, 6</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

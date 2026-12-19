@@ -1,4 +1,77 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>20</var> points</p>
+
+<div class="part">
+<section>
+<h3>Task</h3>
+<p>You play darts by the following rule:</p>
+<blockquote>
+<p>You can throw at most <var>4</var> darts to the target. It is not necessarily to throw all <var>4</var> darts. It is allowed that you do not throw any darts. The target is divided into <var>N</var> parts, and the points of the parts are <var>P_1, \ldots, P_N</var>. Your score is based on the sum <var>S</var> of the points of the parts where darts hit. If <var>S</var> does not exceed given <var>M</var>, your score is <var>S</var>. However, if <var>S</var> exceeds <var>M</var>, your score becomes <var>0</var>.</p>
+</blockquote>
+<p>Write a program which, when the points of the parts and the value of <var>M</var> are given, calculates the maximum of scores you can get.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>The first line contains two space-separated integers <var>N</var> (<var>1 \le N \le 1000</var>) and <var>M</var> (<var>1 \le M \le 200000000 = 2 \times 10^8</var>) in this order. The <span style="white-space: nowrap;"><var>(i + 1)</var>-st</span> line (<var>1 \le i \le N</var>) contains an integer <var>P_i</var> (<var>1 \le P_i \le 100000000 = 10^8</var>).</p>
+<p>Among the data used for evaluation, <var>20</var>% of the mark is given for test cases satisfying <var>N \le 100</var>, and <var>50</var>% of the mark is given for test cases satisfying <var>N \le 300</var>.</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>The output should consist of one line, and the line should contain the maximum of scores you can get.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>4 50
+3
+14
+15
+9
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>48
+</pre>
+<p>In this example, you get the maximum score when <var>3</var> darts hit the part of <var>15</var> points, and <var>1</var> dart hit the part of <var>3</var> points. Your score is <var>48</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>3 21
+16
+11
+2
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>20
+</pre>
+<p>In this example, you get the maximum score when <var>1</var> dart hit the part of <var>16</var> points, <var>2</var> darts hit the part of <var>2</var> points. Your score is <var>20</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>20</var> 点</p>
 

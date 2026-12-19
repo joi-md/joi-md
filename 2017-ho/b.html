@@ -1,4 +1,236 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>The JOI Railways is the only railway company in the Kingdom of JOI. There are <var>N</var> stations numbered from <var>1</var> to <var>N</var> along a railway. Currently, two kinds of trains are operated; one is express and the other one is local. A local train stops at every station. For each <var>i</var> (<var>1 \le i &lt; N</var>), by a local train, it takes <var>A</var> minutes from the station <var>i</var> to the station (<var>i + 1</var>).</p>
+<p>An express train stops only at the stations <var>S_1, S_2, \ldots, S_M</var> (<var>1 = S_1 &lt; S_2 &lt; \ldots &lt; S_M = N</var>). For each <var>i</var> (<var>1 \le i &lt; N</var>), by an express train, it takes <var>B</var> minutes from the station <var>i</var> to the station (<var>i + 1</var>).</p>
+<p>The JOI Railways plans to operate another kind of trains called “semiexpress.” For each <var>i</var> (<var>1 \le i &lt; N</var>), by a semiexpress train, it takes <var>C</var> minutes from the station <var>i</var> to the station (<var>i + 1</var>). The stops of semiexpress trains are not yet determined. But they must satisfy the following conditions:</p>
+<ul>
+<li>Semiexpress trains must stop at every station where express trains stop.</li>
+<li>Semiexpress trains must stop at <var>K</var> stations exactly.</li>
+</ul>
+<p>The JOI Railways wants to maximize the number of stations (except for the station <var>1</var>) to which we can travel from the station <var>1</var> within <var>T</var> minutes. The JOI Railways plans to determine the stops of semiexpress trains so that this number is maximized. We do not count the standing time of trains.</p>
+<p>When we travel from the station <var>1</var> to another station, we can take trains only to the direction where the numbers of stations increase. If several kinds of trains stop at the station <var>i</var> (<var>2 \le i \le N - 1</var>), you can transfer between any trains which stop at that station.</p>
+<p>When the stops of semiexpress trains are determined appropriately, what is the maximum number of stations (except for the station <var>1</var>) to which we can travel from the station <var>1</var> within <var>T</var> minutes?</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Task</h3>
+<p>Given the number of stations of the JOI Railways, the stops of express trains, the speeds of the trains, and maximum travel time, write a program which calculates the maximum number of stations which satisfy the condition on the travel time.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<ul>
+<li>The first line of input contains three space separated integers <var>N, M, K</var>. This means there are <var>N</var> stations of the JOI Railways, an express train stops at <var>M</var> stations, and a semiexpress train stops at <var>K</var> stations,</li>
+<li>The second line of input contains three space separated integers <var>A, B, C</var>. This means it takes <var>A, B, C</var> minutes by a local, express, semiexpress train to travel from a station to the next station, respectively.</li>
+<li>The third line of input contains an integer <var>T</var>. This means the JOI Railways wants to maximize the number of stations (except for the station <var>1</var>) to which we can travel from the station <var>1</var> within <var>T</var> minutes.</li>
+<li>The <var>i</var>-th line (<var>1 \le i \le M</var>) of the following <var>M</var> lines contains an integer <var>S_i</var>. This means an express train stops at the station <var>S_i</var>.</li>
+</ul>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output contains the maximum number of stations satisfying the condition on the travel time.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<p>All input data satisfy the following conditions.</p>
+<ul>
+<li><var>2 \le N \le 1\,000\,000\,000</var>.</li>
+<li><var>2 \le M \le K \le 3\,000</var>.</li>
+<li><var>K \le N</var>.</li>
+<li><var>1 \le B &lt; C &lt; A \le 1\,000\,000\,000</var>.</li>
+<li><var>1 \le T \le 10^{18}</var>.</li>
+<li><var>1 = S_1 &lt; S_2 &lt; \ldots &lt; S_M = N</var>.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<h4>Subtask 1 (<var>18</var> points)</h4>
+<p>The following conditions are satisfied.</p>
+<ul>
+<li><var>N \le 300</var>.</li>
+<li><var>K - M = 2</var>.</li>
+<li><var>A \le 1\,000\,000</var>.</li>
+<li><var>T \le 1\,000\,000\,000</var>.</li>
+</ul>
+<h4>Subtask 2 (<var>30</var> points)</h4>
+<ul>
+<li><var>N \le 300</var>.</li>
+</ul>
+<h4>Subtask 3 (<var>52</var> points)</h4>
+<p>There are no additional constraints.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>10 3 5
+10 3 5
+30
+1
+6
+10
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>8
+</pre>
+<p>In this sample input, there are <var>10</var> stations of the JOI Railways. An express train stops at three stations <var>1</var>, <var>6</var>, <var>10</var>. Assume that the stops of an semiexpress train are <var>1</var>, <var>5</var>, <var>6</var>, <var>8</var>, <var>10</var>. Then, among the stations <var>2</var>, <var>3, \ldots, 10</var>, we can travel from the station <var>1</var> to every station except for the station <var>9</var> within <var>30</var> minutes.</p>
+<p>For some <var>i</var>, the travel time and the route from the station <var>1</var> to the station <var>i</var> are as follows:</p>
+<ul>
+<li>From the station <var>1</var> to the station <var>3</var>, we can travel using a local train only. The travel time is <var>20</var> minutes.</li>
+<li>From the station <var>1</var> to the station <var>7</var>, we travel from the station <var>1</var> to the station <var>6</var> by an express train, and transfer to a local train. The travel time is <var>25</var> minutes.</li>
+<li>From the station <var>1</var> to the station <var>8</var>, we travel from the station <var>1</var> to the station <var>6</var> by an express train, and transfer to a semiexpress train. The travel time is <var>25</var> minutes.</li>
+<li>From the station <var>1</var> to the station <var>9</var>, we travel from the station <var>1</var> to the station <var>6</var> by an express train, from the station <var>6</var> to the station <var>8</var> by a semiexpress train, and from the station <var>8</var> to the station <var>9</var> by a local train. In total, the travel time is <var>35</var> minutes.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>10 3 5
+10 3 5
+25
+1
+6
+10
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>7
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>90 10 12
+100000 1000 10000
+10000
+1
+10
+20
+30
+40
+50
+60
+70
+80
+90
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>2
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 4</h3>
+<pre>12 3 4
+10 1 2
+30
+1
+11
+12
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 4</h3>
+<pre>8
+</pre>
+<p>This sample input does not satisfy the constraints of Subtask <var>1</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 5</h3>
+<pre>300 8 16
+345678901 123456789 234567890
+12345678901
+1
+10
+77
+82
+137
+210
+297
+300
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 5</h3>
+<pre>72
+</pre>
+<p>This sample input does not satisfy the constraints of Subtask <var>1</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 6</h3>
+<pre>1000000000 2 3000
+1000000000 1 2
+1000000000
+1
+1000000000
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 6</h3>
+<pre>3000
+</pre>
+<p>This sample input does not satisfy the constraints of Subtask <var>1</var>. Also, this sample input does not satisfy the constraints of Subtask <var>2</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 <p>JOI 国の唯一の鉄道会社である JOI 鉄道には <var>1</var> 本の線路に沿って <var>N</var> 個の駅があり，順に <var>1, 2, \ldots, N</var> の番号が付いている．現在，運行されている電車の種別は，<strong>急行</strong>と<strong>普通</strong>の <var>2</var> 種類である．</p>

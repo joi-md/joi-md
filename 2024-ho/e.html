@@ -1,4 +1,327 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>In JOI city, there is a grid-shaped road network consisting of <var>H</var> infinitely long east-west roads and <var>W</var> infinitely long north-south roads. Intersection <var>(i, j)</var> (<var>1 \le i \le H</var>, <var>1 \le j \le W</var>) is the intersection where the <var>i</var>-th northernmost east-west road and the <var>j</var>-th westernmost north-south road cross.</p>
+<p>Currently, part of the roads is closed due to poor road conditions. Specifically, the status of the roads is as follows:</p>
+<ul>
+<li>The segment in the <var>i</var>-th northernmost east-west road (<var>1 \le i \le H</var>) connecting intersection <var>(i, j)</var> and intersection <var>(i, j + 1)</var> (<var>1 \le j \le W - 1</var>) is closed if <var>A_{i,j} = 0</var> and passable if <var>A_{i,j} = 1</var>.</li>
+<li>The segment in the <var>j</var>-th westernmost north-south road (<var>1 \le j \le W</var>) connecting intersection <var>(i, j)</var> and intersection <var>(i + 1, j)</var> (<var>1 \le i \le H - 1</var>) is closed if <var>B_{i,j} = 0</var> and passable if <var>B_{i,j} = 1</var>.</li>
+<li>The other part of the roads (the part of roads outside the <var>H \times W</var> intersections) is closed.</li>
+</ul>
+<p>President K, the mayor of JOI city, decided to make a <strong>repair plan</strong> of the road network. A repair plan consists of zero or more <strong>repairs</strong>. A repair is done by choosing an integer <var>i</var> satisfying <var>1 \le i \le H</var> and doing the following:</p>
+<blockquote>
+<p>For <strong>every</strong> integer <var>j</var> satisfying <var>1 \le j \le W - 1</var>, make the segment in the <var>i</var>-th northernmost east-west road connecting intersection <var>(i, j)</var> and intersection <var>(i, j + 1)</var> passable (if it is closed). The repair takes <var>C_i</var> days. Note that <var>C_i</var> is either <var>1</var> or <var>2</var>.</p>
+</blockquote>
+<p>Since no two repairs in a repair plan can be done in parallel, the <strong>period</strong> of a repair plan is equal to the sum of the time taken by repairs consisting the repair plan.</p>
+<p>President K thinks that securing the route between city facilities is important and asks you <var>Q</var> questions. The <var>k</var>-th questions (<var>1 \le k \le Q</var>) is as follows:</p>
+<blockquote>
+<p>Is there a repair plan that makes <var>T_k</var> intersections <var>(X_{k,1}, Y_{k,1}), (X_{k,2}, Y_{k,2}), \ldots, (X_{k,T_k}, Y_{k,T_k})</var> mutually reachable? If so, what is the minimum possible period of such a repair plan?</p>
+</blockquote>
+<p>Write a program which, given the status of the road network, the days taken by repairing each east-west road and the details of the questions by President K, answers all the questions.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<pre><var>H</var> <var>W</var> <var>Q</var>
+<var>A_{1,1} A_{1,2} \cdots A_{1,W-1}</var>
+<var>A_{2,1} A_{2,2} \cdots A_{2,W-1}</var>
+<var>\vdots</var>
+<var>A_{H,1} A_{H,2} \cdots A_{H,W-1}</var>
+<var>B_{1,1} B_{1,2} \cdots B_{1,W}</var>
+<var>B_{2,1} B_{2,2} \cdots B_{2,W}</var>
+<var>\vdots</var>
+<var>B_{H-1,1} B_{H-1,2} \cdots B_{H-1,W}</var>
+<var>C_{1}</var> <var>C_{2}</var> <var>\cdots</var> <var>C_{H}</var>
+<var>\mathrm{Query}_1</var>
+<var>\mathrm{Query}_2</var>
+<var>\vdots</var>
+<var>\mathrm{Query}_Q</var>
+</pre>
+<p>Here, <var>\mathrm{Query}_k</var> (<var>1 \le k \le Q</var>) is as follows:</p>
+<pre><var>T_{k}</var>
+<var>X_{k,1}</var> <var>Y_{k,1}</var>
+<var>X_{k,2}</var> <var>Y_{k,2}</var>
+<var>\vdots</var>
+<var>X_{k,T_k}</var> <var>Y_{k,T_k}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write <var>Q</var> lines to the standard output. In the <var>k</var>-th line (<var>1 \le k \le Q</var>), output the minimum possible period, in days, of a repair plan that makes <var>T_k</var> intersections <var>(X_{k,1}, Y_{k,1}), (X_{k,2}, Y_{k,2}), \ldots, (X_{k,T_k}, Y_{k,T_k})</var> mutually reachable if such a repair plan exists. Otherwise, output <code>-1</code>.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>2 \le H</var>.</li>
+<li><var>2 \le W</var>.</li>
+<li><var>H \times W \le 1\,000\,000</var>.</li>
+<li><var>1 \le Q \le 100\,000</var>.</li>
+<li><var>A_{i,j}</var> is either <var>0</var> or <var>1</var> (<var>1 \le i \le H</var>, <var>1 \le j \le W - 1</var>).</li>
+<li><var>B_{i,j}</var> is either <var>0</var> or <var>1</var> (<var>1 \le i \le H - 1</var>, <var>1 \le j \le W</var>).</li>
+<li><var>C_i</var> is either <var>1</var> or <var>2</var> (<var>1 \le i \le H</var>).</li>
+<li><var>2 \le T_k</var> (<var>1 \le k \le Q</var>).</li>
+<li><var>T_1 + T_2 + \ldots + T_Q \le 200\,000</var>.</li>
+<li><var>1 \le X_{k,l} \le H</var> (<var>1 \le k \le Q</var>, <var>1 \le l \le T_k</var>).</li>
+<li><var>1 \le Y_{k,l} \le W</var> (<var>1 \le k \le Q</var>, <var>1 \le l \le T_k</var>).</li>
+<li><var>(X_{k,1}, Y_{k,1}), (X_{k,2}, Y_{k,2}), \ldots, (X_{k,T_k}, Y_{k,T_k})</var> are distinct (<var>1 \le k \le Q</var>).</li>
+<li>Given values are all integers.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>10</var> points) <var>C_i = 1</var> (<var>1 \le i \le H</var>), <var>Q \le 5</var>, <var>T_k = 2</var> (<var>1 \le k \le Q</var>), <var>A_{i,j} = 0</var> (<var>1 \le i \le H</var>, <var>1 \le j \le W - 1</var>).</li>
+<li>(<var>6</var> points) <var>C_i = 1</var> (<var>1 \le i \le H</var>), <var>Q \le 5</var>, <var>T_k = 2</var> (<var>1 \le k \le Q</var>).</li>
+<li>(<var>15</var> points) <var>C_i = 1</var> (<var>1 \le i \le H</var>), <var>Q \le 5</var>.</li>
+<li>(<var>11</var> points) <var>C_i = 1</var> (<var>1 \le i \le H</var>), <var>T_k = 2</var> (<var>1 \le k \le Q</var>).</li>
+<li>(<var>6</var> points) <var>C_i = 1</var> (<var>1 \le i \le H</var>).</li>
+<li>(<var>12</var> points) <var>Q \le 5</var>.</li>
+<li>(<var>26</var> points) <var>T_k = 2</var> (<var>1 \le k \le Q</var>).</li>
+<li>(<var>14</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>4 3 4
+00
+00
+00
+00
+100
+001
+000
+1 1 1 1
+2
+1 1
+3 3
+2
+3 1
+1 2
+2
+2 3
+3 3
+2
+4 2
+3 2
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>1
+3
+0
+-1
+</pre>
+<p>The figure below shows the current status of the road network. The gray part is closed, and the blue part is passable.</p>
+<p><img alt="" src="https://img.atcoder.jp/joi2024ho/73ebcf5587737422992c1ccd10f5e1ff.png" /></p>
+<ul>
+<li>
+<p>In the first question, a repair with <var>i = 2</var> will make the status of the road network as follows, and intersections <var>(1, 1)</var> and <var>(3, 3)</var> will be mutually connected.</p>
+<p><img alt="" src="https://img.atcoder.jp/joi2024ho/c5f1d272e8103beee21f2bb2c00a7891.png" /></p>
+<p>The period of a repair plan consisting of this single repair is <var>1</var> day, and there is no repair plan with a shorter period that makes intersections <var>(1, 1)</var> and <var>(3, 3)</var> mutually reachable, so your program should output <var>1</var> in the first line.</p>
+</li>
+<li>
+<p>In the second question, three repairs with <var>i = 1, 2, 3</var> respectively will make the intersecion <var>(3, 1)</var> and <var>(1, 2)</var> mutually reachable. The period of a repair plan consisting of these three repairs is <var>3</var> days, and there is no repair plan with a shorter period that makes intersecions <var>(3, 1)</var> and <var>(1, 2)</var> mutually reachable, so your program should output <var>3</var> in the second line.</p>
+</li>
+<li>In the third question, the intersections <var>(2, 3)</var> and <var>(3, 3)</var> are already mutually reachable, so your program should output <var>0</var> in the third line.</li>
+<li>In the fourth question, there is no repair plan that makes intersections <var>(4, 2)</var> and <var>(3, 2)</var> mutually reachable, so your program should output <code>-1</code> in the fourth line.</li>
+</ul>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 3, 4, 5, 6, 7, 8</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>4 4 4
+100
+110
+011
+010
+0010
+1001
+0101
+1 1 1 1
+2
+1 2
+3 1
+2
+1 4
+4 1
+2
+3 2
+1 2
+2
+4 3
+1 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>1
+3
+2
+2
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3, 4, 5, 6, 7, 8</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>7 3 3
+10
+00
+00
+10
+00
+01
+00
+110
+101
+011
+001
+110
+100
+1 1 1 1 1 1 1
+3
+7 2
+3 1
+3 2
+3
+3 1
+6 3
+2 3
+7
+2 2
+1 3
+7 3
+5 2
+1 2
+7 2
+3 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>3
+2
+4
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>3, 5, 6, 8</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 4</h3>
+<pre>4 3 3
+00
+00
+10
+00
+110
+011
+001
+1 2 2 2
+2
+1 1
+3 1
+2
+4 3
+2 1
+2
+4 1
+1 3
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 4</h3>
+<pre>1
+2
+5
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>6, 7, 8</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 5</h3>
+<pre>7 3 2
+01
+00
+00
+00
+00
+10
+01
+100
+110
+011
+001
+101
+001
+1 1 2 1 1 2 2
+3
+7 2
+1 3
+5 1
+5
+1 1
+2 2
+3 1
+2 3
+4 2
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 5</h3>
+<pre>4
+1
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>6, 8</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

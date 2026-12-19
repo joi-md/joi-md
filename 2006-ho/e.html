@@ -1,0 +1,229 @@
+<span class="lang">
+<span class="lang-en">
+<p>Score : <var>20</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>There are many rectangular sheets placed on the plane. Your task is to write a program to calculate the area covered by the sheets, as well as the length of the circumference surrounding the area.</p>
+<p>We assume the standard coordinate system to represent the sheets on the plane. The sheets are arranged so that the following conditions are satisfied:</p>
+<p>(1) The <var>x</var>- and <var>y</var>- coordinates of four vertices of each sheet are integers between <var>0</var> and <var>10000</var>.</p>
+<p>(2) Each side of any sheet is parallel to either the <var>x</var>-axis or the <var>y</var>-axis.</p>
+<p>(3) The number of sheets is at most <var>10000</var>.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>The first line of input contains <var>2</var> integers <var>n</var>, the number of sheets, and <var>r</var>, the type of the problem, separated by a single space character. The <span style="white-space: nowrap;"><var>i + 1</var>-st</span> line contains four integers <var>x_1, y_1, x_2</var> and <var>y_2</var> in this order, separated by a single space character between them, to represent the left-lower coordinate <var>(x_1, y_1)</var> and the right-upper coordinate <var>(x_2, y_2)</var> of the <var>i</var>-th sheet.</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>The area should be output on the first line of output in case <var>r = 1</var>. The length of the cicumference should be output on the second line additionally in case <var>r = 2</var>. In each case the last line should end with the Return code.</p>
+<p>The coordinates of vertices of sheets are between <var>0</var> and <var>100</var>, <var>40\%</var> among all the input data, and a half of them are restricted to <var>r = 1</var>. Also, <var>r</var> is restricted to be <var>1</var> for a half among all the input data.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>5 1
+0 0 3 2
+1 1 2 5
+0 4 6 5
+3 3 5 6
+5 0 7 6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>29
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>5 2
+0 0 3 2
+1 1 2 5
+0 4 6 5
+3 3 5 6
+5 0 7 6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>29
+38
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>2 2
+0 0 8 9
+0 0 9 8
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>80
+36
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 4</h3>
+<pre>3 2
+2 2 8 9
+3 0 4 9
+5 0 7 9
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 4</h3>
+<pre>45
+36
+</pre></section>
+</div>
+</span>
+<span class="lang-ja">
+<p>配点 : <var>20</var> 点</p>
+
+<div class="part">
+<section>
+<h3>問題文</h3>
+<p>平面に長方形のシートが何枚か置かれている．これらのシートで覆われている部分の面積や周長を求めるプログラムを作成せよ．</p>
+<p>ただし，平面を座標平面とみなしたとき，シートの配置は次の条件 (1)，(2) を満たすものとする．</p>
+<p>(1) 各シートの長方形の <var>4</var> 頂点の <var>x, y</var> 座標は全て <var>0</var> 以上 <var>10000</var> 以下の整数であり，長方形の各辺は <var>x</var> 軸，または <var>y</var> 軸に平行である．</p>
+<p>(2) シートの枚数は高々 <var>10000</var> 枚以下である．</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>入力</h3>
+<p>入力の <var>1</var> 行目に長方形の個数 <var>n</var> と問題の種類を表す整数 <var>r</var> が空白で区切って書かれている．<var>2</var> 行目以降の各行には，各シートの左下頂点座標 <var>(x_1, y_1)</var> と右上頂点座標 <var>(x_2, y_2)</var> の座標値が <var>x_1, y_1, x_2, y_2</var> の順で空白で区切って書いてある．</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>出力</h3>
+<p>出力には <var>r = 1</var> のとき <var>1</var> 行目に面積を，<var>r = 2</var> のとき <var>1</var> 行目に面積，<var>2</var> 行目に周囲の長さを出力する．いずれの場合も最後に改行を入れること．</p>
+<p>また，テストデータの <var>40\%</var> では長方形の頂点の座標が <var>0</var> 以上 <var>100</var> 以下で，そのうちの <var>1/2</var> では面積だけを求める問題である．さらに，全体の <var>1/2</var> は面積だけを求める問題である．</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 1</h3>
+<pre>5 1
+0 0 3 2
+1 1 2 5
+0 4 6 5
+3 3 5 6
+5 0 7 6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 1</h3>
+<pre>29
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 2</h3>
+<pre>5 2
+0 0 3 2
+1 1 2 5
+0 4 6 5
+3 3 5 6
+5 0 7 6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 2</h3>
+<pre>29
+38
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 3</h3>
+<pre>2 2
+0 0 8 9
+0 0 9 8
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 3</h3>
+<pre>80
+36
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 4</h3>
+<pre>3 2
+2 2 8 8
+3 0 4 9
+5 0 7 9
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 4</h3>
+<pre>45
+36
+</pre></section>
+</div>
+</span>
+</span>

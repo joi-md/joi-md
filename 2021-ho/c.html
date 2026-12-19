@@ -1,4 +1,127 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>At the end of a training camp, a group photo is taken with the <var>N</var> participants. The participants are numbered from <var>1</var> to <var>N</var>, in order of height. The height of the participant <var>h</var> is <var>h</var> (<var>1 \le h \le N</var>).</p>
+<p>The participants stand on the stairs for the photo. There are <var>N</var> steps in the stairs. The steps are numbered from <var>1</var> to <var>N</var>, from a lower place to a higher place.</p>
+<p>The step <var>i + 1</var> is higher than the step <var>i</var> by <var>2</var> (<var>1 \le i \le N - 1</var>). Since the steps of the stairs are narrow, only one participant will stand on each step. A group photo will be taken when the participants are lined up behind each other.</p>
+<p>A group photo will be taken soon. One participant stands on each step. Now, the participant <var>H_i</var> stands on the step <var>i</var> (<var>1 \le i \le N</var>).</p>
+<p>However, since the difference of the heights of the participants are too large, if a photo is taken with the current order of the participants, some participants might be hidden behind other participants. Hence, you want to change the order of the participants so that at least the head of every participant shows on the photo. In other words, the following condition should be satisfied.</p>
+<ul>
+<li>Let <var>a_i</var> be the height of the participant on the step <var>i</var> (<var>1 \le i \le N</var>). Then, the inequality <var>a_i &lt; a_{i+1} + 2</var> is satisfied for every <var>i</var> (<var>1 \le i \le N - 1</var>).</li>
+</ul>
+<p>You can only swap two consecutive participants. In other words, by an operation, you choose a step <var>i</var> (<var>1 \le i \le N - 1</var>) arbitrarily, and you swap the participant on the step <var>i</var> and the participant on the step <var>i + 1</var>.</p>
+<p>You want to minimize the number of operations so that the above condition is satisfied.</p>
+<p>Write a program which, given the order of the participants, calculates the minimum number of operations.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input. Given values are all integers.</p>
+<pre><var>N</var>
+<var>H_{1}</var> <var>\cdots</var> <var>H_{N}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output should contain the minimum number of operations.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>3 \le N \le 5\,000</var>.</li>
+<li><var>1 \le H_i \le N</var> (<var>1 \le i \le N</var>).</li>
+<li><var>H_i \ne H_j</var> (<var>1 \le i &lt; j \le N</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>5</var> points) <var>N \le 9</var>.</li>
+<li>(<var>7</var> points) <var>N \le 20</var>.</li>
+<li>(<var>32</var> points) <var>N \le 200</var>.</li>
+<li>(<var>20</var> points) <var>N \le 800</var>.</li>
+<li>(<var>36</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>5
+3 5 2 4 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>3
+</pre>
+<p>The condition is satisfied if you perform three operations as follows.</p>
+<ul>
+<li>First, you swap the participants on the steps <var>2</var> and <var>3</var>. The heights of the participants become <var>3</var>, <var>2</var>, <var>5</var>, <var>4</var>, <var>1</var> from a lower place to a higher place.</li>
+<li>Second, you swap the participants on the steps <var>4</var> and <var>5</var>. The heights of the participants become <var>3</var>, <var>2</var>, <var>5</var>, <var>1</var>, <var>4</var> from a lower place to a higher place.</li>
+<li>Finally, you swap the participants on the steps <var>3</var> and <var>4</var>. The heights of the participants become <var>3</var>, <var>2</var>, <var>1</var>, <var>5</var>, <var>4</var> from a lower place to a higher place. Then the condition is satisfied.</li>
+</ul>
+<p>Since the condition is not satisfied if you perform operations less than three times, output <var>3</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>5
+3 2 1 5 4
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>0
+</pre>
+<p>The condition is already satisfied. You do not need to do any operation.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>9
+6 1 3 4 9 5 7 8 2
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>9
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

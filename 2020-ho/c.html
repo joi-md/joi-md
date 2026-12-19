@@ -1,4 +1,147 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>Republic of IOI, where JOI-kun lives, is famous for a large lake. Today, a stamp rally event takes place around the lake.</p>
+<p>There are <var>N</var> types of stamps situated around the lake. These stamps are numbered from <var>1</var> to <var>N</var>, in clockwise order. The perimeter of the lake is <var>L</var>, and the <var>i</var>-th stamp (<var>1 \le i \le N</var>) is located at <var>X_i</var> meters clockwise from the starting point of the stamp rally.</p>
+<p>Each participant stands at the starting point of the stamp rally. After the rally starts, each participant can move around the lake, both clockwise and counter-clockwise. Each participant can collect the <var>i</var>-th stamp (<var>1 \le i \le N</var>) only if they arrive at where the <var>i</var>-th stamp is located within <var>T_i</var> seconds (inclusive) since the rally starts.</p>
+<p>JOI-kun is a participant of the stamp rally. He takes <var>1</var> second to move <var>1</var> meter. You can ignore all the other times which he takes.</p>
+<p>Write a program that, given the number of types of stamps, the perimeter of the lake, where each stamp is located, and the time until which JOI-kun can collect each stamp, calculates the maximum number of types of stamps he can collect in total.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input. Given values are all integers.</p>
+<pre><var>N</var> <var>L</var>
+<var>X_1</var> <var>\cdots</var> <var>X_N</var>
+<var>T_1</var> <var>\cdots</var> <var>T_N</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write the answer in one line to the standard output.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>1 \le N \le 200</var>.</li>
+<li><var>2 \le L \le 1\,000\,000\,000</var>.</li>
+<li><var>1 \le X_i &lt; L</var> (<var>1 \le i \le N</var>).</li>
+<li><var>X_i &lt; X_{i + 1}</var> (<var>1 \le i \le N - 1</var>).</li>
+<li><var>0 \le T_i \le 1\,000\,000\,000</var> (<var>1 \le i \le N</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>5</var> points) <var>N \le 12</var>, <var>L \le 200</var>, <var>T_i \le 200</var> (<var>1 \le i \le N</var>).</li>
+<li>(<var>10</var> points) <var>N \le 15</var>.</li>
+<li>(<var>10</var> points) <var>L \le 200</var>, <var>T_i \le 200</var> (<var>1 \le i \le N</var>).</li>
+<li>(<var>75</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>6 25
+3 4 7 17 21 23
+11 7 17 10 8 10
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>4
+</pre>
+<p>JOI-kun can collect <var>4</var> types of stamps as described below:</p>
+<ol>
+<li>Walk <var>2</var> meters counter-clockwise. He can collect the 6th stamp as it is <var>2</var> minutes since the rally starts.</li>
+<li>Walk <var>2</var> meters counter-clockwise. He can collect the 5th stamp as it is <var>4</var> minutes since the rally starts.</li>
+<li>Walk <var>7</var> meters clockwise. He can collect the 1st stamp as it is <var>11</var> minutes since the rally starts.</li>
+<li>Walk <var>1</var> meter clockwise. He cannot collect the 2nd stamp as it is <var>12</var> minutes since the rally starts.</li>
+<li>Walk <var>3</var> meters clockwise. He can collect the 3rd stamp as it is <var>15</var> minutes since the rally starts.</li>
+</ol>
+<p>It is impossible for JOI-kun to collect <var>5</var> or more stamps, so the answer is <var>4</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>5 20
+4 5 8 13 17
+18 23 15 7 10
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>5
+</pre>
+<p>JOI-kun can collect all the stamps by walking around the lake counter-clockwise.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>4 19
+3 7 12 14
+2 0 5 4
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>0
+</pre>
+<p>Unfortunately, JOI-kun cannot collect any stamps, no matter how he moves.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 4</h3>
+<pre>10 87
+9 23 33 38 42 44 45 62 67 78
+15 91 7 27 31 53 12 91 89 46
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 4</h3>
+<pre>5
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

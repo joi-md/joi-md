@@ -1,4 +1,145 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>Mr. JOI has a huge desk in his collection room, and there are a number of rare coins on it. To clean up the desk, he is going to rearrange the coins.</p>
+<p>The desk can be regarded as a <var>2\,000\,000\,001 \times 2\,000\,000\,001</var> grid. The columns are numbered from <var>-1\,000\,000\,000</var> through <var>1\,000\,000\,000</var> from left to right, and the rows are numbered from <var>-1\,000\,000\,000</var> through <var>1\,000\,000\,000</var> from bottom to top. The cell with the column number <var>x</var> and the row number <var>y</var> is denoted by <var>(x, y)</var>.</p>
+<p>There are <var>2N</var> coins. Currently, the <var>i</var>-th coin (<var>1 \le i \le 2N</var>) is placed at the cell <var>(X_i, Y_i)</var>. Mr. JOI’s goal is to place a coin on each cell <var>(x, y)</var> with <var>1 \le x \le N</var> and <var>1 \le y \le 2</var>. In order not to hurt the coins, the only operation he can perform is to choose a coin and move it to one of the neighboring cells (a cell neighbors another if and only if they share an edge). It is allowed that multiple coins are placed on a cell at some point. He wants to achieve the goal with as few operations as possible.</p>
+<p>Write a program which, given the number of coins and the cells where the coins are currently placed, calculates the minimum number of operations needed to achieve the goal.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<pre><var>N</var>
+<var>X_1</var> <var>Y_1</var>
+<var>\vdots</var>
+<var>X_{2N}</var> <var>Y_{2N}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output should contain the minimum number of operations needed to achieve the goal.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>1 \le N \le 100\,000</var>.</li>
+<li><var>-1\,000\,000\,000 \le X_i \le 1\,000\,000\,000</var> (<var>1 \le i \le 2N</var>).</li>
+<li><var>-1\,000\,000\,000 \le Y_i \le 1\,000\,000\,000</var> (<var>1 \le i \le 2N</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>8</var> points) <var>N \le 10</var>.</li>
+<li>(<var>29</var> points) <var>N \le 1\,000</var>.</li>
+<li>(<var>63</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>3
+0 0
+0 4
+4 0
+2 1
+2 5
+-1 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>15
+</pre>
+<p>In this sample input, <var>6</var> coins are placed as the figure below. The goal is to collect the coins inside the thick lines.</p>
+<p><img alt="" src="https://img.atcoder.jp/joi2019ho/d-en-coins-b09a0f962a.png" /></p>
+<p>For example, Mr. JOI can achieve the goal with <var>15</var> operations by the following moves:</p>
+<ul>
+<li>The 1st coin: <var>(0, 0) \to (1, 0) \to (1, 1) \to (1, 2)</var></li>
+<li>The 2nd coin: <var>(0, 4) \to (1, 4) \to (1, 3) \to (2, 3) \to (3, 3) \to (3, 2)</var></li>
+<li>The 3rd coin: <var>(4, 0) \to (4, 1) \to (3, 1)</var></li>
+<li>The 5th coin: <var>(2, 5) \to (2, 4) \to (2, 3) \to (2, 2)</var></li>
+<li>The 6th coin: <var>(-1, 1) \to (0, 1) \to (1, 1)</var></li>
+</ul>
+<p>As he cannot achieve the goal with <var>14</var> or less operations, you should output <var>15</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>4
+2 1
+2 1
+2 1
+3 1
+3 1
+3 1
+3 1
+3 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>9
+</pre>
+<p>Multiple coins may be placed on a cell.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>5
+1000000000 1000000000
+-1000000000 1000000000
+-1000000000 -1000000000
+1000000000 -1000000000
+-1 -5
+-2 2
+2 8
+4 7
+-2 5
+7 3
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>8000000029
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

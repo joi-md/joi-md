@@ -1,4 +1,270 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>There are <var>N</var> districts in JOI Village, numbered from <var>1</var> to <var>N</var>. These districts are located in a line. Now, a fire occurs in each district. At time <var>0</var>, the strength of the fire in the <var>i</var>-th district (<var>1 \le i \le N</var>) is <var>S_i</var> (<var>S_i &gt; 0</var>).</p>
+<p>At time <var>0</var>, the wind blows from the 1st district to the <var>N</var>-th district. For every pair of neighboring districts, if the fire in the upwind district is stronger than the fire in the downwind district at time <var>t</var> (<var>0 \le t</var>), the strength of the fire in the downwind district at time <var>t + 1</var> will be the strength of the fire in the upwind district at time <var>t</var>. Otherwise, the strength of the fire in the downwind district at time <var>t + 1</var> and time <var>t</var> are the same. Namely, if the strength of the fire in the <var>i</var>-th district (<var>1 \le i \le N</var>) at time <var>t</var> (<var>0 \le t</var>) is denoted by <var>S_i(t)</var>, we have <var>S_i(t) = \max \lbrace S_{i - 1}(t - 1), S_i(t - 1)\rbrace</var> for every <var>t</var> (<var>1 \le t</var>). Here, for any <var>t</var> (<var>0 \le t</var>), we put <var>S_0(t) = 0</var>. For any <var>i</var> (<var>1 \le i \le N</var>), we put <var>S_i(0) = S_i</var>.</p>
+<p>You are a firefighter. You have <var>Q</var> plans to extinguish the fire. You are planning to do only one of the <var>Q</var> plans. In the <var>j</var>-th plan (<var>1 \le j \le Q</var>), you will use fire extinguishing agent for the <var>k</var>-th district for every <var>k</var> with <var>L_j \le k \le R_j</var>, and extinguish the fire in these districts. If the strength of the fire in a district is <var>s</var>, you need <var>s</var> liters of fire extinguishing agent to extinguish the fire in that district. Therefore, the amount of fire extinguishing agent needed for the <var>j</var>-th plan is <var>S_{L_j}(T_j) + S_{L_j + 1}(T_j) + \cdots + S_{R_j}(T_j)</var> liters.</p>
+<p>In order to examine the plan to be done, you want to know the amount of fire extinguishing agent needed for each plan.</p>
+<p>Write a program which, given the strength of the fire at time <var>0</var> and information of fire extinguishing plans, calculates the amount of fire extinguishing agent needed for each plan.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input. Given values are all integers.</p>
+<pre><var>N</var> <var>Q</var>
+<var>S_1</var> <var>\cdots</var> <var>S_N</var>
+<var>T_1</var> <var>L_1</var> <var>R_1</var>
+<var>\vdots</var>
+<var>T_Q</var> <var>L_Q</var> <var>R_Q</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write <var>Q</var> lines to the standard output. In the <var>j</var>-th line (<var>1 \le j \le Q</var>), output the amount of fire extinguishing agent needed for the <var>j</var>-th plan.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>1 \le N \le 200\,000</var>.</li>
+<li><var>1 \le Q \le 200\,000</var>.</li>
+<li><var>1 \le S_i \le 1\,000\,000\,000</var> (<var>1 \le i \le N</var>).</li>
+<li><var>1 \le T_j \le N</var> (<var>1 \le j \le Q</var>).</li>
+<li><var>1 \le L_j \le R_j \le N</var> (<var>1 \le j \le Q</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>1</var> point) <var>N \le 200</var>, <var>Q \le 200</var>.</li>
+<li>(<var>6</var> points) <var>T_1 = T_2 = \ldots = T_Q</var>.</li>
+<li>(<var>7</var> points) <var>L_j = R_j</var> (<var>1 \le j \le Q</var>).</li>
+<li>(<var>6</var> points) <var>S_i \le 2</var> (<var>1 \le i \le N</var>).</li>
+<li>(<var>80</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>5 5
+9 3 2 6 5
+1 1 3
+2 1 5
+3 2 5
+4 3 3
+5 3 5
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>21
+39
+33
+9
+27
+</pre>
+<ul>
+<li>At time <var>0</var>, the strength of the fire in each district is <var>9</var>, <var>3</var>, <var>2</var>, <var>6</var>, <var>5</var> from the 1st district.</li>
+<li>At time <var>1</var>, the strength of the fire in each district is <var>9</var>, <var>9</var>, <var>3</var>, <var>6</var>, <var>6</var> from the 1st district. The amount of fire extinguishing agent needed for the 1st plan is <var>9 + 9 + 3 = 21</var> liters.</li>
+<li>At time <var>2</var>, the strength of the fire in each district is <var>9</var>, <var>9</var>, <var>9</var>, <var>6</var>, <var>6</var> from the 1st district. The amount of fire extinguishing agent needed for the 2nd plan is <var>9 + 9 + 9 + 6 + 6 = 39</var> liters.</li>
+<li>At time <var>3</var>, the strength of the fire in each district is <var>9</var>, <var>9</var>, <var>9</var>, <var>9</var>, <var>6</var> from the 1st district. The amount of fire extinguishing agent needed for the 3rd plan is <var>9 + 9 + 9 + 6 = 33</var> liters.</li>
+<li>At time <var>4</var>, the strength of the fire in each district is <var>9</var>, <var>9</var>, <var>9</var>, <var>9</var>, <var>9</var> from the 1st district. The amount of fire extinguishing agent needed for the 4th plan is <var>9</var> liters.</li>
+<li>At time <var>5</var>, the strength of the fire in each district is <var>9</var>, <var>9</var>, <var>9</var>, <var>9</var>, <var>9</var> from the 1st district. The amount of fire extinguishing agent needed for the 5th plan is <var>9 + 9 + 9 = 27</var> liters.</li>
+</ul>
+<p>Sample Input <var>1</var> satisfies the constraints of Subtask <var>1</var> and Subtask <var>5</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>10 10
+3 1 4 1 5 9 2 6 5 3
+1 1 6
+2 8 10
+4 2 7
+8 3 3
+6 1 10
+3 2 8
+5 1 9
+7 4 5
+9 7 9
+10 10 10
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>28
+21
+34
+4
+64
+43
+55
+9
+27
+9
+</pre>
+<p>Sample Input <var>2</var> satisfies the constraints of Subtask <var>1</var> and Subtask <var>5</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>10 10
+3 1 4 1 5 9 2 6 5 3
+1 6 6
+2 8 8
+4 2 2
+8 3 3
+6 1 1
+3 4 4
+5 5 5
+7 10 10
+9 8 8
+10 7 7
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>9
+9
+3
+4
+3
+4
+5
+9
+9
+9
+</pre>
+<p>Sample Input <var>3</var> satisfies the constraints of Subtask <var>1</var>, Subtask <var>3</var>, and Subtask <var>5</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 4</h3>
+<pre>10 10
+3 1 4 1 5 9 2 6 5 3
+7 1 6
+7 8 10
+7 2 7
+7 3 3
+7 1 10
+7 2 8
+7 1 9
+7 4 5
+7 7 9
+7 10 10
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 4</h3>
+<pre>28
+27
+34
+4
+64
+43
+55
+9
+27
+9
+</pre>
+<p>Sample Input <var>4</var> satisfies the constraints of Subtask <var>1</var>, Subtask <var>2</var>, and Subtask <var>5</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 5</h3>
+<pre>20 20
+2 1 2 2 1 1 1 1 2 2 2 1 2 1 1 2 1 2 1 1
+1 1 14
+2 3 18
+4 10 15
+8 2 17
+9 20 20
+4 8 19
+7 2 20
+11 1 5
+13 2 8
+20 1 20
+2 12 15
+7 1 14
+12 7 18
+14 2 17
+9 19 20
+12 12 12
+6 2 15
+11 2 15
+19 12 17
+4 1 20
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 5</h3>
+<pre>25
+30
+12
+32
+2
+24
+38
+10
+14
+40
+8
+28
+24
+32
+4
+2
+28
+28
+12
+40
+</pre>
+<p>Sample Input <var>5</var> satisfies the constraints of Subtask <var>1</var>, Subtask <var>4</var>, and Subtask <var>5</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

@@ -1,0 +1,498 @@
+<span class="lang">
+<span class="lang-en">
+<p>Score : <var>20</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>You are a journalist of the JOI Newspaper Company writing sports articles.</p>
+<p>Until yesterday, a soccer league competition was held in Croatia. There were <var>n</var> soccer teams playing against each other in a round-robin system. According to the results of the matches and the regulations of the competition, the executive committee of the competition determined rankings of the teams which are integers between <var>1</var> and <var>n</var>.</p>
+<p>Partial results of the matches and the following information were given to you.</p>
+<ul>
+<li><strong>Information 1</strong> There was no draw.</li>
+<li><strong>Information 2</strong> Different teams were given different rankings.</li>
+<li><strong>Information 3</strong> For all <var>1 \le a &lt; b \le n</var>, the team in <var>a</var>-th place beat the team in <var>b</var>-th place.</li>
+</ul>
+<p>You decided to infer the rankings of the teams from partial results of the matches and the given information (Information 1–3).</p>
+<p>Write a program which, given partial results of the matches, finds a set of rankings of the teams which suits the given information, and determines whether there exists another set of rankings which suits the given information.</p>
+<p>Here, a set of rankings is a list of teams from first place to last place.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Example 1 — The case where there is only one set of rankings which suits the given information.</h3>
+<p>There are four teams numbered from <var>1</var> to <var>4</var>, and the results are given in the following table.</p>
+<div class="joih2007-journalist-table">
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><var>i \backslash j</var></th>
+<th style="text-align: center;"><var>1</var></th>
+<th style="text-align: center;"><var>2</var></th>
+<th style="text-align: center;"><var>3</var></th>
+<th style="text-align: center;"><var>4</var></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><var>1</var></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">○</td>
+<td style="text-align: center;">×</td>
+<td style="text-align: center;">×</td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>2</var></td>
+<td style="text-align: center;">×</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">×</td>
+<td style="text-align: center;">?</td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>3</var></td>
+<td style="text-align: center;">○</td>
+<td style="text-align: center;">○</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">○</td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>4</var></td>
+<td style="text-align: center;">○</td>
+<td style="text-align: center;">?</td>
+<td style="text-align: center;">×</td>
+<td style="text-align: center;">—</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>If the item at the <var>i</var>-th row and the <var>j</var>-th column is ○, the team <var>i</var> beat the team <var>j</var>. If it is ×, the team <var>j</var> beat the team <var>i</var>. Also, ? means the result was not given.</p>
+<p>In this case, there is only one set of rankings which suits the given information.</p>
+<div class="joih2007-journalist-table">
+<table>
+<thead>
+<tr>
+<th>Ranking</th>
+<th>Team Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1st</td>
+<td><var>3</var></td>
+</tr>
+<tr>
+<td>2nd</td>
+<td><var>4</var></td>
+</tr>
+<tr>
+<td>3rd</td>
+<td><var>1</var></td>
+</tr>
+<tr>
+<td>4th</td>
+<td><var>2</var></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Example 2 — The case where there are more than one sets of rankings which suit the given information.</h3>
+<p>There are three teams numbered from <var>1</var> to <var>3</var>, and the results are given in the following table.</p>
+<div class="joih2007-journalist-table">
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><var>i \backslash j</var></th>
+<th style="text-align: center;"><var>1</var></th>
+<th style="text-align: center;"><var>2</var></th>
+<th style="text-align: center;"><var>3</var></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><var>1</var></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">×</td>
+<td style="text-align: center;">?</td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>2</var></td>
+<td style="text-align: center;">○</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">○</td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>3</var></td>
+<td style="text-align: center;">?</td>
+<td style="text-align: center;">×</td>
+<td style="text-align: center;">—</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>In this case, there are two sets of rankings which suit the given information.</p>
+<div class="joih2007-journalist-rankings">
+<div class="joih2007-journalist-table">
+<table>
+<thead>
+<tr>
+<th>Ranking</th>
+<th>Team Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1st</td>
+<td><var>2</var></td>
+</tr>
+<tr>
+<td>2nd</td>
+<td><var>1</var></td>
+</tr>
+<tr>
+<td>3rd</td>
+<td><var>3</var></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="joih2007-journalist-table">
+<table>
+<thead>
+<tr>
+<th>Ranking</th>
+<th>Team Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1st</td>
+<td><var>2</var></td>
+</tr>
+<tr>
+<td>2nd</td>
+<td><var>3</var></td>
+</tr>
+<tr>
+<td>3rd</td>
+<td><var>1</var></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>The first line contains the number <var>n</var> of soccer teams. The teams are numbered from <var>1</var> to <var>n</var>.</p>
+<p>The second line contains the number <var>m</var> of the given results of the matches.</p>
+<p>The <span style="white-space: nowrap;"><var>(2 + i)</var>-th</span> line (<var>1 \le i \le m</var>) describes the result of a match, and contains <var>2</var> space separated integers <var>x_i, y_i</var>. This means the team <var>x_i</var> beat the team <var>y_i</var>.</p>
+<p>The integers <var>n, m</var> satisfy <var>1 \le n \le 5000</var>, <var>1 \le m \le 100000</var>.</p>
+<p><var>30\%</var> of the mark is given for test cases with <var>1 \le n \le 7</var>, <var>1 \le m \le 15</var> and <var>60\%</var> of the mark is given for test cases with <var>1 \le n \le 100</var>, <var>1 \le m \le 2000</var>.</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>The output should consist of <var>n + 1</var> lines.</p>
+<p>The first <var>n</var> lines should describe a set of rankings of the teams. The <var>i</var>-th line (<var>1 \le i \le n</var>) should contain the team number of the team in <var>i</var>-th place.</p>
+<p>The <span style="white-space: nowrap;"><var>(1 + n)</var>-th</span> line should contain an integer which describes whether there exists another set of rankings which suits the given information. If it exists, this line should contain <var>1</var>. Otherwise, this line should contain <var>0</var>.</p>
+<p>The following are the input and the output corresponding to Example 1.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>4
+5
+1 2
+3 1
+3 2
+3 4
+4 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>3
+4
+1
+2
+0
+</pre>
+<p>The following is the input corresponding to Example 2.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>3
+2
+2 1
+2 3
+</pre>
+<p>In this case, there are two possible outputs. Your program should output one of the following.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>2
+1
+3
+1
+</pre>
+<pre>2
+3
+1
+1
+</pre></section>
+</div>
+</span>
+<span class="lang-ja">
+<p>配点 : <var>20</var> 点</p>
+
+<div class="part">
+<section>
+<h3>問題文</h3>
+<p>あなたは JOI 新聞社の記者であり，スポーツ記事を担当している．</p>
+<p>昨日までに，クロアチアでは，<var>n</var> 個のサッカーチームによる総当りのリーグ戦が行われた．大会実行委員会は，試合結果と規定に基づき各チームに <var>1</var> 位から <var>n</var> 位までの順位をつけたようである．あなたには，一部の試合の勝敗とともに，次の情報が伝えられた．</p>
+<ul>
+<li><strong>情報 1</strong> 引き分けの試合はなかった．</li>
+<li><strong>情報 2</strong> 全てのチームに異なる順位がついた．</li>
+<li><strong>情報 3</strong> 全ての <var>1 \leqq a &lt; b \leqq n</var> に対し，<var>a</var> 位のチームと <var>b</var> 位のチームの試合において，必ず <var>a</var> 位のチームが勝利した．</li>
+</ul>
+<p>あなたは記事を作成するために，一部の試合の勝敗と，伝えられた情報 1～3 をもとに，順位表を推測することにした．</p>
+<p>入力として一部の試合の勝敗が与えられたとき，伝えられた情報に適合する順位表を <var>1</var> つ出力するプログラムを作れ．また，出力した順位表以外に，伝えられた情報に適合する順位表が存在するかどうかも判定せよ．</p>
+<p>ここで，順位表とは <var>1</var> 位から <var>n</var> 位の順にチームを並べたもののことをいう．</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>例</h3>
+<h4>例 1 (情報に適合する順位表が <var>1</var> つしかない場合)</h4>
+<p>チーム数が <var>4</var> で，各チームに <var>1</var> から <var>4</var> までの番号が付けられており，勝敗が次の表で与えられていたとする．</p>
+<div class="joih2007-journalist-table">
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><var>i \backslash j</var></th>
+<th style="text-align: center;"><var>1</var></th>
+<th style="text-align: center;"><var>2</var></th>
+<th style="text-align: center;"><var>3</var></th>
+<th style="text-align: center;"><var>4</var></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><var>1</var></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">○</td>
+<td style="text-align: center;">×</td>
+<td style="text-align: center;">×</td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>2</var></td>
+<td style="text-align: center;">×</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">×</td>
+<td style="text-align: center;">?</td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>3</var></td>
+<td style="text-align: center;">○</td>
+<td style="text-align: center;">○</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">○</td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>4</var></td>
+<td style="text-align: center;">○</td>
+<td style="text-align: center;">?</td>
+<td style="text-align: center;">×</td>
+<td style="text-align: center;">—</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><var>i</var> 行 <var>j</var> 列が ○ のときは，番号 <var>i</var> のチームと番号 <var>j</var> のチームの試合において，番号 <var>i</var> のチームが勝利したことを意味する．また，× のときは，番号 <var>j</var> のチームが勝利したことを意味する．? は勝敗が与えられていないことを意味する．</p>
+<p>このとき，伝えられた情報に適合する順位表は次の <var>1</var> つしかない．</p>
+<div class="joih2007-journalist-table">
+<table>
+<tbody>
+<tr><td><var>1</var> 位</td><td>番号 <var>3</var> のチーム</td></tr>
+<tr><td><var>2</var> 位</td><td>番号 <var>4</var> のチーム</td></tr>
+<tr><td><var>3</var> 位</td><td>番号 <var>1</var> のチーム</td></tr>
+<tr><td><var>4</var> 位</td><td>番号 <var>2</var> のチーム</td></tr>
+</tbody>
+</table>
+</div>
+
+<h4>例 2 (情報に適合する順位表が複数存在する場合)</h4>
+<p>チーム数が <var>3</var> で，各チームに <var>1</var> から <var>3</var> までの番号が付けられており，勝敗が次の表で与えられていたとする．</p>
+<div class="joih2007-journalist-table">
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><var>i \backslash j</var></th>
+<th style="text-align: center;"><var>1</var></th>
+<th style="text-align: center;"><var>2</var></th>
+<th style="text-align: center;"><var>3</var></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><var>1</var></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">×</td>
+<td style="text-align: center;">?</td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>2</var></td>
+<td style="text-align: center;">○</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">○</td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>3</var></td>
+<td style="text-align: center;">?</td>
+<td style="text-align: center;">×</td>
+<td style="text-align: center;">—</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>このとき，伝えられた情報に適合する順位表は，次の <var>2</var> つである．</p>
+<div class="joih2007-journalist-table joih2007-journalist-rankings">
+<table>
+<tbody>
+<tr><td><var>1</var> 位</td><td>番号 <var>2</var> のチーム</td></tr>
+<tr><td><var>2</var> 位</td><td>番号 <var>1</var> のチーム</td></tr>
+<tr><td><var>3</var> 位</td><td>番号 <var>3</var> のチーム</td></tr>
+</tbody>
+</table>
+<table>
+<tbody>
+<tr><td><var>1</var> 位</td><td>番号 <var>2</var> のチーム</td></tr>
+<tr><td><var>2</var> 位</td><td>番号 <var>3</var> のチーム</td></tr>
+<tr><td><var>3</var> 位</td><td>番号 <var>1</var> のチーム</td></tr>
+</tbody>
+</table>
+</div>
+
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>入力</h3>
+<p><var>1</var> 行目には，サッカーチームの個数 <var>n</var> が書かれている．各チームには，<var>1</var> から <var>n</var> までの番号が付けられている．</p>
+<p><var>2</var> 行目には，与えられた試合の勝敗の個数 <var>m</var> が書かれている．</p>
+<p><var>3</var> 行目から <var>m + 2</var> 行目は試合の勝敗を表す．各行は空白で区切られた <var>2</var> つの整数 <var>i, j</var> を含み，番号 <var>i</var> のチームが番号 <var>j</var> のチームに勝利したことを表す．</p>
+<p><var>n, m</var> は <var>1 \leqq n \leqq 5000</var>，<var>1 \leqq m \leqq 100000</var> をみたす．</p>
+<p>採点の際に用いるテストデータのうち，<var>30\%</var> は <var>1 \leqq n \leqq 7</var>，<var>1 \leqq m \leqq 15</var> をみたす．また，<var>60\%</var> は <var>1 \leqq n \leqq 100</var>，<var>1 \leqq m \leqq 2000</var> をみたす．</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>出力</h3>
+<p>出力は <var>n + 1</var> 行からなる．</p>
+<p><var>1</var> 行目から <var>n</var> 行目までの <var>n</var> 行には，伝えられた情報に適合する順位表を出力せよ．<var>i</var> 行目 (<var>1 \leqq i \leqq n</var>) に <var>i</var> 位のチームの番号を出力せよ．</p>
+<p><var>n + 1</var> 行目には，出力した順位表以外に，伝えられた情報に適合する順位表が存在するかどうかを表す整数を出力せよ．もし存在しなければ <var>0</var> を，存在する場合は <var>1</var> を出力せよ．</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>入出力の例</h3>
+<p>例 1 に対応する入出力は以下の通りである．</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 1</h3>
+<pre>4
+5
+1 2
+3 1
+3 2
+3 4
+4 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 1</h3>
+<pre>3
+4
+1
+2
+0
+</pre>
+<p>例 2 に対応する入力データは以下の通りである．</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 2</h3>
+<pre>3
+2
+2 1
+2 3
+</pre>
+<p>この入力データに対して，次の <var>2</var> 通りの出力データが考えられる．どちらを出力してもよい．</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 2</h3>
+<pre>2
+1
+3
+1
+</pre>
+<pre>2
+3
+1
+1
+</pre>
+<style>
+.joih2007-journalist-table { margin: 1em 0; overflow-x: auto; }
+.joih2007-journalist-table table { border-collapse: collapse; width: auto; }
+.joih2007-journalist-table td, .joih2007-journalist-table th { padding: 3px 7px; border: 1px solid #aaa; }
+.joih2007-journalist-rankings { display: flex; flex-wrap: wrap; gap: 1em; }
+.joih2007-journalist-table th { background: #f5f5f5; }
+</style></section>
+</div>
+</span>
+</span>

@@ -1,0 +1,99 @@
+<span class="lang">
+<span class="lang-en">
+<p>Score : <var>20</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>IOI highschool has a plan to go on a school excursion. To decide where to go, the student council of the school has sent out questionaire to <var>n</var> students numbered <var>1</var> to <var>n</var>, where <var>1 \le n \le 1000</var>.</p>
+<p>There are <var>m</var> (<var>1 \le m \le 100</var>) candidates numbered <var>1</var> to <var>m</var> for the destination of the excursion. Students are asked to answer OK to those destinations they like, and NG to others.</p>
+<p>Your task is to write a program which compute and output the destinations ordered according to the preference the students made, that is, a destination is to appear before another if the former has gained more OKs than the latter. If some destinations have gained the same number of OKs, then they should be ordered according to their numbers.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>The first line of input contains two integers, <var>n</var> (<var>1 \le n \le 10000</var>) and <var>m</var> (<var>1 \le m \le 100</var>), separated by a single space character. The <span style="white-space: nowrap;"><var>i + 1</var>-st</span> line represents the answer of <var>i</var>-th student, where OK is denoted by <var>1</var> and NG by <var>0</var>. Those <var>1</var>'s and <var>0</var>'s should be separated by a space character. The <var>j</var>-th <var>0/1</var> is the answer to the <var>j</var>-th destination.</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>The output should contain a single line containing <var>m</var> integers representing the destinations ordered according to the preference, followed by the Return code.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>4 6
+1 0 1 0 1 1
+1 1 0 1 0 0
+1 1 1 0 0 0
+1 0 1 0 1 0
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>1 3 2 5 4 6
+</pre></section>
+</div>
+</span>
+<span class="lang-ja">
+<p>配点 : <var>20</var> 点</p>
+
+<div class="part">
+<section>
+<h3>問題文</h3>
+<p>ある学校で修学旅行へ行く計画がある．そのためにアンケート調査を行った．生徒は <var>1</var> から <var>n</var> までの生徒番号を持ち，旅行候補の場所を <var>1</var> から <var>m</var> までの番号で表し，行きたい場所に ○，行きたくない場所に × の印をつけて提出している．</p>
+<p>このとき，行きたい場所の人数が多い順に，場所の番号を出力するプログラムを作成せよ．人数が同じときは，場所の番号順とする．</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>入力</h3>
+<p>入力の <var>1</var> 行目は生徒の人数 <var>n</var> と旅行候補の場所の数 <var>m</var> が空白で区切られ，<var>i + 1</var> 行に生徒 <var>i</var> のアンケート結果を ○ は <var>1</var> で × は <var>0</var> で表し，空白で区切られた <var>m</var> 個の数字が並んでいる．<var>1 \leqq n \leqq 1000</var>，<var>1 \leqq m \leqq 100</var> とする．</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>出力</h3>
+<p>出力（場所の番号）の後に改行を入れること．</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 1</h3>
+<pre>4 6
+1 0 1 0 1 1
+1 1 0 1 0 0
+1 1 1 0 0 0
+1 0 1 0 1 0
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 1</h3>
+<pre>1 3 2 5 4 6
+</pre></section>
+</div>
+</span>
+</span>

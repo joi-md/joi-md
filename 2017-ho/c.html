@@ -1,4 +1,142 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>The Kingdom of JOIOI is a rectangular grid of <var>H \times W</var> cells. In the Kingdom of JOIOI, in order to improve efficiency of administrative institutions, the country will be divided into two regions called “JOI” and “IOI.”</p>
+<p>Since we do not want to divide it in a complicated way, the division must satisfy the following conditions:</p>
+<ul>
+<li>Each region must contain at least one cell.</li>
+<li>Each cell must belong to exactly one of two regions.</li>
+<li>For every pair of cells in the JOI region, we can travel from one to the other by passing through cells belonging to the JOI region only. When move from a cell to another cell, the two cells must share an edge. The same is true for the IOI region.</li>
+<li>For each row or column, if we take all the cells in that row or column, the cells belonging to each region must be connected. All the cells in a row or column may belong to the same region.</li>
+</ul>
+<p>Each cell has an integer called the altitude. After we divide the country into two regions, it is expected that traveling in each region will be active. But, if the difference of the altitudes of cells are large, traveling between them becomes hard. Therefore, we would like to minimize the maximum of the difference of the altitudes between cells belonging to the same region. In other words, we would like to minimize the larger value of</p>
+<ul>
+<li>the difference between the maximum and the minimum altitudes in the JOI region, and</li>
+<li>the difference between the maximum and the minimum altitudes in the IOI region.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Task</h3>
+<p>Given the altitudes of cells in the Kingdom of JOIOI, write a program which calculates the minimum of the larger value of the difference between the maximum and the minimum altitudes in the JOI region and the difference between the maximum and the minimum altitudes in the IOI region when we divide the country into two regions.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<ul>
+<li>The first line of input contains two space separated integers <var>H, W</var>. This means the Kingdom of JOIOI is a rectangular grid of <var>H \times W</var> cells.</li>
+<li>The <var>i</var>-th line (<var>1 \le i \le H</var>) of the following <var>H</var> lines contains <var>W</var> space separated integers <var>A_{i,1}, A_{i,2}, \ldots, A_{i,W}</var>. This means the cell in the <var>i</var>-th row from above and <var>j</var>-th column from left (<var>1 \le j \le W</var>) has altitude <var>A_{i,j}</var>.</li>
+</ul>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output contains the minimum of the larger value of the difference between the maximum and the minimum altitudes in the JOI region and the difference between the maximum and the minimum altitudes in the IOI region when we divide the country into two regions.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<p>All input data satisfy the following conditions.</p>
+<ul>
+<li><var>2 \le H \le 2\,000</var>.</li>
+<li><var>2 \le W \le 2\,000</var>.</li>
+<li><var>1 \le A_{i,j} \le 1\,000\,000\,000</var> (<var>1 \le i \le H</var>, <var>1 \le j \le W</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<h4>Subtask 1 (<var>15</var> points)</h4>
+<p>The following conditions are satisfied.</p>
+<ul>
+<li><var>H \le 10</var>.</li>
+<li><var>W \le 10</var>.</li>
+</ul>
+<h4>Subtask 2 (<var>45</var> points)</h4>
+<p>The following conditions are satisfied.</p>
+<ul>
+<li><var>H \le 200</var>.</li>
+<li><var>W \le 200</var>.</li>
+</ul>
+<h4>Subtask 3 (<var>40</var> points)</h4>
+<p>There are no additional constraints.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>4 4
+1 12 6 11
+11 10 2 14
+10 1 9 20
+4 17 19 10
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>11
+</pre>
+<p>For example, in this sample input, we divide the country into two regions as follows. Here, ‘<code>J</code>’ denotes the JOI region, and ‘<code>I</code>’ denotes the IOI region.</p>
+<pre>J J J I
+J J J I
+J J I I
+J I I I
+</pre>
+<p>The following division does not satisfy the condition because, in the third column from left, cells with ‘<code>I</code>’ are not connected.</p>
+<pre>J J I I
+J J J I
+J J J I
+J I I I
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>8 6
+23 23 10 11 16 21
+15 26 19 28 19 20
+25 26 28 16 15 11
+11 8 19 11 15 24
+14 19 15 14 24 11
+10 8 11 7 6 14
+23 5 19 23 17 17
+18 11 21 14 20 16
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>18
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 <p>JOIOI 王国は <var>H</var> 行 <var>W</var> 列のマスに区切られた長方形の形をしている．JOIOI 王国では，行政の効率化のため，国全体を <var>2</var> つの地域 JOI と IOI に分けることにした．</p>

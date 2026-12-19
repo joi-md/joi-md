@@ -1,4 +1,177 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>In the Kingdom of IOI, the wind always blows from sea to land. There are <var>N + 1</var> spots numbered from <var>0</var> to <var>N</var>. The wind from Spot <var>0</var> to Spot <var>N</var> in order. Mr. JOI has a house at Spot <var>N</var>. The altitude of Spot <var>0</var> is <var>A_0 = 0</var>, and the altitude of Spot <var>i</var> (<var>1 \le i \le N</var>) is <var>A_i</var>.</p>
+<p>The wind blows on the surface of the ground. The temperature of the wind changes according to the change of the altitude. The temperature of the wind at Spot <var>0</var>, which is closest to the sea, is <var>0</var> degree. For each <var>i</var> (<var>0 \le i \le N - 1</var>), the change of the temperature of the wind from Spot <var>i</var> to Spot <var>i + 1</var> depends only on the values of <var>A_i</var> and <var>A_{i+1}</var> in the following way:</p>
+<ul>
+<li>If <var>A_i &lt; A_{i+1}</var>, the temperature of the wind decreases by <var>S</var> degrees per altitude.</li>
+<li>If <var>A_i \ge A_{i+1}</var>, the temperature of the wind increases by <var>T</var> degrees per altitude.</li>
+</ul>
+<p>The tectonic movement is active in the land of the Kingdom of IOI. You have the data of tectonic movements for <var>Q</var> days. In the <var>j</var>-th (<var>1 \le j \le Q</var>) day, the change of the altitude of Spot <var>k</var> for <var>L_j \le k \le R_j</var> (<var>1 \le L_j \le R_j \le N</var>) is described by <var>X_j</var>. If <var>X_j</var> is not negative, the altitude increases by <var>X_j</var>. If <var>X_j</var> is negative, the altitude decreases by <var>|X_j|</var>.</p>
+<p>Your task is to calculate the temperature of the wind at the house of Mr. JOI after each tectonic movement.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Task</h3>
+<p>Given the data of tectonic movements, write a program which calculates, for each <var>j</var> (<var>1 \le j \le Q</var>), the temperature of the wind at the house of Mr. JOI after the tectonic movement on the <var>j</var>-th day.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<ul>
+<li>The first line of input contains four space separated integers <var>N, Q, S, T</var>. This means there is a house of Mr. JOI at Spot <var>N</var>, there are <var>Q</var> tectonic movements, the temperature of the wind decreases by <var>S</var> degrees per altitude if the altitude increases, and the temperature of the wind increases by <var>T</var> degrees per altitude if the altitude decreases.</li>
+<li>The <var>i</var>-th line (<var>1 \le i \le N + 1</var>) of the following <var>N + 1</var> lines contains an integer <var>A_{i-1}</var>, which is the initial altitude at Spot (<var>i - 1</var>) before tectonic movements.</li>
+<li>The <var>j</var>-th line (<var>1 \le j \le Q</var>) of the following <var>Q</var> lines contains three space separated integers <var>L_j, R_j, X_j</var>. This means, for the tectonic movement on the <var>j</var>-th day, the change of the altitude at the spots from <var>L_j</var> to <var>R_j</var> is described by <var>X_j</var>.</li>
+</ul>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write <var>Q</var> lines to the standard output. The <var>j</var>-th line (<var>1 \le j \le Q</var>) of output contains the temperature of the wind at the house of Mr. JOI after the tectonic movement on the <var>j</var>-th day.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<p>All input data satisfy the following conditions.</p>
+<ul>
+<li><var>1 \le N \le 200\,000</var>.</li>
+<li><var>1 \le Q \le 200\,000</var>.</li>
+<li><var>1 \le S \le 1\,000\,000</var>.</li>
+<li><var>1 \le T \le 1\,000\,000</var>.</li>
+<li><var>A_0 = 0</var>.</li>
+<li><var>-1\,000\,000 \le A_i \le 1\,000\,000</var> (<var>1 \le i \le N</var>).</li>
+<li><var>1 \le L_j \le R_j \le N</var> (<var>1 \le j \le Q</var>).</li>
+<li><var>-1\,000\,000 \le X_j \le 1\,000\,000</var> (<var>1 \le j \le Q</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<h4>Subtask 1 (<var>30</var> points)</h4>
+<p>The following conditions are satisfied.</p>
+<ul>
+<li><var>N \le 2\,000</var>.</li>
+<li><var>Q \le 2\,000</var>.</li>
+</ul>
+<h4>Subtask 2 (<var>10</var> points)</h4>
+<ul>
+<li><var>S = T</var>.</li>
+</ul>
+<h4>Subtask 3 (<var>60</var> points)</h4>
+<p>There are no additional constraints.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>3 5 1 2
+0
+4
+1
+8
+1 2 2
+1 1 -2
+2 3 5
+1 2 -1
+1 3 5
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>-5
+-7
+-13
+-13
+-18
+</pre>
+<p>Initially, the altitudes of the Spot <var>0</var>, <var>1</var>, <var>2</var>, <var>3</var> are <var>0</var>, <var>4</var>, <var>1</var>, <var>8</var>, respectively. After the tectonic movement on the first day, the altitudes become <var>0</var>, <var>6</var>, <var>3</var>, <var>8</var>, respectively. At that moment, the temperatures of the wind are <var>0</var>, <var>-6</var>, <var>0</var>, <var>-5</var>, respectively.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>2 2 5 5
+0
+6
+-1
+1 1 4
+1 2 8
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>5
+-35
+</pre>
+<p>This sample input satisfies the constraints of Subtask <var>2</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>7 8 8 13
+0
+4
+-9
+4
+-2
+3
+10
+-9
+1 4 8
+3 5 -2
+3 3 9
+1 7 4
+3 5 -1
+5 6 3
+4 4 9
+6 7 -10
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>277
+277
+322
+290
+290
+290
+290
+370
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 <p>IOI 国では海から陸に向かって常に風が吹いている．風は地点 <var>0</var> から地点 <var>1</var>，地点 <var>2</var>，<var>\ldots</var> という経路を通りながら地点 <var>N</var> まで吹く．地点 <var>N</var> には JOI 君の家が建てられている．地点 <var>0</var> の標高は <var>A_0 = 0</var> であり，地点 <var>i</var> (<var>1 \leqq i \leqq N</var>) の標高は <var>A_i</var> である．</p>

@@ -1,0 +1,200 @@
+<span class="lang">
+<span class="lang-en">
+<p>Score : <var>20</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>Consider <var>n</var> strings with rings at both ends. An integer is attached to each ring such that the integers, say <var>a</var> and <var>b</var> which we denote by <var>[a, b]</var>, attached to the both ends of a string are different. These pairs of integers identify the strings.</p>
+<p>Two strings <var>[a, b]</var> and <var>[c, d]</var> can be connected if one of <var>a, b</var> is equal to one of <var>c, d</var>, by tieing them together at the rings with the same number. The result is called a chain. For example, a chain <var>[1, 3, 4]</var> is obtained by connecting two strings <var>[1, 3]</var> and <var>[3, 4]</var>.</p>
+<p>Similarly, a string and a chain, or two chains can be connected together at the rings with the same integer. For example, a chain <var>[1, 3, 4]</var> and a string <var>[5, 1]</var> can be connected to produce a chain <var>[5, 1, 3, 4]</var>. From two chains <var>[1, 3, 4]</var> and <var>[2, 3, 5]</var>, a form looking like a cross (call it <var>\alpha</var> for later reference) can be obtained by tieing them at the center of each string. A form looking like a ring (call it <var>\beta</var>) can be obtained from two strings <var>[1, 3, 4]</var> and <var>[4, 6, 1]</var> by connecting them at both ends. In this way various forms can be obtained.</p>
+<p>A part of such a form is called chain if it is a sequence of strings connected at their ends with the property that no two rings with the same integer appear on it. For example, <var>\alpha</var> contains chains <var>[1, 3, 2]</var>, <var>[1, 3, 4]</var>, <var>[1, 3, 5]</var>, <var>[2, 3, 1]</var>, <var>[2, 3, 4]</var>, etc. of length <var>3</var>, and <var>\beta</var> contains chains of length <var>4</var> such as <var>[1, 3, 4, 6]</var>, <var>[3, 4, 6, 1]</var>, <var>[4, 6, 1, 3]</var>, where the length of a chain is the number of integers on it.</p>
+<p>Your task is to write a program to find the maximum lengh of possible chains.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>The first line of input contains an integer <var>n</var> (<var>1 \le n \le 100</var>), followed by <var>n</var> lines containing two integers separated by a single space character. The <span style="white-space: nowrap;"><var>i + 1</var>-st</span> line (<var>1 \le i \le n</var>) containing integers <var>a</var> and <var>b</var> (<var>1 \le a &lt; b &lt; 100</var>) represents a string whose ends are rings with integers <var>a</var> and <var>b</var>.</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>The output should contain the maximum length and end with the Return code.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>7
+1 3
+3 4
+1 4
+2 7
+5 7
+6 7
+1 7
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>5
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>6
+1 2
+2 3
+3 4
+4 5
+1 5
+2 6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>7
+1 3
+2 4
+3 5
+4 6
+6 7
+2 6
+4 7
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>4
+</pre></section>
+</div>
+</span>
+<span class="lang-ja">
+<p>配点 : <var>20</var> 点</p>
+
+<div class="part">
+<section>
+<h3>問題文</h3>
+<p>両端にリングのついた紐を考える．リングは正整数が付いていて，紐を区別する．紐の両端のリングには異なる数 <var>a, b</var> が付けられる．これを，<var>[a, b]</var> と記述する．複数の紐があり，一方の紐と他方の紐のリングに付いている数が同じ場合，そのリングのところで，これらの紐をつなげることができて，つなげてできたものを鎖と呼ぶことにする．例えば，<var>[1, 3]</var> と <var>[3, 4]</var> という紐からは <var>[1, 3, 4]</var> という鎖ができる．紐と鎖や鎖同志も同じ整数が付いているリングのところでつなげることができるものとする．</p>
+<p>例えば，鎖 <var>[1, 3, 4]</var> と紐 <var>[5, 1]</var> からは <var>[5, 1, 3, 4]</var> ができ，鎖 <var>[1, 3, 4]</var> と鎖 <var>[2, 3, 5]</var> からは，中央でクロスしたような形になる．鎖 <var>[1, 3, 4]</var> と鎖 <var>[4, 6, 1]</var> からは，輪の形ができる．</p>
+<p>このように様々な形ができるが，そのうちの一部で，同じ数の付いたリングは一度だけたどるつながった複数の紐を鎖と呼ぶことにする．例えば，鎖 <var>[1, 3, 4]</var> と鎖 <var>[2, 3, 5]</var> からできる，中央でクロスしたような形には，<var>[1, 3, 5]</var>，<var>[2, 3, 4]</var> という鎖も含まれ，鎖 <var>[1, 3, 4]</var> と鎖 <var>[4, 6, 1]</var> からできる輪には，<var>[1, 3, 4, 6]</var>，<var>[3, 4, 6, 1]</var>，<var>[4, 6, 1, 3]</var> などの鎖が含まれる．</p>
+<p>これらの鎖に対して，含まれる数の個数を長さと定義する．</p>
+<p>与えられた複数の紐に対して，つなげられるものはすべてつなげると <var>1</var> つ以上の鎖を含む形ができる．そのうちの最大の鎖の長さを求めるプログラムを作成せよ．</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>入力</h3>
+<p>入力の最初の行には紐の個数である正整数 <var>1 \leqq n \leqq 100</var> が書いてあり，つづく <var>n</var> 行のそれぞれには，空白で区切られた <var>2</var> つの整数 <var>a, b</var> が書いてあり <var>1 \leqq a &lt; b \leqq 100</var> となっている．各行の <var>2</var> つの整数は <var>1</var> つの紐の両端の整数を表わす．</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>出力</h3>
+<p>出力（最大の鎖の長さ）の後に改行を入れること．</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 1</h3>
+<pre>7
+1 3
+3 4
+1 4
+2 7
+5 7
+6 7
+1 7
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 1</h3>
+<pre>5
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 2</h3>
+<pre>6
+1 2
+2 3
+3 4
+4 5
+1 5
+2 6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 2</h3>
+<pre>6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 3</h3>
+<pre>7
+1 3
+2 4
+3 5
+4 6
+6 7
+2 6
+4 7
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 3</h3>
+<pre>4
+</pre></section>
+</div>
+</span>
+</span>

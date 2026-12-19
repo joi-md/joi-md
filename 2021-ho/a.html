@@ -1,4 +1,138 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>Bitaro likes gardening. He is now growing plants called Biba-herbs in the garden. There are <var>N</var> Biba-herbs in the garden, planted in a line from the west to the east. The Biba-herbs are numbered from <var>1</var> to <var>N</var> from the west to the east. Now, the height of the Biba-herb <var>i</var> (<var>1 \le i \le N</var>) is <var>A_i</var>.</p>
+<p>Due to the breed improvement, if Bitaro waters a Biba-herb once, then its height increases by <var>1</var>. Since he wants to decorate the garden, he will water the Biba-herbs several times so that the following condition is satisfied.</p>
+<ul>
+<li>After Bitaro finishes watering, let <var>B_i</var> be the height of the Biba-herb <var>i</var>. Then, there exists an integer <var>k</var> (<var>1 \le k \le N</var>) such that <var>B_j &lt; B_{j+1}</var> holds for every <var>1 \le j \le k - 1</var>, and <var>B_j &gt; B_{j+1}</var> holds for every <var>k \le j \le N - 1</var>.</li>
+</ul>
+<p>However, Bitaro is not good at watering. When he waters Biba-herbs, he can only water consecutive Biba-herbs in an interval. In other words, he chooses integers <var>L</var> and <var>R</var> (<var>1 \le L \le R \le N</var>) and waters the Biba-herbs <var>L</var>, <var>L + 1, \ldots, R</var>.</p>
+<p>Bitaro wants to minimize the number of times of watering.</p>
+<p>Write a program which, given the number of Biba-herbs and their current heights, calculates the minimum number of times of watering so that the above condition is satisfied.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input. Given values are all integers.</p>
+<pre><var>N</var>
+<var>A_{1}</var> <var>\cdots</var> <var>A_{N}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output should contain the minimum number of times of watering.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>2 \le N \le 200\,000</var>.</li>
+<li><var>1 \le A_i \le 1\,000\,000\,000</var> (<var>1 \le i \le N</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>40</var> points) <var>N \le 2\,000</var>.</li>
+<li>(<var>60</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>5
+3 2 2 3 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>3
+</pre>
+<p>The condition is satisfied if Bitaro waters the Biba-herbs three times as follows.</p>
+<ul>
+<li>Let <var>L = 2</var> and <var>R = 5</var>. Then Bitaro waters the Biba-herbs <var>2</var>, <var>3</var>, <var>4</var>, <var>5</var>. The heights of the Biba-herbs become <var>3</var>, <var>3</var>, <var>3</var>, <var>4</var>, <var>2</var> from the west.</li>
+<li>Let <var>L = 2</var> and <var>R = 3</var>. Then Bitaro waters the Biba-herbs <var>2</var>, <var>3</var>. The heights of the Biba-herbs become <var>3</var>, <var>4</var>, <var>4</var>, <var>4</var>, <var>2</var> from the west.</li>
+<li>Let <var>L = 3</var> and <var>R = 3</var>. Then Bitaro waters the Biba-herb <var>3</var>. The heights of the Biba-herbs become <var>3</var>, <var>4</var>, <var>5</var>, <var>4</var>, <var>2</var> from the west.</li>
+</ul>
+<p>It is impossible to satisfy the condition if Bitaro waters the Biba-herbs less than three times. Hence the minimum number of times of watering is <var>3</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>5
+9 7 5 3 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>0
+</pre>
+<p>Since the condition is already satisfied, the minimum number of times of watering is <var>0</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>2
+2021 2021
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>1
+</pre>
+<p>The condition is satisfied if Bitaro waters the Biba-herb <var>1</var> by choosing <var>L = 1</var> and <var>R = 1</var>, or he waters the Biba-herb <var>2</var> by choosing <var>L = 2</var> and <var>R = 2</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 4</h3>
+<pre>8
+12 2 34 85 4 91 29 85
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 4</h3>
+<pre>93
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

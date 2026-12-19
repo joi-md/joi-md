@@ -1,4 +1,190 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>There are <var>N</var> stations in JOI Kingdom, numbered from <var>1</var> to <var>N</var>. There are <var>M</var> train lines in JOI Kingdom, numbered from <var>1</var> to <var>M</var>. The train line <var>i</var> (<var>1 \le i \le M</var>) connects station <var>A_i</var> and station <var>B_i</var> bi-directionally, and requires <var>C_i</var> minutes for travel.</p>
+<p>You, a minister of JOI Kingdom, decided to construct a new train line as follows.</p>
+<ul>
+<li>You choose integers <var>u</var> and <var>v</var>, which satisfy <var>1 \le u &lt; v \le N</var>. You construct a new train line, which connects station <var>u</var> and station <var>v</var> bi-directionally, and requires <var>L</var> minutes for travel. Note that you can choose <var>2</var> integers such that there already be a train line connecting station <var>u</var> and station <var>v</var>.</li>
+</ul>
+<p>After you construct a new train line, the King of JOI Kingdom becomes happy if he can move from station <var>S</var> to station <var>T</var> within <var>K</var> minutes by using some train lines. Note that transit times and waiting times for train lines are not considered.</p>
+<p>There are <var>\frac{N(N - 1)}{2}</var> ways when you choose <var>2</var> integers <var>u</var> and <var>v</var>, and you want to know how many of these ways make the King happy.</p>
+<p>Write a program which, given information of stations, the train lines, and the King’s request, calculates number of ways to choose <var>2</var> integers that make the King happy.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<pre><var>N</var> <var>M</var>
+<var>S</var> <var>T</var> <var>L</var> <var>K</var>
+<var>A_{1}</var> <var>B_{1}</var> <var>C_{1}</var>
+<var>A_{2}</var> <var>B_{2}</var> <var>C_{2}</var>
+<var>\vdots</var>
+<var>A_{M}</var> <var>B_{M}</var> <var>C_{M}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output should contain number of ways to choose <var>2</var> integers that make the King happy.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>2 \le N \le 200\,000</var>.</li>
+<li><var>1 \le M \le 200\,000</var>.</li>
+<li><var>1 \le S &lt; T \le N</var>.</li>
+<li><var>1 \le L \le 10^9</var>.</li>
+<li><var>1 \le K \le 10^{15}</var>.</li>
+<li><var>1 \le A_i &lt; B_i \le N</var> (<var>1 \le i \le M</var>).</li>
+<li><var>(A_i, B_i) \ne (A_j, B_j)</var> (<var>1 \le i &lt; j \le M</var>).</li>
+<li><var>1 \le C_i \le 10^9</var> (<var>1 \le i \le M</var>).</li>
+<li>Given values are all integers.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>8</var> points) <var>L = 1</var>, <var>K = 2</var>, <var>C_i = 1</var> (<var>1 \le i \le M</var>).</li>
+<li>(<var>16</var> points) <var>N \le 50</var>, <var>M \le 50</var>.</li>
+<li>(<var>29</var> points) <var>N \le 3\,000</var>, <var>M \le 3\,000</var>.</li>
+<li>(<var>47</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>7 8
+6 7 1 2
+1 2 1
+1 6 1
+2 3 1
+2 4 1
+3 5 1
+3 7 1
+4 5 1
+5 6 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>4
+</pre>
+<p>Suppose you choose <var>u = 3</var>, <var>v = 6</var>. You construct a new train line that connects station <var>3</var> and station <var>6</var> and requires <var>1</var> minute for travel.</p>
+<p>After you construct a new train line, it is possible to move from station <var>6</var> to station <var>7</var> in <var>2</var> minutes by using some train lines as follows. The King becomes happy because he can move from station <var>6</var> to station <var>7</var> within <var>2</var> minutes.</p>
+<ol>
+<li>Move from station <var>6</var> to station <var>3</var> by using a train line which connects station <var>3</var> and station <var>6</var> bi-directionally. This takes <var>1</var> minutes.</li>
+<li>Move from station <var>3</var> to station <var>7</var> by using a train line which connects station <var>3</var> and station <var>7</var> bi-directionally. This takes <var>1</var> minutes.</li>
+</ol>
+<p>There are <var>4</var> ways to choose <var>2</var> integers that make the King happy, including this case. Therefore, output <var>4</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 3, 4</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>3 2
+1 3 1 2
+1 2 1
+2 3 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>3
+</pre>
+<p>No matter how you choose the <var>2</var> integers, the King becomes happy. In other words, there are <var>3</var> ways to choose <var>2</var> integers that make the King happy. Therefore, output <var>3</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 3, 4</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>6 4
+2 5 1000000000 1
+1 2 1000000000
+2 3 1000000000
+2 4 1000000000
+5 6 1000000000
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>0
+</pre>
+<p>No matter how you choose the <var>2</var> integers, the King doesn’t become happy. Therefore, output <var>0</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3, 4</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 4</h3>
+<pre>18 21
+4 8 678730772 3000000062
+5 13 805281073
+8 17 80983648
+3 8 996533440
+10 16 514277428
+2 5 57914340
+6 11 966149890
+8 12 532734310
+2 9 188599710
+2 3 966306014
+12 16 656457780
+16 18 662633078
+1 15 698078877
+2 8 665665772
+2 6 652261981
+14 15 712798281
+7 13 571169114
+13 14 860543313
+6 7 454251187
+9 14 293590683
+6 14 959532841
+3 11 591245645
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 4</h3>
+<pre>16
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3, 4</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

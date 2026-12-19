@@ -1,4 +1,154 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>The JOI plain is a wide plain spreading from west to east. We can consider the JOI plain as a number line. A spot on the JOI plain is denoted by a coordinate. The positive direction of the number line corresponds to the east direction. Now winter comes in the JOI plain. There are <var>N</var> snowballs on it, numbered from <var>1</var> to <var>N</var> from the west to the east. In the beginning, the coordinate of the snowball <var>i</var> (<var>1 \le i \le N</var>) is an integer <var>X_i</var>.</p>
+<p>Strong wind blows in the JOI plain in winter. You have observation data of wind for <var>Q</var> days. On the <var>j</var>-th day (<var>1 \le j \le Q</var>), the wind is described by an integer <var>W_j</var>. If <var>W_j</var> is negative, then the wind blows to the west direction. If <var>W_j</var> is not negative, then the wind blows to the east direction. The strength of the wind is <var>|W_j|</var>.</p>
+<p>When wind blows, a snowball is moved to the same direction as the wind, and its length of move is equal to the strength of the wind. In other words, if there is a snowball in the coordinate <var>x</var> in the beginning of the <var>j</var>-th day (<var>1 \le j \le Q</var>), then the snowball is moved from the coordinate <var>x</var> to the coordinate <var>x + W_j</var>. At the end of the <var>j</var>-th day, the coordinate of the snowball becomes <var>x + W_j</var>. Note that, in each day, the snowballs are moved at the same time, and their speeds are the same.</p>
+<p>Initially, the JOI plain is covered with snow. If a snowball is moved on an interval covered with snow, then the snowball accumulates the snow, the weight of the snowball is increased, and the snow on the interval disappears. In other words, for an integer <var>a</var>, assume that the interval from <var>a</var> to <var>a + 1</var> is covered with snow. If a snowball is moved on this interval, then the weight of the snowball is increased by <var>1</var>, and the snow on the interval from <var>a</var> to <var>a + 1</var> disappears. However, if a snowball is moved on an interval without snow, the weight of the snowball remains the same.</p>
+<p>Initially, the weight of every snowball is <var>0</var>. It did not snow on the <var>Q</var> days of observation data.</p>
+<p>You want to know the weight of each snowball at the end of the <var>Q</var>-th day.</p>
+<p>Write a program which, given the initial position of each snowball and observation data of wind for <var>Q</var> days, calculates the weight of each snowball at the end of the <var>Q</var>-th day.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input. Given values are all integers.</p>
+<pre><var>N</var> <var>Q</var>
+<var>X_{1}</var> <var>\cdots</var> <var>X_{N}</var>
+<var>W_{1}</var>
+<var>\vdots</var>
+<var>W_{Q}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write <var>N</var> lines to the standard output. The <var>i</var>-th line (<var>1 \le i \le N</var>) should contain the weight of the snowball <var>i</var> at the end of the <var>Q</var>-th day.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>1 \le N \le 200\,000</var>.</li>
+<li><var>1 \le Q \le 200\,000</var>.</li>
+<li><var>|X_i| \le 1\,000\,000\,000\,000 (= 10^{12})</var> (<var>1 \le i \le N</var>).</li>
+<li><var>X_i &lt; X_{i+1}</var> (<var>1 \le i \le N - 1</var>).</li>
+<li><var>|W_j| \le 1\,000\,000\,000\,000 (= 10^{12})</var> (<var>1 \le j \le Q</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>33</var> points) <var>N \le 2\,000</var>, <var>Q \le 2\,000</var>.</li>
+<li>(<var>67</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>4 3
+-2 3 5 8
+2
+-4
+7
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>5
+4
+2
+6
+</pre>
+<p>In this sample input, the weight of each snowball varies as follows.</p>
+<ul>
+<li>Initially, the coordinates of the snowballs are <var>-2</var>, <var>3</var>, <var>5</var>, <var>8</var> from the west to the east. The weights of the snowballs are <var>0</var>, <var>0</var>, <var>0</var>, <var>0</var>, respectively.</li>
+<li>On the first day, wind blows to the east direction, and its strength is <var>2</var>. At the end of the first day, the coordinates of the snowballs are <var>0</var>, <var>5</var>, <var>7</var>, <var>10</var>. The weights of the snowballs are <var>2</var>, <var>2</var>, <var>2</var>, <var>2</var>, respectively.</li>
+<li>On the second day, wind blows to the west direction, and its strength is <var>4</var>. At the end of the second day, the coordinates of the snowballs are <var>-4</var>, <var>1</var>, <var>3</var>, <var>6</var>. The weights of the snowballs are <var>4</var>, <var>4</var>, <var>2</var>, <var>3</var>, respectively.</li>
+<li>On the third day, wind blows to the east direction, and its strength is <var>7</var>. At the end of the third day, the coordinates of the snowballs are <var>3</var>, <var>8</var>, <var>10</var>, <var>13</var>. The weights of the snowballs are <var>5</var>, <var>4</var>, <var>2</var>, <var>6</var>, respectively.</li>
+</ul>
+<p>Hence output <var>5</var>, <var>4</var>, <var>2</var>, <var>6</var>, which are the weights of the snowballs at the end of the third day.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>1 4
+1000000000000
+1000000000000
+-1000000000000
+-1000000000000
+-1000000000000
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>3000000000000
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>10 10
+-56 -43 -39 -31 -22 -5 0 12 18 22
+-3
+0
+5
+-4
+-2
+10
+-13
+-1
+9
+6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>14
+8
+7
+9
+11
+10
+9
+8
+5
+10
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

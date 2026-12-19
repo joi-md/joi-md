@@ -1,4 +1,188 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>JOI Academy has <var>N</var> students, numbered from <var>1</var> to <var>N</var>.</p>
+<p>A gift exchange party is planned to be held soon at JOI Academy. Each student has prepared a gift to bring there, and the value of the gift that student <var>i</var> (<var>1 \le i \le N</var>) will bring is <var>A_i</var>. Students are unwilling to receive a gift whose value is too less than that of their own gift. Specifically, student <var>i</var> will be dissatisfied if they receive a gift with a value strictly less than <var>B_i</var>. Here, <var>B_i &lt; A_i</var> always holds.</p>
+<p>However, some of the <var>N</var> students may not actually participate in the party. President K, the director of JOI Academy, is considering <var>Q</var> possible groups of students as a group to participate in the gift exchange party, <var>j</var>-th (<var>1 \le j \le Q</var>) of which consists of <var>R_j - L_j + 1</var> students <var>L_j</var>, <var>L_j + 1, \ldots, R_j</var>.</p>
+<p>For some group of two or more students, if it is possible to exchange gifts within the group without anyone receiving their own gift or getting dissatisfied, that group is said to be <strong>gift exchangeable</strong>. More formally, a group of <var>m</var> students (<var>m \ge 2</var>) <var>p_1, p_2, \ldots, p_m</var> is <strong>gift exchangeable</strong> if and only if there exists a sequence <var>q_1, q_2, \ldots, q_m</var> which is a permutation of <var>p_1, p_2, \ldots, p_m</var> and satisfies each of the following conditions. Here, <var>q_k</var> (<var>1 \le k \le m</var>) represents the number of student who gives their gift to student <var>p_k</var>.</p>
+<ul>
+<li>For all <var>k</var> (<var>1 \le k \le m</var>), <var>p_k \ne q_k</var>.</li>
+<li>For all <var>k</var> (<var>1 \le k \le m</var>), <var>A_{q_k} \ge B_{p_k}</var>.</li>
+</ul>
+<p>President K is keen to make the gift exchange party successful, and thus examining whether each of the <var>Q</var> groups is gift exchangeable or not.</p>
+<p>Write a program which, given information of students and groups, determines whether each of the <var>Q</var> groups is gift exchangeable or not.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<pre><var>N</var>
+<var>A_{1}</var> <var>A_{2}</var> <var>\cdots</var> <var>A_{N}</var>
+<var>B_{1}</var> <var>B_{2}</var> <var>\cdots</var> <var>B_{N}</var>
+<var>Q</var>
+<var>L_{1}</var> <var>R_{1}</var>
+<var>L_{2}</var> <var>R_{2}</var>
+<var>\vdots</var>
+<var>L_{Q}</var> <var>R_{Q}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write <var>Q</var> lines to the standard output. On the <var>j</var>-th line (<var>1 \le j \le Q</var>), output <code>Yes</code> if the <var>j</var>-th group is gift exchangeable, and <code>No</code> otherwise.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>2 \le N \le 500\,000</var>.</li>
+<li><var>1 \le B_i &lt; A_i \le 2N</var> (<var>1 \le i \le N</var>).</li>
+<li><var>A_1, B_1, A_2, B_2, \ldots, A_N, B_N</var> are all distinct.</li>
+<li><var>1 \le Q \le 200\,000</var>.</li>
+<li><var>1 \le L_j &lt; R_j \le N</var> (<var>1 \le j \le Q</var>).</li>
+<li>Given values are all integers.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>4</var> points) <var>N \le 10</var>, <var>Q \le 10</var>.</li>
+<li>(<var>5</var> points) <var>N \le 18</var>, <var>Q \le 10</var>.</li>
+<li>(<var>10</var> points) <var>N \le 100\,000</var>, <var>A_1 \ge 2N - 2</var>, <var>B_1 = 1</var>, <var>Q = 1</var>, <var>L_1 = 1</var>, <var>R_1 = N</var>.</li>
+<li>(<var>31</var> points) <var>N \le 100\,000</var>, <var>Q \le 10</var>.</li>
+<li>(<var>8</var> points) <var>N \le 100\,000</var>, <var>A_i &lt; A_{i+1}</var>, <var>B_i &lt; B_{i+1}</var> (<var>1 \le i \le N - 1</var>).</li>
+<li>(<var>12</var> points) <var>N \le 100\,000</var>, <var>A_i &lt; A_{i+1}</var> (<var>1 \le i \le N - 1</var>).</li>
+<li>(<var>18</var> points) <var>N \le 100\,000</var>.</li>
+<li>(<var>12</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>4
+3 8 5 7
+2 6 1 4
+3
+3 4
+1 3
+1 4
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>Yes
+No
+Yes
+</pre>
+<p>The first group consists of <var>2</var> students <var>3</var>, <var>4</var>. If student <var>3</var> receives student <var>4</var>’s gift, and student <var>4</var> receives student <var>3</var>’s gift, neither of the students will be dissatisfied as <var>A_3 \ge B_4</var> and <var>A_4 \ge B_3</var>. Therefore, this group is gift exchangeable, and output <code>Yes</code> on the first line.</p>
+<p>The second group consists of <var>3</var> students <var>1</var>, <var>2</var>, <var>3</var>. Since <var>A_1 &lt; B_2</var> and <var>A_3 &lt; B_2</var>, student <var>2</var> will be dissatisfied whichever gift of student <var>1</var> or <var>3</var> they receive. Therefore, this group is not gift exchangeable, and output <code>No</code> on the second line.</p>
+<p>The third group consists of <var>4</var> students <var>1</var>, <var>2</var>, <var>3</var>, <var>4</var>. For instance, if student <var>1</var> receives student <var>2</var>’s, student <var>2</var> receives student <var>4</var>’s, student <var>3</var> receives student <var>1</var>’s, and student <var>4</var> receives student <var>3</var>’s gift, none of the students will be dissatisfied. Therefore, this group is gift exchangeable, and output <code>Yes</code> on the third line.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 4, 7, 8</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>3
+5 6 3
+1 4 2
+1
+1 3
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>Yes
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 3, 4, 7, 8</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>5
+3 4 6 9 10
+1 2 5 7 8
+3
+1 5
+1 2
+2 4
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>No
+Yes
+No
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 4, 5, 6, 7, 8</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 4</h3>
+<pre>10
+2 5 8 10 12 14 16 17 19 20
+1 4 7 6 11 13 9 3 18 15
+8
+2 9
+1 6
+2 8
+2 4
+1 2
+1 6
+7 10
+5 8
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 4</h3>
+<pre>No
+No
+Yes
+No
+No
+No
+Yes
+Yes
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 4, 6, 7, 8</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

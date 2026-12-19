@@ -1,0 +1,87 @@
+<span class="lang">
+<span class="lang-ja">
+<p>配点 : <var>20</var> 点</p>
+
+<div class="part">
+<section>
+<h3>問題文</h3>
+<p>あなたは J 君と一緒にあみだくじを使って遊んでいる．あみだくじは <var>n</var> 本の縦棒と <var>m</var> 本の横棒からなる．縦棒には左から順に <var>1</var> から <var>n</var> の番号がついており，縦棒 <var>i</var> の下端には正整数 <var>s_i</var> が書かれている．</p>
+<p><img alt="" src="https://img.atcoder.jp/joi2009ho/c-figure-1-be7cecf8b2.png" /></p>
+<p>図 3-1　あみだくじの例 (<var>n = 4</var>，<var>m = 5</var>，<var>s_1 = 20</var>，<var>s_2 = 80</var>，<var>s_3 = 100</var>，<var>s_4 = 50</var>)</p>
+<p>縦棒 <var>i</var> の一番上から順に道をたどっていき到達した下端に書かれている整数が，縦棒 <var>i</var> を選んだ場合の得点である．例えば，図 3-1 では，縦棒 <var>1</var> を選ぶと得点は <var>80</var> 点であり，縦棒 <var>2</var> を選ぶと得点は <var>100</var> 点である．</p>
+<p><img alt="" src="https://img.atcoder.jp/joi2009ho/c-figure-2-ba393169b3.png" /></p>
+<p>図 3-2　道のたどり方の例</p>
+<p>J 君は縦棒 <var>1</var> から縦棒 <var>k</var> までの連続した <var>k</var> 本を選ぶことにした．それら <var>k</var> 本の縦棒を選んだときの点数の合計が J 君の得点となる．ただし，あなたはあみだくじ内の横棒を一本選び，その横棒をあみだくじから削除することができる．(削除しなくてもよい．) もし，あなたが横棒を一本削除した場合は，削除後のあみだくじにおいて，縦棒 <var>1</var> から縦棒 <var>k</var> までの連続した <var>k</var> 本の縦棒を選んだときの点数の合計が J 君の得点となる．</p>
+<p>入力としてあみだくじの形と J 君の選ぶ縦棒の本数 <var>k</var> が与えられたとき，J 君の得点の最小値を求めるプログラムを作成せよ．</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>入力</h3>
+<p><var>1</var> 行目には <var>4</var> つの整数 <var>n, m, h, k</var> が空白区切りで書かれている．<var>n</var> (<var>2 \leqq n \leqq 1\,000</var>) は縦棒の本数を，<var>m</var> (<var>1 \leqq m \leqq 100\,000</var>) は横棒の本数を，<var>h</var> (<var>2 \leqq h \leqq 1\,000</var>) は縦棒の長さを，<var>k</var> (<var>1 \leqq k \leqq n</var>) は J 君が選ぶ縦棒の本数を表す．</p>
+<p>続く <var>n</var> 行には縦棒の下端に書かれている点数が書かれている．<var>i + 1</var> 行目 (<var>1 \leqq i \leqq n</var>) には正整数 <var>s_i</var> が書かれている．また，<var>s_1 + s_2 + \cdots + s_n \leqq 2\,000\,000\,000 = 2 \times 10^9</var> を満たす．</p>
+<p>続く <var>m</var> 行には横棒の位置が書かれている．横棒には <var>1</var> から <var>m</var> までの番号がついている．<var>i + n + 1</var> 行目 (<var>1 \leqq i \leqq m</var>) には，横棒 <var>i</var> の位置を表す <var>2</var> つの整数 <var>a_i, b_i</var> (<var>1 \leqq a_i \leqq n - 1</var>，<var>1 \leqq b_i \leqq h - 1</var>) が空白区切りで書かれており，横棒 <var>i</var> が縦棒 <var>a_i</var> と縦棒 <var>a_i + 1</var> を結び，横棒 <var>i</var> の上端からの距離が <var>b_i</var> であることを表す．ただし，どの <var>2</var> つの横棒も端点を共有することはない．</p>
+<p>採点用データのうち，配点の <var>20</var> % 分は横棒を削除しない場合に J 君の得点が最少となる．また，配点の <var>30</var> % 分は <var>n \leqq 20</var>，<var>m \leqq 30</var>，<var>h \leqq 10</var> を満たし，配点の <var>60</var> % 分は <var>m \leqq 1\,000</var> を満たす．</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>出力</h3>
+<p>出力は J 君の得点の最小値のみを含む <var>1</var> 行からなる．</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 1</h3>
+<pre>4 5 7 2
+20
+80
+100
+50
+1 1
+2 6
+2 3
+1 5
+3 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 1</h3>
+<pre>100
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 2</h3>
+<pre>2 2 5 1
+10
+20
+1 1
+1 3
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 2</h3>
+<pre>10
+</pre>
+<p>例 <var>1</var> は図 3-1 に対応し，あなたが横棒 <var>4</var> (縦棒 <var>1</var> と縦棒 <var>2</var> を上端から距離 <var>5</var> の場所で結ぶ横棒) を削除したとき，J 君の得点は最小になる．例 <var>2</var> では，あなたが横棒を削除しない場合に J 君の得点が最小になる．(図 3-3 を見よ．)</p>
+<p><img alt="" src="https://img.atcoder.jp/joi2009ho/c-figure-3-71728634d6.png" /></p>
+<p>図 3-3</p></section>
+</div>
+</span>
+</span>

@@ -1,4 +1,117 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>Have you ever heard of Just Odd Inventions, Ltd.? This company is known for their “just odd inventions.” We call it JOI, Ltd. in this problem.</p>
+<p>JOI, Ltd. has invented its newest product “Just Long Neckties”. There are <var>N + 1</var> types of neckties, numbered <var>1</var> to <var>N + 1</var>. The length of the <var>i</var>-th necktie (<var>1 \le i \le N + 1</var>) is <var>A_i</var>.</p>
+<p>The company gathered their employees to hold a try-on party. <var>N</var> employees participate in the party, and the <var>j</var>-th employee (<var>1 \le j \le N</var>) initially wears a necktie of length <var>B_j</var>.</p>
+<p>The try-on party is held following this procedure:</p>
+<ol>
+<li>CEO of JOI, Ltd. chooses a necktie, which is not used at the party.</li>
+<li>Then, each employee chooses one of the remaining neckties to try on. No two employees choose the same necktie.</li>
+<li>Finally, each employee takes off the necktie which (s)he initially wears and puts the selected necktie on.</li>
+</ol>
+<p>If an employee initially wearing a necktie of length <var>b</var> tries a necktie of length <var>a</var>, (s)he feels strangeness of <var>\max \lbrace a - b, 0\rbrace</var>. The oddity of the try-on party is defined as the maximum strangeness among the employees.</p>
+<p>We also define <var>C_k</var> as the minimum oddity of the try-on party if CEO of JOI, Ltd. chooses the <var>k</var>-th necktie.</p>
+<p>Write a program which, given the lengths of the neckties used at the party and the neckties each employee initially wears, calculates the values of <var>C_1, C_2, \ldots, C_{N + 1}</var>.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input. Given values are all integers.</p>
+<pre><var>N</var>
+<var>A_1</var> <var>\cdots</var> <var>A_{N + 1}</var>
+<var>B_1</var> <var>\cdots</var> <var>B_N</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output should contain the values of <var>C_1, C_2, \ldots, C_{N + 1}</var>, separated by a space.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>1 \le N \le 200\,000</var>.</li>
+<li><var>1 \le A_i \le 1\,000\,000\,000</var> (<var>1 \le i \le N + 1</var>).</li>
+<li><var>1 \le B_j \le 1\,000\,000\,000</var> (<var>1 \le j \le N</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>1</var> point) <var>N \le 10</var>.</li>
+<li>(<var>8</var> points) <var>N \le 2\,000</var>.</li>
+<li>(<var>91</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>3
+4 3 7 6
+2 6 4
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>2 2 1 1
+</pre>
+<p>Here is an example of a try-on party:</p>
+<ul>
+<li>CEO of JOI, Ltd. chooses the 4th necktie. This necktie is not used in the party.</li>
+<li>The employee <var>1</var> chooses the 1st necktie, the employee <var>2</var> chooses the 2nd necktie, the employee <var>3</var> chooses the 3rd necktie.</li>
+<li>Each employee tries the necktie they choose on. In this case, strangeness of each employee is <var>2</var>, <var>0</var>, <var>3</var> in order. Therefore, the oddity of the party is <var>3</var>.</li>
+</ul>
+<p>It is possible to decrease the oddity to <var>1</var> if the employees choose different neckties. One of the example is:</p>
+<ul>
+<li>CEO of JOI, Ltd. chooses the 4th necktie. This necktie is not used in the party.</li>
+<li>The employee <var>1</var> chooses the 2nd necktie, the employee <var>2</var> chooses the 3rd necktie, the employee <var>3</var> chooses the 1st necktie.</li>
+<li>Each employee tries the necktie they choose on. In this case, strangeness of each employee is <var>1</var>, <var>1</var>, <var>0</var> in order. Therefore, the oddity of the party is <var>1</var>.</li>
+</ul>
+<p>This is the minimum possible oddity when CEO of JOI, Ltd. chooses the 4th necktie, so <var>C_4 = 1</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>5
+4 7 9 10 11 12
+3 5 7 9 11
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>4 4 3 2 2 2
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

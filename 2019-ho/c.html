@@ -1,4 +1,123 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>JOI-kun, an expert of home garden, grows vegetables of Joy grass in his home garden. In his garden, there are <var>N</var> flowerpots aligned in the east-west direction. These flowerpots are numbered by <var>1, \ldots, N</var> from the west end. There are <var>N</var> Joy grasses. In each flowerpot, there is one Joy grass planted.</p>
+<p>In the spring, JOI-kun noticed that, against his expectations, Joy grasses had yielded leaves of various colors. Additionally, he discovered that Joy grasses had not grown as much as expected. He looked up books, and found the following facts:</p>
+<ul>
+<li>There are <var>3</var> kinds of Joy grasses, yielding red, green, or yellow leaves.</li>
+<li>If Joy grasses with the same leaf color are closely placed, their growth is prevented.</li>
+</ul>
+<p>Therefore, JOI-kun decided to rearrange flowerpots so that no Joy grasses with the same leaf color adjoin. Flowerpots are so heavy that JOI-kun can only swap two Joy grasses in neighboring flowerpots in a single operation. In other words, what JOI-kun can do in a single operation is choosing an arbitrary flowerpot <var>i</var> (<var>1 \le i \le N - 1</var>) and then swapping Joy grasses in flowerpots <var>i</var> and <var>i + 1</var>.</p>
+<p>Write a program which, given the number of Joy grasses and the colors of them, calculates the minimum number of operations which are required to rearrange Joy grasses so that no Joy grasses with the same leaf color adjoin.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<pre><var>N</var>
+<var>S</var>
+</pre>
+<p><var>S</var> is a string of length <var>N</var>. Its <var>i</var>-th (<var>1 \le i \le N</var>) character is <code>R</code>, <code>G</code>, and <code>Y</code> if the leaf color of the Joy grass in flowerpot <var>i</var> is red, green, and yellow, respectively.</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write a line containing the minimum number of required operations to the standard output. If it is impossible to rearrange Joy grasses so that no Joy grasses with the same leaf color adjoin, write <var>-1</var> instead.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>1 \le N \le 400</var>.</li>
+<li><var>S</var> is a string of length <var>N</var>.</li>
+<li>Each character of <var>S</var> is <code>R</code>, <code>G</code> or <code>Y</code>.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>5</var> points) <var>N \le 15</var>.</li>
+<li>(<var>55</var> points) <var>N \le 60</var>.</li>
+<li>(<var>15</var> points) Each character of <var>S</var> is either <code>R</code> or <code>G</code>.</li>
+<li>(<var>25</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>5
+RRGYY
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>2
+</pre>
+<p>The following is a way to rearrange Joy grasses so that no Joy grasses with the same leaf color adjoin:</p>
+<ul>
+<li>First, swap Joy grasses in flowerpots <var>3</var> and <var>4</var>.</li>
+<li>Second, swap Joy grasses in flowerpots <var>2</var> and <var>3</var>.</li>
+</ul>
+<p>After this, the order of Joy grasses will be <code>RYRGY</code>. Since it is impossible to rearrange Joy grasses with at most <var>1</var> operation, the answer is <var>2</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>6
+RRRRRG
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>-1
+</pre>
+<p>In this example, regardless of the operations, it is impossible to rearrange Joy grasses so that no Joy grasses with the same leaf color adjoin.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>20
+YYGYYYGGGGRGYYGRGRYG
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>8
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

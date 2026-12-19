@@ -1,0 +1,211 @@
+<span class="lang">
+<span class="lang-en">
+<p>Score : <var>20</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>A mobile is a popular decoration that has moving objects. The Japanese Committee for the IOI will make a mobile to promote the Japanese Olympiad in Informatics (JOI). The mobile for promotion of JOI is composed of bars, wires and weights, and made up as follows:</p>
+<ul>
+<li>One of the ends of a bar is colored blue, and the other end is colored red.</li>
+<li>A bar hangs from a wire at a fulcrum that is not end points.</li>
+<li>The lengths from the fulcrum to the blue end and to the red end are both positive integers.</li>
+<li>Either a weight or a bar is suspended from an end of a bar by a wire.</li>
+<li>No objects are suspended from a weight.</li>
+<li>The weight has a positive integer weight.</li>
+<li>There is a wire such that one of its end is attached to the fulcrum of a bar and the other end is not adapted to any objects. The other wires satisfy either<ul>
+<li>the wire connects an end of a bar to the fulcrum of a bar or,</li>
+<li>the wire connects an end of a bar to a weight.</li>
+</ul>
+</li>
+</ul>
+<p>Furthermore, every bar has to be balanced. Wires and bars are so light that we can assume that the weights of them are equal to <var>0</var>. A bar is balanced, if and only if</p>
+<blockquote>
+<p>(the total amount of weights that are suspended under its blue end)<br>
+<var>\times {}</var> (the length from its fulcrum to its blue end)<br>
+<var>{} = {}</var> (the total amount of weights that are suspended under its red end)<br>
+<var>\times {}</var> (the length from its fulcrum to its red end).</p>
+</blockquote>
+<div class="joih2007-mobile-figures">
+<figure><img src="https://img.atcoder.jp/joi2007ho/e-en-1-edee167b1f.png" width="170" alt=""><figcaption>A simple mobile</figcaption></figure>
+<figure><img src="https://img.atcoder.jp/joi2007ho/e-en-2-9506abcad8.png" width="165" alt=""><figcaption>Not a mobile, since it isn’t balanced.</figcaption></figure>
+</div>
+
+<div class="joih2007-mobile-figures">
+<figure><img src="https://img.atcoder.jp/joi2007ho/e-en-3-2fb14a613c.png" width="212" alt=""><figcaption>A mobile</figcaption></figure>
+<figure><img src="https://img.atcoder.jp/joi2007ho/e-en-4-f1bc299df3.png" width="209" alt=""><figcaption>Not a mobile</figcaption></figure>
+</div>
+
+<p>It has been decided what lengths of bars are used and how the wires connect an end of a bar to a bar or a weight and has not yet decided what weights are used.</p>
+<p>In order to handle easily, we want to make a mobile as light as possible. Write a program that finds the lightest mobile and reports the total amount of the weights. As has been mentioned, it is necessary that every bar of a mobile is balanced. A program is given the description of the mobile as input, and it contains the followings.</p>
+<ul>
+<li>an integer <var>n</var>, the number of bars.</li>
+<li>the description of each bar (the bars are labeled the distinct integers from <var>1</var> to <var>n</var>).<ul>
+<li>the proportion of the length from the fulcrum to the red end to the length to the blue end.</li>
+<li>the label of the bar that is suspended from the red end (the label is equal to <var>0</var> when a weight is suspended).</li>
+<li>the label of the bar that is suspended from the blue end (the label is equal to <var>0</var> when a weight is suspended).</li>
+</ul>
+</li>
+</ul>
+<div class="joih2007-mobile-figures">
+<figure><img src="https://img.atcoder.jp/joi2007ho/e-en-5-5dc5964d5a.png" width="169" alt=""><figcaption>the lightest mobile</figcaption></figure>
+<figure><img src="https://img.atcoder.jp/joi2007ho/e-en-6-364061834a.png" width="195" alt=""><figcaption>not the lightest mobile</figcaption></figure>
+</div>
+
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>The first line contains <var>n</var>, the number of bars that are used in mobile. The following <var>n</var> (<var>1 \le n \le 100</var>) lines contain data of bars, one per line. The <span style="white-space: nowrap;"><var>(i + 1)</var>-th</span> line (<var>1 \le i \le n</var>) contains <var>4</var> space-separated integers <var>p, q, r, b</var>. The line represents that for the bar labeled <var>i</var> the proportion of the length from the fulcrum to the red end to the length to the blue end is <var>p : q</var>, the bar labeled <var>r</var> is suspended from the red end and the bar labeled <var>b</var> is suspended from the blue end. Where a weight is regarded as the bar labeled <var>0</var>. For all inputs, we can assume <var>wL &lt; 2^{31}</var>, where <var>w</var> is the weight of the lightest mobile and <var>L</var> is the greatest integer among integers that appear in the input data to represent the proportions of the lengths.</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>The output should contain a single integer, which is the lightest weight of the mobile.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>4
+3 2 0 4
+1 3 0 0
+4 4 2 1
+2 2 0 0
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>40
+</pre></section>
+</div>
+</span>
+<span class="lang-ja">
+<p>配点 : <var>20</var> 点</p>
+
+<div class="part">
+<section>
+<h3>問題文</h3>
+<p>モビールは動く芸術品として広く親しまれている．IOI 日本委員会では，JOI を広報するためにモビールを作成することになった．JOI 広報用モビールは，棒，紐 (ひも)，錘 (おもり) の <var>3</var> 種類の要素を用いて，次のように構成される．</p>
+<ul>
+<li>棒の一方の端は青に，もう一方の端は赤に塗られている．</li>
+<li>棒は両端以外の <var>1</var> 箇所を支点として紐でつるされる．</li>
+<li>支点から赤の端までの長さも支点から青の端までの長さも正整数である．</li>
+<li>棒の両端には，紐で錘か他の棒をつるす．</li>
+<li>錘は紐を用いてどれかの棒の一端につるされる．</li>
+<li>錘には何もつるさない．</li>
+<li>錘の重さは正整数である．</li>
+<li>紐のうち <var>1</var> 本だけは，片方の端をある棒をつるすためにその棒の支点に結ばれ，もう一方の端は他のどの構成要素とも結ばれていない．他の紐は全て次のいずれかを満たす．<ul>
+<li>ある棒の端とある棒の支点を結ぶ．</li>
+<li>ある棒の端とある錘を結ぶ．</li>
+</ul>
+</li>
+</ul>
+<p>ただし，どの棒においても，バランスが取れている必要がある．棒と紐の重さは無視できるほど軽いので，棒と紐の重さは全て <var>0</var> であるとみなして解答せよ．つまり，それぞれの棒について，</p>
+<blockquote>
+<p>（その棒の赤の端より下につるされている錘の重さの総計）<br>
+<var>\times {}</var>（その棒の支点から赤の端までの長さ）<br>
+<var>{} = {}</var>（その棒の青の端より下につるされている錘の重さの総計）<br>
+<var>\times {}</var>（その棒の支点から青の端までの長さ）</p>
+</blockquote>
+<p>であるとき，その棒はバランスが取れているとせよ．</p>
+<div class="joih2007-mobile-figures">
+<figure><img src="https://img.atcoder.jp/joi2007ho/e-ja-1-b8f5055070.png" width="175" alt=""><figcaption>簡単なモビールの例</figcaption></figure>
+<figure><img src="https://img.atcoder.jp/joi2007ho/e-ja-2-483ba338a0.png" width="176" alt=""><figcaption>バランスが取られていないのでモビールではない例</figcaption></figure>
+</div>
+
+<div class="joih2007-mobile-figures">
+<figure><img src="https://img.atcoder.jp/joi2007ho/e-ja-3-e9ba5effc6.png" width="212" alt=""><figcaption>モビールの例</figcaption></figure>
+<figure><img src="https://img.atcoder.jp/joi2007ho/e-ja-4-244518f0a8.png" width="209" alt=""><figcaption>モビールではない例</figcaption></figure>
+</div>
+
+<p>どのような長さの棒をどのように結びモビールを構成するかは既に決まっているのだが，錘の重さがまだ決まっていない．モビールは軽い方がつりやすいため，なるべく軽いモビールを作りたい．前述したようにどの棒もバランスを取りながら，モビールの総重量を最小にするような錘の付け方を求め，そのときのモビールの総重量を出力するプログラムを作れ．プログラムには以下のモビールの構成に関する情報が与えられる．</p>
+<ul>
+<li>棒の本数 <var>n</var></li>
+<li>各棒ごとの情報 (棒の番号は <var>1</var> から <var>n</var>)<ul>
+<li>支点から赤の端までの長さと支点から青の端までの長さの比</li>
+<li>赤の端につるす棒の番号 (錘をつるす場合は <var>0</var>)</li>
+<li>青の端につるす棒の番号 (錘をつるす場合は <var>0</var>)</li>
+</ul>
+</li>
+</ul>
+<div class="joih2007-mobile-figures">
+<figure><img src="https://img.atcoder.jp/joi2007ho/e-ja-5-836cabfe18.png" width="166" alt=""><figcaption>この構成で最軽量のモビール</figcaption></figure>
+<figure><img src="https://img.atcoder.jp/joi2007ho/e-ja-6-4c75774a04.png" width="195" alt=""><figcaption>最軽量ではないモビール</figcaption></figure>
+</div>
+
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>入力</h3>
+<p><var>1</var> 行目にはモビールに使われている棒の本数 <var>n</var> が書かれている．続く <var>n</var> 行 (<var>1 \leqq n \leqq 100</var>) には，各々の棒のデータが書かれている．<var>i + 1</var> 行目 (<var>1 \leqq i \leqq n</var>) には，<var>4</var> つの整数 <var>p, q, r, b</var> が空白を区切りとして書かれており，棒 <var>i</var> において，支点から赤の端までの長さと支点から青の端までの長さの比が <var>p : q</var> であり，赤の端につるされる棒の番号が <var>r</var> であり，青の端につるされる棒の番号が <var>b</var> であることを表している．ただし，棒番号 <var>0</var> は錘がつるされることを表している．また，どの入力においても，モビールの重量の最小値を <var>w</var> とし，入力中で比を表すのに用いられる正整数の最大値を <var>L</var> とすると，<var>wL &lt; 2^{31}</var> を満たす．</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>出力</h3>
+<p>出力は <var>1</var> 行だけであり，モビールの重量を出力する．</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 1</h3>
+<pre>1
+6 9 0 0
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 1</h3>
+<pre>5
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 2</h3>
+<pre>4
+3 2 0 4
+1 3 0 0
+4 4 2 1
+2 2 0 0
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 2</h3>
+<pre>40
+</pre>
+<style>
+.joih2007-mobile-figures { display: flex; flex-wrap: wrap; justify-content: center; gap: 1em; margin: 1em 0; }
+.joih2007-mobile-figures figure { max-width: 240px; margin: 0; text-align: center; }
+.joih2007-mobile-figures img { max-width: 100%; height: auto; }
+</style></section>
+</div>
+</span>
+</span>

@@ -1,0 +1,116 @@
+<span class="lang">
+<span class="lang-en">
+<p>Score : <var>20</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>Given <var>n</var> squares of the same size (<var>n \le 20</var>), arrange them on an horizontal line in several columns such that the number of squares in any column should not be less than that of the column on its immediate right.</p>
+<p>For example, if <var>n = 5</var>, then exactly seven arrangements are possible, as is shown below:</p>
+<div style="text-align: center;">
+<img alt="c-en-f066009ca9.png" src="https://img.atcoder.jp/joi2006ho/c-en-f066009ca9.png" style="max-width: 100%; width: 315px;" />
+</div>
+
+<p>Any arrangement can be represented by a sequence of integers, the number of squares in the columns from left to right. For example, in case <var>n = 5</var> (the case shown in the above figure), they are</p>
+<p><var>(5)</var>, <var>(4, 1)</var>, <var>(3, 2)</var>, <var>(3, 1, 1)</var>, <var>(2, 2, 1)</var>, <var>(2, 1, 1, 1)</var>, <var>(1, 1, 1, 1, 1)</var>.</p>
+<p>Your task is to write a program which, given <var>n</var>, outputs all possible arrangements in lexicographical order, where lexicographical order is defined as follows: <var>(a_1, a_2, \cdots, a_s)</var> precedes <var>(b_1, b_2, \cdots, b_t)</var>, if either <var>a_1 &gt; b_1</var> or there is an integer <var>i &gt; 1</var> such that <var>a_1 = b_1, \cdots, a_{i-1} = b_{i-1}</var> and <var>a_i &gt; b_i</var>.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>The input consists of a single line containing <var>n</var>.</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>The output should contain all the possible arrangements in lexicographical order, an arrangement a line, and ends with the Return code. An arrangement <var>(a_1, \cdots, a_s)</var> should be output as a sequence of integers <var>a_1, \cdots, a_s</var> separated by a single space character between them.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>5
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>5
+4 1
+3 2
+3 1 1
+2 2 1
+2 1 1 1
+1 1 1 1 1
+</pre></section>
+</div>
+</span>
+<span class="lang-ja">
+<p>配点 : <var>20</var> 点</p>
+
+<div class="part">
+<section>
+<h3>問題文</h3>
+<p>同じ大きさの正方形の紙が <var>n</var> 枚ある．これらの紙の下部を水平に揃えて何列かに並べる．ただし，隣り合う列は左側が右側より低くならないように並べなければならない．例えば，<var>n = 5</var> のときは，次のような <var>7</var> 通りの並べ方が可能である．</p>
+<div style="text-align: center;">
+<img alt="c-en-f066009ca9.png" src="https://img.atcoder.jp/joi2006ho/c-en-f066009ca9.png" style="max-width: 100%; width: 315px;" />
+</div>
+
+<p>これらを，各列に並んだ正方形の個数の列で表すことにする．例えば，<var>n = 5</var> のときは，それぞれ，</p>
+<p><var>(5)</var>　<var>(4, 1)</var>　<var>(3, 2)</var>　<var>(3, 1, 1)</var>　<var>(2, 2, 1)</var>　<var>(2, 1, 1, 1)</var>　<var>(1, 1, 1, 1, 1)</var></p>
+<p>と表わされる．</p>
+<p><var>n</var> を入力したとき，辞書式順序で全て出力するプログラムを作成せよ．<var>n \leqq 30</var> とする．ただし，辞書式順序とは <var>2</var> つの並べ方 <var>(a_1, a_2, \ldots, a_s)</var> が並べ方 <var>(b_1, b_2, \ldots, b_t)</var> に対して，<var>a_1 &gt; b_1</var> または，ある整数 <var>i &gt; 1</var> が存在して <var>a_1 = b_1, \ldots, a_{i-1} = b_{i-1}</var> かつ <var>a_i &gt; b_i</var> が成り立つとき <var>(a_1, a_2, \ldots, a_s)</var> が <var>(b_1, b_2, \ldots, b_t)</var> より先に出力されるように並べることである．</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>入力</h3>
+<p>入力は <var>1</var> 行からなり，<var>1</var> 行目に <var>n</var> が書かれている．</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>出力</h3>
+<p>出力には並べ方を辞書式順序で <var>1</var> 行に <var>1</var> 通りずつ書き最後に改行を入れること．並べ方は <var>(a_1, a_2, \ldots, a_s)</var> の出力は整数 <var>a_1, a_2, \ldots, a_s</var> をこの順番に空白で区切って出力すること．</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 1</h3>
+<pre>5
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 1</h3>
+<pre>5
+4 1
+3 2
+3 1 1
+2 2 1
+2 1 1 1
+1 1 1 1 1
+</pre></section>
+</div>
+</span>
+</span>

@@ -1,4 +1,148 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>There are <var>N</var> residents in JOI Kingdom, numbered from <var>1</var> to <var>N</var>. Resident <var>i</var> (<var>1 \le i \le N</var>) lives at the coordinate <var>X_i</var> on the real line, and its <strong>power of influence</strong> is <var>E_i</var>. It may be the case that more than one residents live at the same coordinate. A resident with a large power of influence has a high advertising potential. But such a resident is careful in buying books.</p>
+<p>Rie published a book on informatics. In order to encourage many people to buy copies of the book, she can donate copies of the book to some residents. If she donates a copy of the book to Resident <var>i</var> (<var>1 \le i \le N</var>), Resident <var>i</var> will get a copy of Rie’s book. Moreover, among the residents who did not yet get copies of the book, every resident <var>j</var> (<var>1 \le j \le N</var>) satisfying the following condition will buy a copy of the book and get it.</p>
+<blockquote>
+<p>The distance between Resident <var>i</var> and Resident <var>j</var> on the real line is less than or equal to <var>E_i - E_j</var>. In other words, <var>|X_i - X_j| \le E_i - E_j</var> is satisfied.</p>
+</blockquote>
+<p>If all the residents read Rie’s book, the Olympiads in Informatics will be greatly recognized. Write a program which calculates the minimum number of residents who will be donated copies of Rie’s book so that all the residents in JOI Kingdom will get copies of Rie’s book.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<pre><var>N</var>
+<var>X_{1}</var> <var>E_{1}</var>
+<var>X_{2}</var> <var>E_{2}</var>
+<var>\vdots</var>
+<var>X_{N}</var> <var>E_{N}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output should contain the minimum number of residents who will be donated copies of Rie’s book.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>1 \le N \le 500\,000</var>.</li>
+<li><var>1 \le X_i \le 10^9</var> (<var>1 \le i \le N</var>).</li>
+<li><var>1 \le E_i \le 10^9</var> (<var>1 \le i \le N</var>).</li>
+<li>Given values are all integers.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>10</var> points) <var>E_1 = E_2 = \ldots = E_N</var>.</li>
+<li>(<var>23</var> points) <var>N \le 16</var>.</li>
+<li>(<var>36</var> points) <var>N \le 1\,000</var>.</li>
+<li>(<var>31</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>4
+4 2
+2 3
+3 4
+6 5
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>2
+</pre>
+<p>For example, if Rie donates copies of the book in the following way, all the residents in JOI Kingdom will get copies of Rie’s book.</p>
+<ul>
+<li>
+<p>Rie donates a copy of the book to Resident <var>3</var>.</p>
+<ul>
+<li>Since <var>|X_3 - X_1| = 1</var> and <var>E_3 - E_1 = 2</var>, Resident <var>1</var> will buy a copy of Rie’s book and get it.</li>
+<li>Since <var>|X_3 - X_2| = 1</var> and <var>E_3 - E_2 = 1</var>, Resident <var>2</var> will buy a copy of Rie’s book and get it.</li>
+<li>Since <var>|X_3 - X_4| = 3</var> and <var>E_3 - E_4 = -1</var>, Resident <var>4</var> will not buy a copy of Rie’s book.</li>
+</ul>
+<p>Therefore, Residents <var>1</var>, <var>2</var>, <var>3</var> will get copies of Rie’s book.
+- Rie donates a copy of the book to Resident <var>4</var>. Since all the residents except Resident <var>4</var> already got copies of Rie’s book, all the residents in JOI Kingdom finally get copies of Rie’s book.</p>
+</li>
+</ul>
+<p>Since it is impossible to donate copies of the book to less than two residents so that all the residents in JOI Kingdom will get copies of Rie’s book, output <var>2</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3, 4</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>3
+7 10
+10 10
+7 10
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>2
+</pre>
+<p>This sample input satisfies the constraints of all the subtasks.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>10
+31447678 204745778
+430226982 292647686
+327782937 367372305
+843320852 822224390
+687565054 738216211
+970840050 766211141
+563662348 742939240
+103739645 854320982
+294864525 601612333
+375952316 469655019
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>5
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3, 4</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

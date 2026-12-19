@@ -1,4 +1,83 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>20</var> points</p>
+
+<div class="part">
+<section>
+<h3>Task</h3>
+<p>Write a program which, given two strings, computes the maximum length of a string included in both of the given strings.</p>
+<p>A string <var>s</var> is said to be included in a string <var>t</var> if <var>s</var> appears consecutively in <var>t</var>. The empty string, or the string of length <var>0</var>, is included in any string. For example, some of the strings which are included in a string <code>ABRACADABRA</code> are <code>ABRA</code>, <code>RAC</code>, <code>D</code>, <code>ACADABRA</code>, <code>ABRACADABRA</code> and the empty string, whereas some of the strings which are not included in the string <code>ABRACADABRA</code> are <code>ABRC</code>, <code>RAA</code>, <code>BA</code> and <code>K</code>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Examples</h3>
+<h4>Example 1</h4>
+<p>When two strings <code>ABRACADABRA</code> and <code>ECADADABRBCRDARA</code> are given, some of the strings which are included in both strings are <code>CA</code>, <code>CADA</code>, <code>ADABR</code> and the empty string. The longest is <code>ADABR</code>, whose length is <var>5</var>. Figure 2-1 shows the positions of <code>ADABR</code> included in the two given strings.</p>
+<div style="text-align: center;">
+<img src="https://img.atcoder.jp/joi2008ho/d4e7adc205f60d55a3bccf7db589f961.png" style="max-width: 100%; width: 200px;" />
+<p>Figure 2-1 The positions of <var>\texttt{ADABR}</var> included in the strings in Example 1.</p>
+</div>
+
+<h4>Example 2</h4>
+<p>When two strings <code>UPWJCIRUCAXIIRGL</code> and <code>SBQNYBSBZDFNEV</code> are given, the only string that is included in both strings is the empty string, whose length is <var>0</var>.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>The input consists of two lines. Each line contains one string. The strings consist of capital letters in the alphabet, and the length of each string is between <var>1</var> and <var>4000</var>, inclusive.</p>
+<p><var>30</var>% of the mark is given for test cases where the length of each string is between <var>1</var> and <var>50</var>, inclusive.</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>The output consists of one line, and the line should contain the maximum length of a string that is included in both of the given strings.</p>
+<p>The following inputs and outputs correspond to the examples above.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>ABRACADABRA
+ECADADABRBCRDARA
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>5
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>UPWJCIRUCAXIIRGL
+SBQNYBSBZDFNEV
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>0
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>20</var> 点</p>
 

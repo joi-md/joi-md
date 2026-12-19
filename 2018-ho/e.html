@@ -1,4 +1,167 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>JOI Laboratory has <var>2^L</var> poisonous snakes. The snakes are numbered <var>0</var>, <var>1, \ldots, 2^L - 1</var>. Each snake is divided into <var>L</var> parts from the head to the tail. The color of each part is either blue or red. For the poisonous snake <var>i</var>, let <var>\displaystyle i = \sum_{k=1}^{L} c_k 2^{L-k}</var> (<var>0 \le c_k \le 1</var>) be the binary expression of <var>i</var>. Then,</p>
+<ul>
+<li>if <var>c_k = 0</var>, the color of the <var>k</var>-th part of the poisonous snake <var>i</var> from the head is blue, and</li>
+<li>if <var>c_k = 1</var>, the color of the <var>k</var>-th part of the poisonous snake <var>i</var> from the head is red.</li>
+</ul>
+<p>Each poisonous snake has an integer between <var>0</var> and <var>9</var>, inclusive, called the toxicity. A string <var>S</var> of length <var>2^L</var> consisting of <code>0</code>, <code>1</code>, <code>2</code>, <code>3</code>, <code>4</code>, <code>5</code>, <code>6</code>, <code>7</code>, <code>8</code>, <code>9</code> is given. The <var>i</var>-th character (<var>1 \le i \le 2^L</var>) is the toxicity of the poisonous snake <var>i - 1</var>.</p>
+<p>Since poisonous snakes are quick, they often escape from JOI Laboratory. Complaints are given to JOI Laboratory by people living near the laboratory who saw poisonous snakes escaping from the laboratory.</p>
+<p>You are given a list of complaints for <var>Q</var> days. The complaints for the <var>d</var>-th day (<var>1 \le d \le Q</var>) is a string <var>T_d</var> of length <var>L</var> consisting of <code>0</code>, <code>1</code>, <code>?</code>.</p>
+<ul>
+<li>If the <var>j</var>-th character (<var>1 \le j \le L</var>) of <var>T_d</var> is <code>0</code>, this means the <var>j</var>-th part of every poisonous snake escaping from the laboratory on the <var>d</var>-th day is blue,</li>
+<li>If the <var>j</var>-th character (<var>1 \le j \le L</var>) of <var>T_d</var> is <code>1</code>, this means the <var>j</var>-th part of every poisonous snake escaping from the laboratory on the <var>d</var>-th day is red, and</li>
+<li>If the <var>j</var>-th character (<var>1 \le j \le L</var>) of <var>T_d</var> is <code>?</code>, this means no information was given by people concerning the <var>j</var>-th part of poisonous snakes escaping from the laboratory on the <var>d</var>-th day.</li>
+</ul>
+<p>All the complaints are precise information. All the poisonous snakes escaping from the laboratory were kept by the staffs of JOI Laboratory on the same day. It may happen that the same snake escapes on a different day.</p>
+<p>In order to estimate the risk of escaping poisonous snakes, Professor K, the executive director of JOI Laboratory, wants to know the sum of toxicities of the snakes which might escape from the laboratory. Your task is to write a program which calculates, given the list of complaints for <var>Q</var> days, the sum of toxicities of the snakes which might escape from the laboratory for each day.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Task</h3>
+<p>Given the string <var>S</var> describing the toxicities of the poisonous snakes and the list of complaints for <var>Q</var> days, write a program which calculates the sum of toxicities of the snakes which might escape from the laboratory for each day.</p>
+<p>Note that the memory limit is small for this task.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<ul>
+<li>The first line contains two space separated integers <var>L, Q</var>. They are the number of parts of each poisonous snake and the number of days for the complaints, respectively.</li>
+<li>The second line contains a string <var>S</var> of length <var>2^L</var>. It describes the toxicities of the poisonous snakes.</li>
+<li>The <var>d</var>-th line (<var>1 \le d \le Q</var>) of the following <var>Q</var> lines contains a string <var>T_d</var> of length <var>L</var>. It is the complaints of the <var>d</var>-th day.</li>
+</ul>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write <var>Q</var> lines to the standard output. The <var>d</var>-th line should contain an integer, the sum of toxicities of the snakes which might escape from the laboratory on <var>d</var>-th day.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<p>All input data satisfy the following conditions.</p>
+<ul>
+<li><var>1 \le L \le 20</var>.</li>
+<li><var>1 \le Q \le 1\,000\,000</var>.</li>
+<li><var>S</var> is a string of length <var>2^L</var>,</li>
+<li>The string <var>S</var> consists of <code>0</code>, <code>1</code>, <code>2</code>, <code>3</code>, <code>4</code>, <code>5</code>, <code>6</code>, <code>7</code>, <code>8</code>, <code>9</code>.</li>
+<li><var>T_d</var> is a string of length <var>L</var> (<var>1 \le d \le Q</var>).</li>
+<li>The string <var>T_d</var> consists of <code>0</code>, <code>1</code>, <code>?</code> (<var>1 \le d \le Q</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<h4>Subtask 1 (<var>5</var> points)</h4>
+<p>The following conditions are satisfied.</p>
+<ul>
+<li><var>L \le 10</var>.</li>
+<li><var>Q \le 1\,000</var>.</li>
+</ul>
+<h4>Subtask 2 (<var>7</var> points)</h4>
+<ul>
+<li><var>L \le 10</var>.</li>
+</ul>
+<h4>Subtask 3 (<var>10</var> points)</h4>
+<ul>
+<li><var>L \le 13</var>.</li>
+</ul>
+<h4>Subtask 4 (<var>53</var> points)</h4>
+<ul>
+<li><var>Q \le 50\,000</var>.</li>
+</ul>
+<h4>Subtask 5 (<var>25</var> points)</h4>
+<ul>
+<li>There are no additional constraints.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>3 5
+12345678
+000
+0??
+1?0
+?11
+???
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>1
+10
+12
+12
+36
+</pre>
+<p>In this sample input, <var>L = 3</var>. There are <var>2^3 = 8</var> poisonous snakes. Each of them is divided into <var>3</var> parts. The complaints are given for <var>5</var> days.</p>
+<ul>
+<li>On the first day, the poisonous snakes which might escape from the laboratory is the poisonous snake <var>0</var> only. The sum of toxicities is <var>1</var>.</li>
+<li>On the second day, the poisonous snakes which might escape from the laboratory are the poisonous snakes <var>0</var>, <var>1</var>, <var>2</var>, <var>3</var>. The sum of toxicities is <var>10</var>.</li>
+<li>On the third day, the poisonous snakes which might escape from the laboratory are the poisonous snakes <var>4</var>, <var>6</var>. The sum of toxicities is <var>12</var>.</li>
+<li>On the fourth day, the poisonous snakes which might escape from the laboratory are the poisonous snakes <var>3</var>, <var>7</var>. The sum of toxicities is <var>12</var>.</li>
+<li>On the fifth day, the poisonous snakes which might escape from the laboratory are the poisonous snakes <var>0</var>, <var>1</var>, <var>2</var>, <var>3</var>, <var>4</var>, <var>5</var>, <var>6</var>, <var>7</var>. The sum of toxicities is <var>36</var>.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>4 8
+3141592653589793
+0101
+?01?
+??1?
+?0??
+1?00
+01?1
+??10
+????
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>9
+18
+38
+30
+14
+15
+20
+80
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

@@ -1,4 +1,172 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>There is a stove in JOI-kun’s room. Since JOI-kun gets used to the cold temperature, he does not need to turn on the stove when he is alone in his room. But, when there is a guest, he needs to turn on the stove.</p>
+<p>One day, <var>N</var> guests will visit JOI-kun. The <var>i</var>-th guest (<var>1 \le i \le N</var>) will arrive at time <var>T_i</var>, and leave at time <var>T_i + 1</var>. At most one guest visits JOI-kun at any time.</p>
+<p>JOI-kun can turn on the stove or turn off the stove at any time. JOI-kun uses a match when he turns on the stove. JOI-kun has <var>K</var> matches only. Hence he can turn on the stove at most <var>K</var> times. In the beginning of the day, the stove is turned off.</p>
+<p>When the stove is turned on, it needs fuel. Therefore, JOI-kun controls when he turns on or turns off the stove, and he wants to minimize the total operating time of the stove.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Task</h3>
+<p>Given the data of the guests visiting JOI-kun and the number of matches JOI-kun has, write a program which calculates the minimum of the total operating time of the stove.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<ul>
+<li>The first line of input contains two space separated integers <var>N, K</var>. This means <var>N</var> guests will visit JOI-kun, and JOI-kun has <var>K</var> matches.</li>
+<li>The <var>i</var>-th line (<var>1 \le i \le N</var>) of the following <var>N</var> lines contains an integer <var>T_i</var>. This means the <var>i</var>-th guest (<var>1 \le i \le N</var>) will arrive at time <var>T_i</var>, and leave at time <var>T_i + 1</var>.</li>
+</ul>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output should contain the minimum of the total operating time of the stove.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<p>All input data satisfy the following conditions.</p>
+<ul>
+<li><var>1 \le N \le 100\,000</var>.</li>
+<li><var>1 \le K \le N</var>.</li>
+<li><var>1 \le T_i \le 1\,000\,000\,000</var> (<var>1 \le i \le N</var>).</li>
+<li><var>T_i &lt; T_{i+1}</var> (<var>1 \le i \le N - 1</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<h4>Subtask 1 (<var>20</var> points)</h4>
+<p>The following conditions are satisfied.</p>
+<ul>
+<li><var>N \le 20</var>.</li>
+<li><var>1 \le T_i \le 20</var> (<var>1 \le i \le N</var>).</li>
+</ul>
+<h4>Subtask 2 (<var>30</var> points)</h4>
+<ul>
+<li><var>N \le 5000</var>.</li>
+</ul>
+<h4>Subtask 3 (<var>50</var> points)</h4>
+<ul>
+<li>There are no additional constraints.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>3 2
+1
+3
+6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>4
+</pre>
+<p>In this sample input, three guests will visit JOI-kun. If he turns on and turns off the stove in the following way, then the stove is turned on when a guest is visiting, he turns on the stove twice, and the total operating time of the stove is <var>(4 - 1) + (7 - 6) = 4</var>.</p>
+<ul>
+<li>He turns on the stove at time <var>1</var> when the first guest comes.</li>
+<li>He turns off the stove at time <var>4</var> when the second guest leaves.</li>
+<li>He turns on the stove at time <var>6</var> when the third guest comes.</li>
+<li>He turns off the stove at time <var>7</var> when the third guest leaves.</li>
+</ul>
+<p>Since the total operating time of the stove cannot be less than <var>4</var>, output <var>4</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>3 1
+1
+2
+6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>6
+</pre>
+<p>In this sample input, JOI-kun can turn on the stove only once. Therefore, he turns on the stove at time <var>1</var> when the first guest comes, and he turns off the stove at time <var>7</var> when the third guest leaves.</p>
+<p>Note that the time when a guest leaves can be the same as the time when the next guest comes.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>3 3
+1
+3
+6
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>3
+</pre>
+<p>In this sample input, JOI-kun turns on the stove when each guest comes, and he turns off the stove when each guest leaves.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 4</h3>
+<pre>10 5
+1
+2
+5
+6
+8
+11
+13
+15
+16
+20
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 4</h3>
+<pre>12
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

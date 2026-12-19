@@ -1,4 +1,198 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>There is a dungeon with <var>N + 1</var> floors. There are <var>M</var> players in the dungeon. The floors are numbered from <var>1</var> to <var>N + 1</var>, starting from the entrance. The players are numbered from <var>1</var> to <var>M</var>.</p>
+<p>A player uses energy to move from a floor to the next floor. The amount of energy a player uses is <var>A_i</var> if he moves from the floor <var>i</var> (<var>1 \le i \le N</var>) to the floor <var>i + 1</var>. As this is a one-way dungeon, the only possible moves between floors are from the floor <var>i</var> to the floor <var>i + 1</var> for some <var>i</var> (<var>1 \le i \le N</var>).</p>
+<p>In each of the floors from the floor <var>1</var> to the floor <var>N</var>, inclusive, there is a fountain of recovery. At the fountain of recovery in the floor <var>i</var> (<var>1 \le i \le N</var>), a player can increase his energy by <var>1</var> paying <var>B_i</var> coins. A player can use a fountain multiple times as long as he has needed coins. However, each player has a maximum value of his energy, and his energy cannot exceed that value even if he uses a fountain of recovery.</p>
+<p>Now the player <var>j</var> (<var>1 \le j \le M</var>) is in the floor <var>S_j</var>. His current energy is <var>0</var>. His maximum value of energy is <var>U_j</var>. He wants to move to the floor <var>T_j</var>. His energy cannot be smaller than <var>0</var> along the way. How many coins does he need?</p>
+<p>Write a program which, given the information of the dungeon and the players, determines whether it is possible for each player to move to the destination so that his energy does not become smaller than <var>0</var> along the way. If it is possible to move, the program should calculate the minimum number of coins he needs.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input. Given values are all integers.</p>
+<pre><var>N</var> <var>M</var>
+<var>A_{1}</var> <var>\cdots</var> <var>A_{N}</var>
+<var>B_{1}</var> <var>\cdots</var> <var>B_{N}</var>
+<var>S_{1}</var> <var>T_{1}</var> <var>U_{1}</var>
+<var>\vdots</var>
+<var>S_{M}</var> <var>T_{M}</var> <var>U_{M}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write <var>M</var> lines to the standard output. The <var>j</var>-th line (<var>1 \le j \le M</var>) should contain the minimum number of coins the player <var>j</var> needs to move to the floor <var>T_j</var>. If it is impossible for the player <var>j</var> to move to the floor <var>T_j</var>, output <var>-1</var> instead.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>1 \le N \le 200\,000</var>.</li>
+<li><var>1 \le M \le 200\,000</var>.</li>
+<li><var>1 \le A_i \le 200\,000</var> (<var>1 \le i \le N</var>).</li>
+<li><var>1 \le B_i \le 200\,000</var> (<var>1 \le i \le N</var>).</li>
+<li><var>1 \le S_j &lt; T_j \le N + 1</var> (<var>1 \le j \le M</var>).</li>
+<li><var>1 \le U_j \le 100\,000\,000</var> (<var>1 \le j \le M</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>11</var> points) <var>N \le 3\,000</var>, <var>M \le 3\,000</var>.</li>
+<li>(<var>14</var> points) <var>U_1 = U_2 = \ldots = U_M</var>.</li>
+<li>(<var>31</var> points) <var>T_j = N + 1</var> (<var>1 \le j \le M</var>).</li>
+<li>(<var>44</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>5 4
+3 4 1 1 4
+2 5 1 2 1
+1 6 3
+1 6 4
+3 5 1
+2 5 9
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>-1
+29
+3
+22
+</pre>
+<p>Since the maximum value of energy of the player <var>1</var> is <var>3</var>, the player <var>1</var> cannot move from the floor <var>2</var> to the floor <var>3</var>. Hence the first line of output is <var>-1</var>.</p>
+<p>On the other hand, the maximum value of energy of the player <var>2</var> is <var>4</var>. The player <var>2</var> can move to the floor <var>6</var> by the following way.</p>
+<ul>
+<li>In the floor <var>1</var>, he pays <var>8</var> coins, and his energy becomes <var>4</var>. Then he moves to the floor <var>2</var>, and his energy becomes <var>1</var>.</li>
+<li>In the floor <var>2</var>, he pays <var>15</var> coins, and his energy becomes <var>4</var>. Then he moves to the floor <var>3</var>, and his energy becomes <var>0</var>.</li>
+<li>In the floor <var>3</var>, he pays <var>4</var> coins, and his energy becomes <var>4</var>. Then he moves to the floor <var>4</var>, and his energy becomes <var>3</var>.</li>
+<li>In the floor <var>4</var>, he does not pay coins. Then he moves to the floor <var>5</var>, and his energy becomes <var>2</var>.</li>
+<li>In the floor <var>5</var>, he pays <var>2</var> coins, and his energy becomes <var>4</var>. Then he moves to the floor <var>6</var>, and his energy becomes <var>0</var>.</li>
+</ul>
+<p>In total, the player <var>2</var> pays <var>29</var> coins. Since it is impossible for the player <var>2</var> to move to the floor <var>6</var> by paying less than <var>29</var> coins, the second line of output is <var>29</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>10 10
+1 8 9 8 1 5 7 10 6 6
+10 10 2 8 10 3 9 8 3 7
+2 11 28
+5 11 28
+7 11 28
+1 11 18
+3 11 18
+8 11 18
+4 11 11
+6 11 11
+10 11 11
+9 11 5
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>208
+112
+179
+248
+158
+116
+234
+162
+42
+-1
+</pre>
+<p>This sample input satisfies the constraints of the subtask <var>3</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>20 20
+2 3 2 11 4 6 9 15 17 14 8 17 3 12 20 4 19 8 4 5
+19 3 18 2 13 7 5 19 10 1 12 8 1 15 20 1 13 2 18 6
+12 15 67
+7 15 18
+16 17 14
+9 21 97
+1 19 43
+3 18 31
+16 20 70
+7 20 28
+1 16 61
+3 5 69
+9 10 15
+2 13 134
+11 19 23
+16 20 14
+5 21 16
+15 20 11
+7 11 54
+7 16 16
+13 17 10
+3 15 135
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>151
+591
+4
+284
+339
+517
+35
+581
+254
+58
+-1
+178
+519
+-1
+-1
+-1
+219
+-1
+-1
+214
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

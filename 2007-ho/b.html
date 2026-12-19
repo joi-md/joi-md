@@ -1,0 +1,176 @@
+<span class="lang">
+<span class="lang-en">
+<p>Score : <var>20</var> points</p>
+
+<div class="part">
+<section>
+<h3>Task</h3>
+<p>There are <var>n</var> cards with the integers from <var>1</var> to <var>n</var> written on them. No integers are written on more than one card. There is also one blank card. You are given <var>k</var> out of these <var>n + 1</var> cards, where <var>1 \le k \le n</var>. You may write an integer between <var>1</var> and <var>n</var>, inclusive, on the blank card. You are to construct the longest sequence of consecutive integers only by using the given cards.</p>
+<p>Write a program which, when the cards given to you are specified as input, reports the maximum length of a sequence of consecutive integers which can be made from the given cards.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Examples</h3>
+<h4>Example 1</h4>
+<p>Let <var>n = 7, k = 5</var>. If you are given the cards <var>6, 2, 4, 7, 1</var>, the longest sequence of consecutive integers which can be constructed from these cards is <var>1, 2</var>, and its length is <var>2</var>.</p>
+<h4>Example 2</h4>
+<p>Let <var>n = 7, k = 5</var>. If you are given the cards <var>6, 2, 4, 7</var> and a blank card, the longest sequence of consecutive integers which can be constructed from these cards is <var>4, 5, 6, 7</var> made by writing <var>5</var> on the blank card, and its length is <var>4</var>.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>The first line contains two space-separated integers <var>n</var> (<var>1 \le n \le 100000</var>) and <var>k</var> (<var>1 \le k \le n</var>) in this order. The following <var>k</var> lines contain the integers written on the <var>k</var> cards given to you, one per line. The blank card is represented by <var>0</var>.</p>
+<p>Among the data used for evaluation, <var>40\%</var> of the mark is given for test cases satisfying <var>1 \le n \le 1000</var>, <var>1 \le k \le 500</var>, and <var>60\%</var> of the mark is given for test cases satisfying <var>1 \le n \le 60000</var>, <var>1 \le k \le 50000</var>.</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>The output should consist of one line, and the line should contain only the integer to report.</p>
+<p>The following input and output correspond to the example <var>1</var>.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>7 5
+6
+2
+4
+7
+1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>2
+</pre>
+<p>The following input and output correspond to the example <var>2</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>7 5
+6
+2
+0
+4
+7
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>4
+</pre></section>
+</div>
+</span>
+<span class="lang-ja">
+<p>配点 : <var>20</var> 点</p>
+
+<div class="part">
+<section>
+<h3>問題</h3>
+<p><var>1</var> から <var>n</var> までの整数がそれぞれ <var>1</var> つずつ書かれた <var>n</var> 枚のカードと，<var>1</var> 枚の白紙のカードがある．これら <var>n + 1</var> 枚のカードの内，<var>k</var> 枚のカードが与えられる．ただし，<var>1 \leqq k \leqq n</var> である．白紙のカードには <var>1</var> から <var>n</var> までの整数を <var>1</var> つ書くことができる．与えられたカードだけで，できるだけ長い連続した整数列を作りたい．</p>
+<p>与えられるカードが入力されたときに，与えられたカードから作ることができる連続した整数列の最大長を出力するプログラムを作成せよ．</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>例</h3>
+<h4>例 1</h4>
+<p><var>n = 7, k = 5</var> とする．<var>6, 2, 4, 7, 1</var> のカードが与えられたとき，このカードを使って作れる連続した整数列のうち最長のものは <var>1, 2</var> であり，その長さは <var>2</var> である．</p>
+<h4>例 2</h4>
+<p><var>n = 7, k = 5</var> とする．<var>6, 2, 4, 7</var> と白紙のカードが与えられたとき，このカードを使って作れる連続した整数列のうち最長のものは，白紙のカードに <var>5</var> を書くことによってできる <var>4, 5, 6, 7</var> であり，その長さは <var>4</var> である．</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>入力</h3>
+<p><var>1</var> 行目には，<var>2</var> つの整数 <var>n</var> (<var>1 \leqq n \leqq 100000</var>) と <var>k</var> (<var>1 \leqq k \leqq n</var>) がこの順で <var>1</var> つの空白を区切りとして書かれている．続く <var>k</var> 行には整数が <var>1</var> つずつ書かれており，与えられる <var>k</var> 枚のカードに書かれている整数を表している．白紙のカードは <var>0</var> で表される．</p>
+<p>採点用データのうち，配点の <var>40\%</var> 分は <var>1 \leqq n \leqq 1000</var>，<var>1 \leqq k \leqq 500</var> を，配点の <var>20\%</var> 分は <var>1 \leqq n \leqq 60000</var>，<var>1 \leqq k \leqq 50000</var> を．配点の <var>40\%</var> 分は <var>1 \leqq n \leqq 100000</var>，<var>1 \leqq k \leqq 100000</var> を満たす．</p>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>出力</h3>
+<p>出力は <var>1</var> 行だけからなり，その <var>1</var> 行は出力する整数 <var>1</var> つだけを含む．</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>入出力の例</h3>
+<h4>入出力の例 1</h4>
+<p>例 <var>1</var> に対応する入出力は以下の通りである．</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 1</h3>
+<pre>7 5
+6
+2
+4
+7
+1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 1</h3>
+<pre>2
+</pre>
+<h4>入出力の例 2</h4>
+<p>例 <var>2</var> に対応する入出力は以下の通りである．</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>入力例 2</h3>
+<pre>7 5
+6
+2
+0
+4
+7
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>出力例 2</h3>
+<pre>4
+</pre></section>
+</div>
+</span>
+</span>

@@ -1,4 +1,270 @@
 <span class="lang">
+<span class="lang-en">
+<style>
+.joi2024ho-race-table { overflow-x: auto; }
+.joi2024ho-race-table th, .joi2024ho-race-table td { border: 1px solid #ccc; padding: 3px 7px; }
+.joi2024ho-race-table th { background-color: #f5f5f5; }
+</style>
+
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>JOI Avenue is a road of length <var>L</var> in an east-west direction. The place of <var>l</var> meters (<var>0 \le l \le L</var>) from the west end on the road is called “position <var>l</var>”.</p>
+<p>The first marathon race in JOI Avenue is going to be held this year. The race has a different regulation from normal one, which is described in the following:</p>
+<ul>
+<li>Before the race, <var>N</var> balls are located on the road. The <var>i</var>-th ball (<var>1 \le i \le N</var>) is located at position <var>X_i</var>. Multiple balls may be located at the same position.</li>
+<li>The participant starts at the designated position.</li>
+<li>The participant collects all <var>N</var> balls and finishes at the designated position. When this is achieved within the designated time limit, one <strong>completes the race</strong>. However, once the participant collect a ball, they must not put the ball on the road, otherwise they will be disqualified from the race.</li>
+</ul>
+<p>The starting and finishing position, and the time limit, are not yet announced, but it is known that they are chosen from <var>Q</var> scenarios. The <var>j</var>-th scenario (<var>1 \le j \le Q</var>) is that, the participant starts at position <var>S_j</var>, finishes at position <var>G_j</var>, and the time limit is <var>T_j</var> seconds.</p>
+<p>Rie is participating in the marathon race. She spends <var>1</var> second to collect <var>1</var> ball. She spends <var>x + 1</var> seconds to move <var>1</var> meter, where <var>x</var> is the number of balls she is carrying.</p>
+<p>Write a program which, given the information of JOI Avenue, the positions of balls, and the scenarios, determines whether there exists a way for Rie to complete the race, for each scenario.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<pre><var>N</var> <var>L</var>
+<var>X_{1}</var> <var>X_{2}</var> <var>\cdots</var> <var>X_{N}</var>
+<var>Q</var>
+<var>S_{1}</var> <var>G_{1}</var> <var>T_{1}</var>
+<var>S_{2}</var> <var>G_{2}</var> <var>T_{2}</var>
+<var>\vdots</var>
+<var>S_{Q}</var> <var>G_{Q}</var> <var>T_{Q}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write <var>Q</var> lines to the standard output. On the <var>j</var>-th line (<var>1 \le j \le Q</var>), output <code>Yes</code> if there exists a way for Rie to complete the race for scenario <var>j</var>, and <code>No</code> otherwise.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>1 \le N \le 500\,000</var>.</li>
+<li><var>1 \le L \le 500\,000</var>.</li>
+<li><var>0 \le X_i \le L</var> (<var>1 \le i \le N</var>).</li>
+<li><var>1 \le Q \le 500\,000</var>.</li>
+<li><var>0 \le S_j \le L</var> (<var>1 \le j \le Q</var>).</li>
+<li><var>0 \le G_j \le L</var> (<var>1 \le j \le Q</var>).</li>
+<li><var>1 \le T_j \le 500\,000</var> (<var>1 \le j \le Q</var>).</li>
+<li>Given values are all integers.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>7</var> points) <var>N \le 7</var>, <var>Q \le 10</var>, <var>S_j = 0</var>, <var>G_j = 0</var> (<var>1 \le j \le Q</var>).</li>
+<li>(<var>7</var> points) <var>N \le 7</var>, <var>Q \le 10</var>.</li>
+<li>(<var>10</var> points) <var>N \le 14</var>, <var>Q \le 10</var>.</li>
+<li>(<var>28</var> points) <var>N \le 100</var>, <var>Q \le 10</var>.</li>
+<li>(<var>10</var> points) <var>N \le 2\,000</var>, <var>Q \le 10</var>.</li>
+<li>(<var>19</var> points) <var>N \le 2\,000</var>.</li>
+<li>(<var>19</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>3 100
+30 80 30
+3
+0 100 403
+0 100 300
+0 100 262
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>Yes
+Yes
+No
+</pre>
+<p>In the 1st scenario, the participant starts at position <var>0</var>, finishes at position <var>100</var>, and the time limit is <var>403</var> seconds. Rie can complete the race in <var>263</var> seconds, which is within the time limit, in the following way. Therefore, output <code>Yes</code> in the 1st line.</p>
+<div class="joi2024ho-race-table">
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Order</th>
+<th style="text-align: center;">Action</th>
+<th style="text-align: center;">Time (sec.)</th>
+<th style="text-align: center;">Total Time (sec.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><var>1</var></td>
+<td style="text-align: center;">Start at position <var>0</var> and move to position <var>30</var>.</td>
+<td style="text-align: center;"><var>30</var></td>
+<td style="text-align: center;"><var>30</var></td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>2</var></td>
+<td style="text-align: center;">Collect the 1st ball.</td>
+<td style="text-align: center;"><var>1</var></td>
+<td style="text-align: center;"><var>31</var></td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>3</var></td>
+<td style="text-align: center;">Collect the 3rd ball.</td>
+<td style="text-align: center;"><var>1</var></td>
+<td style="text-align: center;"><var>32</var></td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>4</var></td>
+<td style="text-align: center;">Move from position <var>30</var> to position <var>80</var>.</td>
+<td style="text-align: center;"><var>150</var></td>
+<td style="text-align: center;"><var>182</var></td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>5</var></td>
+<td style="text-align: center;">Collect the 2nd ball.</td>
+<td style="text-align: center;"><var>1</var></td>
+<td style="text-align: center;"><var>183</var></td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>6</var></td>
+<td style="text-align: center;">Move from position <var>80</var> to position <var>100</var>, and complete the race.</td>
+<td style="text-align: center;"><var>80</var></td>
+<td style="text-align: center;"><var>263</var></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>In the 2nd scenario, the starting and finishing position is the same as the 1st scenario, but the time limit is <var>300</var> seconds. Rie can complete the race in <var>263</var> seconds, which is within the time limit, in the same way as above. Therefore, output <code>Yes</code> in the 2nd line.</p>
+<p>In the 3rd scenario, the starting and finishing position is the same as the 1st and the 2nd scenarios, but the time limit is <var>262</var> seconds. There does not exist a way for Rie to complete the race within the time limit. Therefore, output <code>No</code> in the 3rd line.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3, 4, 5, 6, 7</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>3 100
+30 80 30
+3
+0 0 403
+0 0 300
+0 0 262
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>Yes
+No
+No
+</pre>
+<p>In the 1st scenario, the participant starts at position <var>0</var>, finishes at position <var>0</var>, and the time limit is <var>403</var> seconds. Rie can complete the race in <var>403</var> seconds, which is within the time limit, in the following way. Therefore, output <code>Yes</code> in the 1st line.</p>
+<div class="joi2024ho-race-table">
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Order</th>
+<th style="text-align: center;">Action</th>
+<th style="text-align: center;">Time (sec.)</th>
+<th style="text-align: center;">Total Time (sec.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><var>1</var></td>
+<td style="text-align: center;">Start at position <var>0</var> and move to position <var>30</var>.</td>
+<td style="text-align: center;"><var>30</var></td>
+<td style="text-align: center;"><var>30</var></td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>2</var></td>
+<td style="text-align: center;">Collect the 1st ball.</td>
+<td style="text-align: center;"><var>1</var></td>
+<td style="text-align: center;"><var>31</var></td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>3</var></td>
+<td style="text-align: center;">Move from position <var>30</var> to position <var>80</var>.</td>
+<td style="text-align: center;"><var>100</var></td>
+<td style="text-align: center;"><var>131</var></td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>4</var></td>
+<td style="text-align: center;">Collect the 2nd ball.</td>
+<td style="text-align: center;"><var>1</var></td>
+<td style="text-align: center;"><var>132</var></td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>5</var></td>
+<td style="text-align: center;">Move from position <var>80</var> to position <var>30</var>.</td>
+<td style="text-align: center;"><var>150</var></td>
+<td style="text-align: center;"><var>282</var></td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>6</var></td>
+<td style="text-align: center;">Collect the 3rd ball.</td>
+<td style="text-align: center;"><var>1</var></td>
+<td style="text-align: center;"><var>283</var></td>
+</tr>
+<tr>
+<td style="text-align: center;"><var>7</var></td>
+<td style="text-align: center;">Move from position <var>30</var> to position <var>0</var>, and complete the race.</td>
+<td style="text-align: center;"><var>120</var></td>
+<td style="text-align: center;"><var>403</var></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>In the 2nd and the 3rd scenarios, the starting and finishing position is the same as the 1st scenario, but the time limit is <var>300</var> seconds and <var>262</var> seconds, respectively. There does not exist a way for Rie to complete the race within the time limit, for both scenarios. Therefore, output <code>No</code> in the 2nd and the 3rd line.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 3, 4, 5, 6, 7</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>6 100
+0 50 100 0 50 100
+4
+20 70 600
+70 20 600
+10 40 600
+40 10 600
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>No
+Yes
+No
+Yes
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3, 4, 5, 6, 7</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

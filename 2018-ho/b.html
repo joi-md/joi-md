@@ -1,4 +1,167 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>An art exhibition will be held in Republic of JOI. Many artworks from all over the country will be displayed in the art exhibition.</p>
+<p>There are <var>N</var> artworks which are candidates for the exhibition. The artworks are numbered from <var>1</var> to <var>N</var>. Two integers are defined for each artwork: its size and its value. The size of the artwork <var>i</var> (<var>1 \le i \le N</var>) is <var>A_i</var>, and the value of the artwork <var>i</var> is <var>B_i</var>.</p>
+<p>In the art exhibition, at least one artwork will be chosen and displayed. Since the exhibition hall is large enough, it is possible to display all of the <var>N</var> artworks. However, due to the aesthetic sense of people in Republic of JOI, we want to choose artworks for the exhibition so that the difference between the sizes of the displayed artworks is not too large. On the other hand, we want to display many artworks with large value. We decided to choose the artworks for the exhibition by the following rule:</p>
+<ul>
+<li>Among chosen artworks for the exhibition, let <var>A_{\mathrm{max}}</var> be the largest size of the chosen artworks, and <var>A_{\mathrm{min}}</var> be the smallest size of the chosen artworks. Let <var>S</var> be the total value of the chosen artworks.</li>
+<li>Then, we want to maximize <var>S - (A_{\mathrm{max}} - A_{\mathrm{min}})</var>.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Task</h3>
+<p>Given the number of candidates of artworks for the exhibition, and the size and the value of each artwork, write a program which calculates the maximum of <var>S - (A_{\mathrm{max}} - A_{\mathrm{min}})</var>.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<ul>
+<li>The first line contains an integer <var>N</var>, the number of candidates of artworks for the exhibition.</li>
+<li>The <var>i</var>-th line (<var>1 \le i \le N</var>) of the following <var>N</var> lines contains two space separated integers <var>A_i, B_i</var>. This means the size of the artwork <var>i</var> is <var>A_i</var>, and the value of the artwork <var>i</var> is <var>B_i</var>.</li>
+</ul>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output should contain the maximum of <var>S - (A_{\mathrm{max}} - A_{\mathrm{min}})</var>.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<p>All input data satisfy the following conditions.</p>
+<ul>
+<li><var>2 \le N \le 500\,000</var>.</li>
+<li><var>1 \le A_i \le 1\,000\,000\,000\,000\,000 = 10^{15}</var> (<var>1 \le i \le N</var>).</li>
+<li><var>1 \le B_i \le 1\,000\,000\,000</var> (<var>1 \le i \le N</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<h4>Subtask 1 (<var>10</var> points)</h4>
+<ul>
+<li><var>N \le 16</var>.</li>
+</ul>
+<h4>Subtask 2 (<var>20</var> points)</h4>
+<ul>
+<li><var>N \le 300</var>.</li>
+</ul>
+<h4>Subtask 3 (<var>20</var> points)</h4>
+<ul>
+<li><var>N \le 5000</var>.</li>
+</ul>
+<h4>Subtask 4 (<var>50</var> points)</h4>
+<ul>
+<li>There are no additional constraints.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>3
+2 3
+11 2
+4 5
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>6
+</pre>
+<p>In this sample input, there are <var>3</var> candidates of artworks for the exhibition. The size and the value of each artwork are as follows:</p>
+<ul>
+<li>The artwork <var>1</var> has size <var>2</var>, and value <var>3</var>.</li>
+<li>The artwork <var>2</var> has size <var>11</var>, and value <var>2</var>.</li>
+<li>The artwork <var>3</var> has size <var>4</var>, and value <var>5</var>.</li>
+</ul>
+<p>In this case, if we choose the artwork <var>1</var> and the artwork <var>3</var> for the exhibition, we have <var>S - (A_{\mathrm{max}} - A_{\mathrm{min}}) = 6</var> by the following way:</p>
+<ul>
+<li>Among the chosen artworks, the artwork <var>3</var> has the largest size. Therefore, <var>A_{\mathrm{max}} = 4</var>.</li>
+<li>Among the chosen artworks, the artwork <var>1</var> has the smallest size. Therefore, <var>A_{\mathrm{min}} = 2</var>.</li>
+<li>The total value of the chosen artworks is <var>3 + 5 = 8</var>. Therefore, <var>S = 8</var>.</li>
+</ul>
+<p>Since <var>S - (A_{\mathrm{max}} - A_{\mathrm{min}})</var> cannot be greater than <var>7</var>, output <var>6</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>6
+4 1
+1 5
+10 3
+9 1
+4 2
+5 3
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>7
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>15
+1543361732 260774320
+2089759661 257198921
+1555665663 389548466
+4133306295 296394520
+2596448427 301103944
+1701413087 274491541
+2347488426 912791996
+2133012079 444074242
+2659886224 656957044
+1345396764 259870638
+2671164286 233246973
+2791812672 585862344
+2996614635 91065315
+971304780 488995617
+1523452673 988137562
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>4232545716
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

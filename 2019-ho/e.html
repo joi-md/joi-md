@@ -1,4 +1,223 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>There are <var>N</var> cities in JOI Country, numbered from <var>1</var> through <var>N</var>. The cities are connected by <var>N - 1</var> roads. The <var>i</var>-th road (<var>1 \le i \le N - 1</var>) connects the cities <var>A_i</var> and <var>B_i</var> bidirectionally. From any city to any city, it is possible to travel using some roads.</p>
+<p>JOI Country has some local specialities. Each kind of speciality is assigned an integer between <var>1</var> and <var>M</var>, inclusive (some integer may not correspond to any speciality in JOI Country). Each city produces one kind of speciality. The city <var>j</var> (<var>1 \le j \le N</var>) produces the speciality <var>C_j</var>. Multiple cities may produce the same kind of speciality.</p>
+<p>We define the distance between two cities as the minimum number of roads needed to pass to travel from one to the other. For the city <var>x</var> (<var>1 \le x \le N</var>), we say the city <var>y</var> (<var>1 \le y \le N</var>, <var>y \ne x</var>) is a unique city if for any city <var>z</var> (<var>1 \le z \le N</var>, <var>z \ne x</var>, <var>z \ne y</var>) the distance between the cities <var>x</var> and <var>y</var> is different from the distance between the cities <var>x</var> and <var>z</var>.</p>
+<p>Mr. K, the Minister of Transport in JOI Country, wants to know for each <var>j</var> (<var>1 \le j \le N</var>), the number of kinds of specialities produced in the unique cities for the city <var>j</var>.</p>
+<p>Write a program which, given the information of roads in JOI Country and the kind of specialities produced in each city, calculates for each city, the number of kinds of specialities produced in the unique cities for it.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<pre><var>N</var> <var>M</var>
+<var>A_1</var> <var>B_1</var>
+<var>\vdots</var>
+<var>A_{N - 1}</var> <var>B_{N - 1}</var>
+<var>C_1</var> <var>\cdots</var> <var>C_N</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write <var>N</var> lines to the standard output. The <var>j</var>-th line (<var>1 \le j \le N</var>) should contain the number of kinds of specialities produced in the unique cities for the city <var>j</var>.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>2 \le N \le 200\,000</var>.</li>
+<li><var>1 \le M \le N</var>.</li>
+<li><var>1 \le A_i \le N</var> (<var>1 \le i \le N - 1</var>), <var>1 \le B_i \le N</var> (<var>1 \le i \le N - 1</var>).</li>
+<li><var>A_i \ne B_i</var> (<var>1 \le i \le N - 1</var>).</li>
+<li>From any city to any city, it is possible to travel using some roads.</li>
+<li><var>1 \le C_j \le M</var> (<var>1 \le j \le N</var>).</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>4</var> points) <var>N \le 2\,000</var>.</li>
+<li>(<var>32</var> points) <var>M = 1</var>.</li>
+<li>(<var>32</var> points) <var>M = N</var>, <var>C_j = j</var> (<var>1 \le j \le N</var>).</li>
+<li>(<var>32</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>5 4
+1 2
+2 3
+3 4
+3 5
+1 2 1 2 4
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>2
+0
+1
+1
+1
+</pre>
+<p>The unique cities for the city <var>1</var> are the cities <var>2</var> and <var>3</var>, in which the specialities <var>2</var> and <var>1</var> are produced, so the answer is <var>2</var>.</p>
+<p>There are no unique cities for the city <var>2</var>, so the answer is <var>0</var>.</p>
+<p>The unique city for the city is the city <var>1</var>, in which the speciality <var>1</var> is produced, so the answer is <var>1</var>.</p>
+<p>The unique cities for the city <var>4</var> are the cities <var>1</var> and <var>3</var>, in both of which the speciality <var>1</var> is produced, so the answer is <var>1</var>.</p>
+<p>The unique cities for the city <var>5</var> are the cities <var>1</var> and <var>3</var>, in both of which the speciality <var>1</var> is produced, so the answer is <var>1</var>.</p>
+<p>Note that there does not exist a speciality <var>3</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>7 1
+1 2
+2 3
+3 4
+4 5
+5 6
+6 7
+1 1 1 1 1 1 1
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>1
+1
+1
+0
+1
+1
+1
+</pre>
+<p>This sample input satisfies the constraints for the subtask <var>2</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>10 10
+2 6
+5 8
+10 8
+1 4
+10 6
+4 5
+10 7
+6 9
+3 7
+1 2 3 4 5 6 7 8 9 10
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>4
+3
+4
+2
+0
+2
+2
+0
+3
+2
+</pre>
+<p>This sample input satisfies the constraints for the subtask <var>3</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 4</h3>
+<pre>22 12
+9 6
+12 13
+4 20
+21 22
+3 19
+2 9
+6 18
+18 11
+18 3
+16 2
+6 4
+3 17
+16 10
+8 16
+22 1
+16 14
+15 8
+9 21
+2 12
+21 5
+12 7
+1 1 4 8 4 11 7 6 7 11 6 11 10 4 7 5 3 12 9 6 12 2
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 4</h3>
+<pre>2
+0
+1
+1
+1
+1
+1
+0
+0
+1
+2
+0
+1
+1
+2
+0
+2
+1
+2
+3
+0
+0
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

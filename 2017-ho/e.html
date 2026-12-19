@@ -1,4 +1,171 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>JOI is a baby playing with a rope. The rope has length <var>N</var>, and it is placed as a straight line from left to right. The rope consists of <var>N</var> cords. The cords are connected as a straight line. Each cord has length <var>1</var> and thickness <var>1</var>. In total, <var>M</var> colors are used for the rope. The color of the <var>i</var>-th cord from left is <var>C_i</var> (<var>1 \le C_i \le M</var>).</p>
+<p>JOI is making the rope shorter. JOI repeats the following procedure until the length of the rope becomes <var>2</var>.</p>
+<ul>
+<li>Let <var>L</var> be the length of the rope. Choose an integer <var>j</var> (<var>1 \le j &lt; L</var>). Shorten the rope by combining cords so that the point of length <var>j</var> from left on the rope becomes the leftmost point. More precisely, do the following:<ul>
+<li>If <var>j \le L/2</var>, for each <var>i</var> (<var>1 \le i \le j</var>), combine the <var>i</var>-th cord from left with the <span style="white-space: nowrap;"><var>(2j - i + 1)</var>-th</span> cord from left. By this procedure, the rightmost point of the rope becomes the rightmost point. The length of the rope becomes <var>L - j</var>.</li>
+<li>If <var>j &gt; L/2</var>, for each <var>i</var> (<var>2j - L + 1 \le i \le j</var>), combine the <var>i</var>-th cord from left with the <span style="white-space: nowrap;"><var>(2j - i + 1)</var>-th</span> cord from left. By this procedure, the leftmost point of the rope becomes the rightmost point. The length of the rope becomes <var>j</var>.</li>
+</ul>
+</li>
+<li>If a cord is combined with another cord, the colors of the two cords must be the same. We can change the color of a cord before it is combined with another cord. The cost to change the color of a cord is equal to the thickness of it. After adjusting the colors of two cords, they are combined into a single cord; its thickness is equal to the sum of thicknesses of the two cords.</li>
+</ul>
+<p>JOI wants to minimize the total cost of procedures to shorten the rope until it becomes length <var>2</var>. For each color, JOI wants to calculate the minimum total cost of procedures to shorten the rope so that the final rope of length <var>2</var> contains a cord with that color.</p>
+<p>Your task is to solve this problem instead of JOI.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Task</h3>
+<p>Given the colors of the cords in the initial rope, write a program which calculates, for each color, the minimum total cost of procedures to shorten the rope so that the final rope of length <var>2</var> contains a cord with that color.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<ul>
+<li>The first line of input contains two space separated integers <var>N, M</var>. This means the rope consists of <var>N</var> cords, and <var>M</var> colors are used for the cords.</li>
+<li>The second line contains <var>N</var> space separated integers <var>C_1, C_2, \ldots, C_N</var>. This means the color of the <var>i</var>-th cord from left is <var>C_i</var> (<var>1 \le C_i \le M</var>).</li>
+</ul>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write <var>M</var> lines to the standard output. The <var>c</var>-th line (<var>1 \le c \le M</var>) contains the minimum total cost of procedures to shorten the rope so that the final rope of length <var>2</var> contains a cord with color <var>c</var>.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<p>All input data satisfy the following conditions.</p>
+<ul>
+<li><var>2 \le N \le 1\,000\,000</var>.</li>
+<li><var>1 \le M \le N</var>.</li>
+<li><var>1 \le C_i \le M</var>(<var>1 \le i \le N</var>).</li>
+<li>For each <var>c</var> with <var>1 \le c \le M</var>, there exists an integer <var>i</var> with <var>C_i = c</var>.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<h4>Subtask 1 (<var>15</var> points)</h4>
+<p>The following conditions are satisfied.</p>
+<ul>
+<li><var>N \le 15</var>.</li>
+<li><var>M \le 10</var>.</li>
+</ul>
+<h4>Subtask 2 (<var>30</var> points)</h4>
+<p>The following conditions are satisfied.</p>
+<ul>
+<li><var>N \le 100\,000</var>.</li>
+<li><var>M \le 10</var>.</li>
+</ul>
+<h4>Subtask 3 (<var>10</var> points)</h4>
+<p>The following conditions are satisfied.</p>
+<ul>
+<li><var>N \le 100\,000</var>.</li>
+<li><var>M \le 500</var>.</li>
+</ul>
+<h4>Subtask 4 (<var>25</var> points)</h4>
+<ul>
+<li><var>M \le 5\,000</var>.</li>
+</ul>
+<h4>Subtask 5 (<var>20</var> points)</h4>
+<p>There are no additional constraints.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>5 3
+1 2 3 3 2
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>2
+1
+1
+</pre>
+<p>By the following procedures, we can shorten the rope so that the final rope of length <var>2</var> contains a cord with color <var>1</var>. The total cost is <var>2</var>.</p>
+<ul>
+<li>Change the color of the second cord from left to <var>1</var>. Shorten the rope so that the point of length <var>1</var> from left on the rope becomes the leftmost point. The colors of cords become <var>1</var>, <var>3</var>, <var>3</var>, <var>2</var>. The thicknesses of cords become <var>2</var>, <var>1</var>, <var>1</var>, <var>1</var>.</li>
+<li>Change the color of the <var>4</var>-th cord from left to <var>1</var>. Shorten the rope so that the point of length <var>2</var> from left on the rope becomes the leftmost point. The colors of cords become <var>3</var>, <var>1</var>. The thicknesses of cords become <var>2</var>, <var>3</var>.</li>
+</ul>
+<p>By the following procedures, we can shorten the rope so that the final rope of length <var>2</var> contains a cord with color <var>2</var>, <var>3</var>. The total cost is <var>1</var>.</p>
+<ul>
+<li>Shorten the rope so that the point of length <var>3</var> from left on the rope becomes the leftmost point. The colors of cords become <var>3</var>, <var>2</var>, <var>1</var>. The thicknesses of cords become <var>2</var>, <var>2</var>, <var>1</var>.</li>
+<li>Change the color of the third cord from left to <var>2</var>. Shorten the rope so that the point of length <var>2</var> from left on the rope becomes the leftmost point. The colors of cords become <var>2</var>, <var>3</var>. The thicknesses of cords become <var>3</var>, <var>2</var>.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>7 3
+1 2 2 1 3 3 3
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>2
+2
+2
+</pre>
+<p>By the following procedures, we can shorten the rope so that the final rope of length <var>2</var> contains a cord with color <var>1</var>. The total cost is <var>2</var>.</p>
+<ul>
+<li>Shorten the rope so that the point of length <var>2</var> from left on the rope becomes the leftmost point.</li>
+<li>Change the color of the leftmost cord to <var>1</var>. Shorten the rope so that the point of length <var>1</var> from left on the rope becomes the leftmost point. Note that the cost to change the color is <var>2</var> because the thickness of the cord is <var>2</var>.</li>
+<li>Shorten the rope so that the point of length <var>3</var> from left on the rope becomes the leftmost point.</li>
+<li>Shorten the rope so that the point of length <var>1</var> from left on the rope becomes the leftmost point.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>10 3
+2 2 1 1 3 3 2 1 1 2
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>3
+3
+4
+</pre>
+<p>Before shortening the rope, we may change the colors of several cords.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 <p>赤ちゃんの JOI くんは縄で遊んでいる．縄の長さは <var>N</var> であり，左右にまっすぐ伸びている．縄は太さ <var>1</var>，長さ <var>1</var> の紐 (ひも) が <var>N</var> 個つながってできている．縄には <var>M</var> 種類の色が使われており，左から <var>i</var> 番目の紐の色は <var>C_i</var> (<var>1 \leqq C_i \leqq M</var>) である．</p>

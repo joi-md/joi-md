@@ -1,4 +1,204 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>In 30XX, due to the constant efforts of scientists and engineers, interaction among different planets becomes very active. Bitaro is a beaver who is working as an ambassador of an exchange program. His task is to introduce foods from the Earth to the habitants in different planets. He will leave for the JOI Planet at 1:00 in the afternoon.</p>
+<p>Now, Bitaro is planning to introduce castella to the habitants in the JOI Planet. The castella was already cut into several pieces. Castella is a baked sponge cake made of flour, egg, sugar, and starch syrup.</p>
+<p>The shape of the castella is a horizontally long rectangular box. It was cut into <var>N</var> pieces. The length of the <var>i</var>-th piece (<var>1 \le i \le N</var>) from the left is an integer <var>A_i</var>.</p>
+<p>A couple of minutes ago, it turned out that the habitants in the JOI Planet do not like even integers. To cope with this problem, you will perform the following sequential operations until pieces of even length disappear.</p>
+<ol>
+<li>Among the pieces of even length, you choose the rightmost one.</li>
+<li>You cut the chosen piece into two pieces of equal length. Namely, if the length of the chosen piece is <var>k</var>, you cut it into two pieces of length <var>\dfrac{k}{2}</var>. You do not move the position of the pieces.</li>
+</ol>
+<p>To confirm whether the operations are performed correctly, Bitaro will ask you <var>Q</var> questions. The <var>j</var>-th question (<var>1 \le j \le Q</var>) is as follows.</p>
+<ul>
+<li>After all the operations are performed, what is the length of the <var>X_j</var>-th piece from the left?</li>
+</ul>
+<p>Given information of the castella and the questions, write a program which answer the questions.</p>
+<p><img alt="" src="https://img.atcoder.jp/joi2022ho/t1-1.png" /></p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input. Given values are all integers.</p>
+<pre><var>N</var>
+<var>A_{1}</var>
+<var>A_{2}</var>
+<var>\vdots</var>
+<var>A_{N}</var>
+<var>Q</var>
+<var>X_{1}</var>
+<var>X_{2}</var>
+<var>\vdots</var>
+<var>X_{Q}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write <var>Q</var> lines to the standard output. The <var>j</var>-th line (<var>1 \le j \le Q</var>) should contain the answer to the <var>j</var>-th question.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>1 \le N \le 200\,000</var>.</li>
+<li><var>1 \le A_i \le 1\,000\,000\,000</var> (<var>1 \le i \le N</var>).</li>
+<li><var>1 \le Q \le 200\,000</var>.</li>
+<li><var>1 \le X_j \le 1\,000\,000\,000\,000\,000 (= 10^{15})</var> (<var>1 \le j \le Q</var>).</li>
+<li><var>X_j \le X_{j+1}</var> (<var>1 \le j \le Q - 1</var>).</li>
+<li>After all the operations are performed, the castella is cut into at least <var>X_Q</var> pieces.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>25</var> points) <var>A_i \le 8</var> (<var>1 \le i \le N</var>).</li>
+<li>(<var>35</var> points) <var>N \le 1\,000</var>, <var>Q \le 1\,000</var>.</li>
+<li>(<var>40</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>4
+14
+9
+8
+12
+6
+2
+3
+5
+7
+11
+13
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>7
+9
+1
+1
+1
+3
+</pre>
+<p>In the beginning, the lengths of the pieces of the castella are <var>14</var>, <var>9</var>, <var>8</var>, <var>12</var> from the left.</p>
+<p>After all the operations are performed, the castella is cut into <var>15</var> pieces. The lengths of the pieces are <var>7</var>, <var>7</var>, <var>9</var>, <var>1</var>, <var>1</var>, <var>1</var>, <var>1</var>, <var>1</var>, <var>1</var>, <var>1</var>, <var>1</var>, <var>3</var>, <var>3</var>, <var>3</var>, <var>3</var> from the left.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>13
+1
+4
+1
+4
+2
+1
+3
+5
+6
+2
+3
+7
+3
+8
+2
+10
+11
+13
+15
+17
+18
+20
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>1
+1
+1
+1
+5
+3
+1
+3
+</pre>
+<p>This sample input satisfies the constraints of all the subtasks.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>16
+536870912
+402653184
+536870912
+536870912
+134217728
+536870912
+671088640
+536870912
+536870912
+536870912
+939524096
+805306368
+536870912
+956301312
+536870912
+536870912
+5
+2500000000
+3355443201
+4294967296
+5111111111
+6190792704
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>5
+1
+7
+57
+1
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>2, 3</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

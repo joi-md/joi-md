@@ -1,4 +1,128 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>There are <var>N</var> cat towers, numbered from <var>1</var> to <var>N</var>. The height of Tower <var>i</var> (<var>1 \le i \le N</var>) is <var>P_i</var>. The heights of the towers are distinct integers between <var>1</var> and <var>N</var>, inclusive. There are <var>N - 1</var> adjacent pairs of towers. For each <var>j</var> (<var>1 \le j \le N - 1</var>), Tower <var>A_j</var> and Tower <var>B_j</var> are adjacent to each other. In the beginning, it is possible to travel from a tower to any other tower by repeating moves from towers to adjacent towers.</p>
+<p>In the beginning, a cat stays in a tower of height <var>N</var>.</p>
+<p>Then we perform <strong>cat exercises</strong>. In cat exercises, we repeatedly choose a tower and put an obstacle on it. However, we cannot put an obstacle on a tower where we already put an obstacle on it. During the process, the following will happen.</p>
+<ul>
+<li>If the cat does not stay in the chosen tower, nothing will happen.</li>
+<li>If the cat stays in the chosen tower and there is an obstacle on every tower which is adjacent to the chosen tower, the cat exercises will finish.</li>
+<li>Otherwise, among the towers where the cat can arrive by repeating moves from towers to adjacent towers without obstacles, the cat will move to the highest tower except for the current tower by repeating moves from towers to adjacent towers. In this process, the cat takes the route where the number of moves from towers to adjacent towers becomes minimum.</li>
+</ul>
+<p>Given information of the heights of the towers and pairs of adjacent towers, write a program which calculates the maximum possible sum of the number of moves of the cat from towers to adjacent towers if we put obstacles suitably.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<pre><var>N</var>
+<var>P_{1}</var> <var>P_{2}</var> <var>\cdots</var> <var>P_{N}</var>
+<var>A_{1}</var> <var>B_{1}</var>
+<var>A_{2}</var> <var>B_{2}</var>
+<var>\vdots</var>
+<var>A_{N-1}</var> <var>B_{N-1}</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output should contain the maximum possible sum of the number of moves of the cat from towers to adjacent towers.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>2 \le N \le 200\,000</var>.</li>
+<li><var>1 \le P_i \le N</var> (<var>1 \le i \le N</var>).</li>
+<li><var>P_i \ne P_j</var> (<var>1 \le i &lt; j \le N</var>).</li>
+<li><var>1 \le A_j &lt; B_j \le N</var> (<var>1 \le j \le N - 1</var>).</li>
+<li>In the beginning, it is possible to travel from a tower to any other tower by repeating moves from towers to adjacent towers.</li>
+<li>Given values are all integers.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>7</var> points) <var>A_i = i</var>, <var>B_i = i + 1</var> (<var>1 \le i \le N - 1</var>), <var>N \le 16</var>.</li>
+<li>(<var>7</var> points) <var>A_i = i</var>, <var>B_i = i + 1</var> (<var>1 \le i \le N - 1</var>), <var>N \le 300</var>.</li>
+<li>(<var>7</var> points) <var>A_i = i</var>, <var>B_i = i + 1</var> (<var>1 \le i \le N - 1</var>), <var>N \le 5\,000</var>.</li>
+<li>(<var>10</var> points) <var>N \le 5\,000</var>.</li>
+<li>(<var>20</var> points) <var>A_i = i</var>, <var>B_i = i + 1</var> (<var>1 \le i \le N - 1</var>).</li>
+<li>(<var>23</var> points) <var>A_i = \left\lfloor \frac{i + 1}{2} \right\rfloor</var>, <var>B_i = i + 1</var> (<var>1 \le i \le N - 1</var>). Here <var>\lfloor x \rfloor</var> is the largest integer which is smaller than or equal to <var>x</var>.</li>
+<li>(<var>26</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>4
+3 4 1 2
+1 2
+2 3
+3 4
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>3
+</pre>
+<p>If we perform the cat exercises in the following way, the cat moves <var>3</var> times in total.</p>
+<ul>
+<li>We put an obstacle on Tower <var>1</var>. The cat does not move.</li>
+<li>We put an obstacle on Tower <var>2</var>. The cat moves from Tower <var>2</var> to Tower <var>3</var>. Then, the cat moves from Tower <var>3</var> to Tower <var>4</var>.</li>
+<li>We put an obstacle on Tower <var>4</var>. The cat moves from Tower <var>4</var> to Tower <var>3</var>.</li>
+<li>We put an obstacle on Tower <var>3</var>. Then the cat exercises finish.</li>
+</ul>
+<p>Since there is no way to perform cat exercises where the cat moves more than or equal to <var>4</var> times from towers to adjacent towers, output <var>3</var>.</p>
+<p>This sample input satisfies the constraints of Subtasks <var>1, 2, 3, 4, 5, 7</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>7
+3 2 7 1 5 4 6
+1 2
+1 3
+2 4
+2 5
+3 6
+3 7
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>7
+</pre>
+<p>This sample input satisfies the constraints of Subtasks <var>4, 6, 7</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

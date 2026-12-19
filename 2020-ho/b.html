@@ -1,4 +1,126 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>Bitaro received a string <var>S</var> of length <var>N</var> for his birthday present. String <var>S</var> consists of three kinds of characters, <code>J</code>, <code>O</code> and <code>I</code>.</p>
+<p>For each positive integer <var>K</var>, we will call the string which consists of <var>K</var> <code>J</code>’s, <var>K</var> <code>O</code>’s, and <var>K</var> <code>I</code>’s in this order JOI-string of level <var>K</var>. For example, <code>JJOOII</code> is a JOI-string of level <var>2</var>.</p>
+<p>Bitaro likes a JOI-string of level <var>K</var>, so he is going to make a JOI-string of level <var>K</var> from string <var>S</var> by using the following three operations any number of times in arbitrary order:</p>
+<ul>
+<li><strong>Operation 1</strong> Bitaro deletes the first character of <var>S</var>.</li>
+<li><strong>Operation 2</strong> Bitaro deletes the last character of <var>S</var>.</li>
+<li><strong>Operation 3</strong> Bitaro deletes a character of <var>S</var> which is neither the first nor the last.</li>
+</ul>
+<p>Because using Operation 3 is time-consuming, Bitaro wants to make a JOI-string of level <var>K</var> with as small number of Operation 3 as possible.</p>
+<p>Write a program which, given a string <var>S</var> of length <var>N</var> and a positive integer <var>K</var>, prints the smallest number of Operation 3 required to make a JOI-string of level <var>K</var> from <var>S</var>. If it is impossible to make a JOI-string of level <var>K</var> with the operations, print <var>-1</var> instead.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input. <var>N</var> and <var>K</var> are integers. <var>S</var> is a string.</p>
+<pre><var>N</var> <var>K</var>
+<var>S</var>
+</pre>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>Write one line to the standard output. The output should contain the smallest number of Operation 3 required to make a JOI-string of level <var>K</var> from <var>S</var>. If it is impossible to make a JOI-string of level <var>K</var>, print <var>-1</var> instead.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<ul>
+<li><var>3 \le N \le 200\,000</var>.</li>
+<li><var>1 \le K \le \frac{N}{3}</var>.</li>
+<li><var>S</var> is a string of length <var>N</var> which consists of <code>J</code>, <code>O</code> and <code>I</code>.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<ol>
+<li>(<var>1</var> point) <var>N \le 21</var>.</li>
+<li>(<var>12</var> points) <var>N \le 3\,000</var>.</li>
+<li>(<var>87</var> points) No additional constraints.</li>
+</ol>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>10 2
+OJIJOIOIIJ
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>2
+</pre>
+<p>You can make a JOI-string of level <var>K</var> from string <var>S</var> by the following operations:</p>
+<ol>
+<li>You use Operation 1 and <var>S</var> becomes <code>JIJOIOIIJ</code>.</li>
+<li>You use Operation 2 and <var>S</var> becomes <code>JIJOIOII</code>.</li>
+<li>You use Operation 3 to remove the second character and <var>S</var> becomes <code>JJOIOII</code>.</li>
+<li>You use Operation 3 to remove the fourth character and <var>S</var> becomes <code>JJOOII</code>.</li>
+</ol>
+<p>It is impossible to make a JOI-string of level <var>K</var> with using Operation 3 less than twice, so you should print <var>2</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>9 3
+JJJOOOIII
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>0
+</pre>
+<p>You need not use an operation.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>9 1
+IIIOOOJJJ
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>-1
+</pre>
+<p>In this sample, it is impossible to make a JOI-string of level <var>1</var> from string <var>S</var>.</p></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 

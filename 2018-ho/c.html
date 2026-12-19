@@ -1,4 +1,154 @@
 <span class="lang">
+<span class="lang-en">
+<p>Score : <var>100</var> points</p>
+
+<div class="part">
+<section>
+<h3>Problem Statement</h3>
+<p>You are a professional confectioner making dangos, Japanese sweet dumplings. Now, you are about to skewer the dumplings.</p>
+<p>The dumplings are placed on a grid of cells with <var>N</var> rows and <var>M</var> columns. Each cell contains one dumpling. The color of each dumpling is either red (<code>R</code>), green (<code>G</code>), or white (<code>W</code>).</p>
+<p>You will choose three consecutive dumplings from the cells, and skewer them to a stick. The direction of the chosen three consecutive dumplings must be from left to right, or from top to bottom.</p>
+<p>Now, you want to make sticks of dumplings whose colors are red, green, white, in this order. You want to make as many sticks of dumplings as possible. The order of dumplings skewered to a stick must be the same as the order of dumplings chosen from the cells. You are not allowed to skewer more than one sticks to one dumpling.</p>
+<p>How many sticks of dumplings can you make?</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Task</h3>
+<p>Given the colors of dumplings placed on the cells, write a program which calculates the maximum number of sticks of dumplings you can make. The colors must be red, green, white, in this order.</p>
+</section>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Input</h3>
+<p>Read the following data from the standard input.</p>
+<ul>
+<li>The first line of input contains two space separated integers <var>N</var> and <var>M</var>.</li>
+<li>The <var>i</var>-th line (<var>1 \le i \le N</var>) of the following <var>N</var> lines contains a string of size <var>M</var> consisting of <code>R</code>, <code>G</code>, or <code>W</code>. The <var>j</var>-th character (<var>1 \le j \le M</var>) of this string is the color of the dumpling in the <var>i</var>-th row from the top, and the <var>j</var>-th column from the left.</li>
+</ul>
+</section>
+</div>
+</div>
+
+<div class="io-style">
+<div class="part">
+<section>
+<h3>Output</h3>
+<p>White one line to the standard output. The output should contain the maximum number of sticks of dumplings.</p>
+</section>
+</div>
+</div>
+
+<div class="part">
+<section>
+<h3>Constraints</h3>
+<p>All input data satisfy the following conditions.</p>
+<ul>
+<li><var>1 \le N \le 3\,000</var>.</li>
+<li><var>1 \le M \le 3\,000</var>.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Subtasks</h3>
+<h4>Subtask 1 (<var>13</var> points)</h4>
+<p>The following conditions are satisfied.</p>
+<ul>
+<li><var>N \le 4</var>.</li>
+<li><var>M \le 4</var>.</li>
+</ul>
+<h4>Subtask 2 (<var>20</var> points)</h4>
+<p>The following conditions are satisfied.</p>
+<ul>
+<li><var>N \le 10</var>.</li>
+<li><var>M \le 10</var>.</li>
+</ul>
+<h4>Subtask 3 (<var>67</var> points)</h4>
+<ul>
+<li>There are no additional constraints.</li>
+</ul>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 1</h3>
+<pre>3 4
+RGWR
+GRGG
+RGWW
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 1</h3>
+<pre>3
+</pre>
+<p>By the following way, you can make <var>3</var> sticks of dumplings.</p>
+<ul>
+<li>You choose three consecutive dumplings from the first row from top, and the first column from left. The direction is from left to right. Then, you skewer them to a stick in this order.</li>
+<li>You choose three consecutive dumplings from the first row from top, and the <var>4</var>-th column from left. The direction is from top to bottom. Then, you skewer them to a stick in this order.</li>
+<li>You choose three consecutive dumplings from the third row from top, and the first column from left. The direction is from left to right. Then, you skewer them to a stick in this order.</li>
+</ul>
+<p>Since you cannot make <var>4</var> sticks, output <var>3</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 2</h3>
+<pre>4 4
+RGWR
+GRRG
+WGGW
+WWWR
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 2</h3>
+<pre>4
+</pre>
+<p>By the following way, you can make <var>4</var> sticks of dumplings.</p>
+<ul>
+<li>You choose three consecutive dumplings from the first row from top, and the first column from left. The direction is from left to right. Then, you skewer them to a stick in this order.</li>
+<li>You choose three consecutive dumplings from the first row from top, and the <var>4</var>-th column from left. The direction is from top to bottom. Then, you skewer them to a stick in this order.</li>
+<li>You choose three consecutive dumplings from the second row from top, and the second column from left. The direction is from top to bottom. Then, you skewer them to a stick in this order.</li>
+<li>You choose three consecutive dumplings from the second row from top, and the third column from left. The direction is from top to bottom. Then, you skewer them to a stick in this order.</li>
+</ul>
+<p>Since you cannot make <var>5</var> sticks, output <var>4</var>.</p>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Input 3</h3>
+<pre>5 5
+RGRGW
+GRRGW
+WGGWR
+RWRGW
+RGWGW
+</pre>
+</section>
+</div>
+
+<div class="part">
+<section>
+<h3>Sample Output 3</h3>
+<pre>6
+</pre></section>
+</div>
+</span>
 <span class="lang-ja">
 <p>配点： <var>100</var> 点</p>
 
