@@ -4,7 +4,7 @@ Score: $100$ points
 
 <p style="text-align:center;"><img src="https://img.atcoder.jp/joisc2018/bitaro-en-p1-1.png" alt="Figure" style="width:249.6px;max-width:80%;height:auto;"></p>
 
-There are $N$ towns of beavers numbered from 1 to $N$ in the descending order of their heights. No two towns have the same height. There are $M$ canals connecting two different towns unidirectionally. The $i$-th canal ($1 \le i \le M$) flows from town $S_{i}$ to town $E_{i}$. These canals flow from high towns to low towns. You cannot move against flow of the canals.
+There are $N$ towns of beavers numbered from $1$ to $N$ in the descending order of their heights. No two towns have the same height. There are $M$ canals connecting two different towns unidirectionally. The $i$-th canal ($1 \le i \le M$) flows from town $S_{i}$ to town $E_{i}$. These canals flow from high towns to low towns. You cannot move against flow of the canals.
 
 Bitaro, a beaver, has N friends, one of whom lives in each of $N$ towns.
 
@@ -46,7 +46,7 @@ All input data satisfy the following conditions.
 
 ### Subtasks
 
-There are 3 subtasks. The score and additional constraints of each subtask are as follows:
+There are $3$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$7$ points]
 
@@ -87,11 +87,11 @@ There are no additional constraints.
 0
 ~~~
 
-Among the friends attending the first party (the friends living in town 2, 3 or 4), the friends living in town 2 or 3 go to town 4, where the party is held, via the largest number of canals. This number is 1, so output 1.
+Among the friends attending the first party (the friends living in town $2, 3$ or $4$), the friends living in town $2$ or $3$ go to town $4$, where the party is held, via the largest number of canals. This number is $1$, so output $1$.
 
-Among the friends attending the second party (the friends living in town 1, 4, or 5), the friend living in town 1 goes to town 5, where the party is held, via the largest number of canals. This number is 3, so output 3.
+Among the friends attending the second party (the friends living in town $1, 4$, or $5$), the friend living in town $1$ goes to town $5$, where the party is held, via the largest number of canals. This number is $3$, so output $3$.
 
-The friend living in town 2 is the only one who attends the third party. He uses no canals, so output 0.
+The friend living in town $2$ is the only one who attends the third party. He uses no canals, so output $0$.
 
 ### Sample Input 2
 

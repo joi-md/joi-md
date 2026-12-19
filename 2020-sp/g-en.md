@@ -11,7 +11,7 @@ We say a rectangular region in the picture shows a constellation if the followin
 - There is no white pixel in the rectangular region.
 - There are two or more yellow pixels in the rectangular region.
 
-JOI-kun is tired with watching constellations. By painting some yellow pixels into black, he wants to make a picture such that no rectangular region shows a constellation. However, the picture becomes unnatural if he paints many yellow pixels. More precisely, if he paints the $j$-th yellow pixel ($1 \le j \le M$) into black, then the unnatural level of the picture is increased by $C_{j}$. Initially the picture has unnatural level 0.
+JOI-kun is tired with watching constellations. By painting some yellow pixels into black, he wants to make a picture such that no rectangular region shows a constellation. However, the picture becomes unnatural if he paints many yellow pixels. More precisely, if he paints the $j$-th yellow pixel ($1 \le j \le M$) into black, then the unnatural level of the picture is increased by $C_{j}$. Initially the picture has unnatural level $0$.
 
 Write a program which, given the information of the picture and the integer for each yellow pixel which describes how much the unnatural level is increased if the pixel is painted into black, calculates the minimum unnatural level of the picture after painting some yellow pixels such that no rectangular region shows a constellation.
 
@@ -68,7 +68,7 @@ Write one line to the standard output. Output the minimum unnatural level of the
 2
 ~~~
 
-In this sample input, the rectangular region whose left-top vertex is the pixel $(1, 5)$ and right-bottom vertex is the pixel $(2, 4)$ shows a constellation. If JOI-kun paints the third yellow pixel into black, then the unnatural level of the picture is increased by 2 and no rectangular region in the picture shows a constellation. Since this is the minimum value, output 2.
+In this sample input, the rectangular region whose left-top vertex is the pixel $(1, 5)$ and right-bottom vertex is the pixel $(2, 4)$ shows a constellation. If JOI-kun paints the third yellow pixel into black, then the unnatural level of the picture is increased by $2$ and no rectangular region in the picture shows a constellation. Since this is the minimum value, output $2$.
 
 Figure 1 is the picture of this sample input.
 

@@ -4,7 +4,7 @@ Score: $100$ points
 
 Bitaro is a professional reporter and writes reports on competitive programming contests. Several days later, an international competitive programming contest will be held. Bitaro is planning to write reports on it.
 
-There will be $N$ contestants, numbered from 1 to $N$. Each contestant has an integer called the rating, which measures their strength in competitive programming. A rating is an integer between $1$ and $1\,000\,000\,000$, inclusive.
+There will be $N$ contestants, numbered from $1$ to $N$. Each contestant has an integer called the rating, which measures their strength in competitive programming. A rating is an integer between $1$ and $1\,000\,000\,000$, inclusive.
 
 Bitaro conducted interviews with the contestants. He obtained the following information.
 
@@ -70,13 +70,13 @@ Write one line to the standard output. Output the minimum total cost.
 
 If Bitaro changes the ratings of the contestants in the list in the following way, it will not contradict the information obtained by the interviews.
 
-- Change the rating of the contestant 1 from 6 to 1. The cost is 5.
-- Change the rating of the contestant 3 from 8 to 4. The cost is 4.
-- Change the rating of the contestant 5 from 2 to 1 000 000 000. The cost is 5.
+- Change the rating of the contestant $1$ from $6$ to $1$. The cost is $5$.
+- Change the rating of the contestant $3$ from $8$ to $4$. The cost is $4$.
+- Change the rating of the contestant $5$ from $2$ to $1\,000\,000\,000$. The cost is $5$.
 
-Then the total cost is $5 + 4 + 5 = 14$. Since it is the minimum possible value, output 14.
+Then the total cost is $5 + 4 + 5 = 14$. Since it is the minimum possible value, output $14$.
 
-This sample input satisfies the constraints of Subtasks 1, 2, 3.
+This sample input satisfies the constraints of Subtasks $1, 2, 3$.
 
 ### Sample Input 2
 
@@ -95,7 +95,7 @@ This sample input satisfies the constraints of Subtasks 1, 2, 3.
 0
 ~~~
 
-In this sample input, the ratings of the contestants in the list do not contradict the information obtained by the interviews. Thus, the minimum total cost is 0. Hence, output 0.
+In this sample input, the ratings of the contestants in the list do not contradict the information obtained by the interviews. Thus, the minimum total cost is $0$. Hence, output $0$.
 
 ### Sample Input 3
 
@@ -129,7 +129,7 @@ In this sample input, the ratings of the contestants in the list do not contradi
 2711043927
 ~~~
 
-This sample input satisfies the constraints of Subtasks 1, 2, 3.
+This sample input satisfies the constraints of Subtasks $1, 2, 3$.
 
 ### Sample Input 4
 

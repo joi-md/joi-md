@@ -4,7 +4,7 @@ Score: $100$ points
 
 JOI-kun and his friends will play with sparklers. In total, there are $N$ people including JOI-kun and his friends. If one sets fire to a sparkler, it keeps the fire for exactly $T$ seconds.
 
-In the beginning, JOI-kun and his friends are standing separately along a straight street running from east to west. JOI-kun and his friends are numbered from 1 to $N$. For each $i, j$ with $i < j$, the $i$-th person is standing in the west of the $j$-th person, or the $i$-th person and the $j$-th person are standing in the same place. The distance from the $i$-th person to the westernmost person (i.e. the first person) is $X_{i}$ meters. JOI-kun is the $K$-th person.
+In the beginning, JOI-kun and his friends are standing separately along a straight street running from east to west. JOI-kun and his friends are numbered from $1$ to $N$. For each $i, j$ with $i < j$, the $i$-th person is standing in the west of the $j$-th person, or the $i$-th person and the $j$-th person are standing in the same place. The distance from the $i$-th person to the westernmost person (i.e. the first person) is $X_{i}$ meters. JOI-kun is the $K$-th person.
 
 When they start to play with sparklers, they notice that the lighter does not have enough fuel. They can set fire to one sparkler only.
 
@@ -49,7 +49,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-There are 3 subtasks. The score and additional constraints of each subtask are as follows:
+There are $3$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$30$ points]
 
@@ -80,13 +80,13 @@ There are no additional constraints.
 2
 ~~~
 
-In this sample input, the speed limit can be 2 meters per second.
+In this sample input, the speed limit can be $2$ meters per second.
 
-The first person moves to the east, the second person moves to the west, and the third person moves to the west; their speed is 2 meters per second. After 50 seconds, the second person gives fire to the first person.
+The first person moves to the east, the second person moves to the west, and the third person moves to the west; their speed is $2$ meters per second. After $50$ seconds, the second person gives fire to the first person.
 
-Then, the first person moves to the east, and the third person moves to the west; their speed is $2$ meters per second. After 25 seconds, the first person gives fire to the third person.
+Then, the first person moves to the east, and the third person moves to the west; their speed is $2$ meters per second. After $25$ seconds, the first person gives fire to the third person.
 
-If the speed limit is 1 meter per second, they can not spread fire to all sparklers.
+If the speed limit is $1$ meter per second, they can not spread fire to all sparklers.
 
 ### Sample Input 2
 
@@ -103,19 +103,19 @@ If the speed limit is 1 meter per second, they can not spread fire to all sparkl
 8
 ~~~
 
-In this sample input, the speed limit can be 8 meters per second.
+In this sample input, the speed limit can be $8$ meters per second.
 
-The first person moves to the east, the second person moves to the east, and the third person moves to the west; their speed is 8 meters per second.
+The first person moves to the east, the second person moves to the east, and the third person moves to the west; their speed is $8$ meters per second.
 
-After 3 seconds, the second person stops moving. The first and third people keep moving.
+After $3$ seconds, the second person stops moving. The first and third people keep moving.
 
 After $6.5$ more seconds, the second and third people come to the same place. But they do not spread fire. The second and third people stop moving. The first person keeps moving.
 
-After $0.5$ more second, the second person gives fire to the third person. The first person keeps moving. The third person moves to the west; his speed is 8 meters per second.
+After $0.5$ more second, the second person gives fire to the third person. The first person keeps moving. The third person moves to the west; his speed is $8$ meters per second.
 
-After 9 more seconds, the first and third people come to the same place. The third person gives fire to the first person.
+After $9$ more seconds, the first and third people come to the same place. The third person gives fire to the first person.
 
-If the speed limit is 7 meters per second, they can not spread fire to all sparklers.
+If the speed limit is $7$ meters per second, they can not spread fire to all sparklers.
 
 ### Sample Input 3
 

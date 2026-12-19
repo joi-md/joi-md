@@ -116,7 +116,7 @@ Then, at the 4th performance, you cannot select a model whose necktie length is 
 
 Hence, the minimum number of models $k$ required to prevent the showcase event from failing is $2$, and the output should be $2$.
 
-This sample input satisfies the constraints of Subtasks $1,3,4,5,6,$ and $7$.
+This sample input satisfies the constraints of Subtasks $1, 3, 4, 5, 6, 7$.
 
 ---
 
@@ -176,6 +176,6 @@ This sample input satisfies the constraints of all the subtasks.
 3
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1,4,5,6,$ and $7$.
+This sample input satisfies the constraints of Subtasks $1, 4, 5, 6, 7$.
 
 

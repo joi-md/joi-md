@@ -103,7 +103,7 @@ This sample input satisfies the constraints of all subtasks.
 8
 ~~~
 
-This sample input satisfies the constraints of subtasks $2,3,4$ and $5$.
+This sample input satisfies the constraints of subtasks $2, 3, 4, 5$.
 
 ---
 
@@ -122,4 +122,4 @@ This sample input satisfies the constraints of subtasks $2,3,4$ and $5$.
 3
 ~~~
 
-This sample input satisfies the constraints of subtasks $2,3$ and $5$.
+This sample input satisfies the constraints of subtasks $2, 3, 5$.

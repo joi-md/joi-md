@@ -96,29 +96,29 @@ Write $Q$ lines to the standard output. The $j$-th line ($1 \le j \le Q$) of the
 12
 ~~~
 
-In the first plan, Rie starts a tour from the place on JOI Way at a distance of 3 from the west end, and finishes the tour from the place on JOI Way at a distance of $2$ from the west end. For example, if she travels in the following way, the total travel distance becomes 7.
+In the first plan, Rie starts a tour from the place on JOI Way at a distance of $3$ from the west end, and finishes the tour from the place on JOI Way at a distance of $2$ from the west end. For example, if she travels in the following way, the total travel distance becomes $7$.
 
-1. She starts a tour from the place on JOI Way at a distance of 3 from the west end.
-2. She moves to the west for a distance of 2. She arrives at the place on JOI Way at a distance of 1 from the west end. She visits a painting of ‘`J`’.
-3. She moves to the east for a distance of 1. She arrives at the place on JOI Way at a distance of 2 from the west end. She visits a painting of ‘`O`’.
-4. She moves to the east for a distance of 2. She arrives at the place on JOI Way at a distance of 4 from the west end. She visits a painting of ‘`I`’.
-5. She moves to the west for a distance of 1. She arrives at the place on JOI Way at a distance of 3 from the west end. She visits a painting of ‘`G`’.
-6. She moves to the west for a distance of 1. She arrives at the place on JOI Way at a distance of 2 from the west end, and finishes the tour.
+1. She starts a tour from the place on JOI Way at a distance of $3$ from the west end.
+2. She moves to the west for a distance of $2$. She arrives at the place on JOI Way at a distance of $1$ from the west end. She visits a painting of ‘`J`’.
+3. She moves to the east for a distance of $1$. She arrives at the place on JOI Way at a distance of $2$ from the west end. She visits a painting of ‘`O`’.
+4. She moves to the east for a distance of $2$. She arrives at the place on JOI Way at a distance of $4$ from the west end. She visits a painting of ‘`I`’.
+5. She moves to the west for a distance of $1$. She arrives at the place on JOI Way at a distance of $3$ from the west end. She visits a painting of ‘`G`’.
+6. She moves to the west for a distance of $1$. She arrives at the place on JOI Way at a distance of $2$ from the west end, and finishes the tour.
 
-Since 7 is the minimum possible value of the total travel distance, output 7 in the first line.
+Since $7$ is the minimum possible value of the total travel distance, output $7$ in the first line.
 
-In the second plan, she starts a tour from the place on JOI Way at a distance of $7$ from the west end, and finishes the tour from the place on JOI Way at a distance of 5 from the west end. For example, if she travels in the following way, the total travel distance becomes 12.
+In the second plan, she starts a tour from the place on JOI Way at a distance of $7$ from the west end, and finishes the tour from the place on JOI Way at a distance of $5$ from the west end. For example, if she travels in the following way, the total travel distance becomes $12$.
 
-1. She starts a tour from the place on JOI Way at a distance of 7 from the west end.
-2. She moves to the east for a distance of 3. She arrives at the place on JOI Way at a distance of 10 from the west end. She visits a painting of ‘`J`’.
-3. She moves to the west for a distance of 5. She arrives at the place on JOI Way at a distance of 5 from the west end. She visits a painting of ‘`O`’.
-4. She moves to the west for a distance of 1. She arrives at the place on JOI Way at a distance of 4 from the west end. She visits a painting of ‘`I`’.
-5. She moves to the west for a distance of 1. She arrives at the place on JOI Way at a distance of 3 from the west end. She visits a painting of ‘`G`’.
-6. She moves to the east for a distance of 2. She arrives at the place on JOI Way at a distance of 5 from the west end, and finishes the tour.
+1. She starts a tour from the place on JOI Way at a distance of $7$ from the west end.
+2. She moves to the east for a distance of $3$. She arrives at the place on JOI Way at a distance of $10$ from the west end. She visits a painting of ‘`J`’.
+3. She moves to the west for a distance of $5$. She arrives at the place on JOI Way at a distance of $5$ from the west end. She visits a painting of ‘`O`’.
+4. She moves to the west for a distance of $1$. She arrives at the place on JOI Way at a distance of $4$ from the west end. She visits a painting of ‘`I`’.
+5. She moves to the west for a distance of $1$. She arrives at the place on JOI Way at a distance of $3$ from the west end. She visits a painting of ‘`G`’.
+6. She moves to the east for a distance of $2$. She arrives at the place on JOI Way at a distance of $5$ from the west end, and finishes the tour.
 
-Since 12 is the minimum possible value of the total travel distance, output 12 in the second line.
+Since $12$ is the minimum possible value of the total travel distance, output $12$ in the second line.
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, $3$, $4$, $8$.
+This sample input satisfies the constraints of Subtasks $1, 2, 3, 4, 8$.
 
 ### Sample Input 2
 
@@ -188,7 +188,7 @@ This sample input satisfies the constraints of all the subtasks.
 30
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, $3$, $4$, $6$, $7$, $8$.
+This sample input satisfies the constraints of Subtasks $1, 2, 3, 4, 6, 7, 8$.
 
 ### Sample Input 4
 
@@ -224,7 +224,7 @@ This sample input satisfies the constraints of Subtasks $1$, $2$, $3$, $4$, $6$,
 12
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, $3$, $4$, $7$, $8$.
+This sample input satisfies the constraints of Subtasks $1, 2, 3, 4, 7, 8$.
 
 ### Sample Input 5
 
@@ -270,4 +270,4 @@ This sample input satisfies the constraints of Subtasks $1$, $2$, $3$, $4$, $7$,
 1205618838253516
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, $3$, $4$, $8$.
+This sample input satisfies the constraints of Subtasks $1, 2, 3, 4, 8$.

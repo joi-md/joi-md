@@ -2,7 +2,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-There are $N$ lamps in a row at a long hallway. The lamps are numbered from 1 to $N$. Each lamps has a state of either off or on. There is a special mechanism to change the states of the lamps. In an operation, we can do one of the followings:
+There are $N$ lamps in a row at a long hallway. The lamps are numbered from $1$ to $N$. Each lamps has a state of either off or on. There is a special mechanism to change the states of the lamps. In an operation, we can do one of the followings:
 
 - Choose integers $p$ and $q$ with $1 \le p \le q \le N$, and make the lamps $p, p + 1, \ldots, q$ off.
 - Choose integers $p$ and $q$ with $1 \le p \le q \le N$, and make the lamps $p, p + 1, \ldots, q$ on.
@@ -55,14 +55,14 @@ Write one line to the standard output. The output should contain the minimum num
 4
 ~~~
 
-In this sample input, we can achieve the target states in 4 operations, for example as follows:
+In this sample input, we can achieve the target states in $4$ operations, for example as follows:
 
-1. Toggle the states of the lamps 1, 2, 3 and 4. The states of the lamps become `00101100`.
-2. Make the lamp 2 on. The states of the lamps become `01101100`.
-3. Toggle the states of the lamps 6, 7 and 8. The states of the lamps become `01101011`.
-4. Make the lamps 6 and 7 off. The states of the lamps become `01101001`.
+1. Toggle the states of the lamps $1, 2, 3$ and $4$. The states of the lamps become `00101100`.
+2. Make the lamp $2$ on. The states of the lamps become `01101100`.
+3. Toggle the states of the lamps $6, 7$ and $8$. The states of the lamps become `01101011`.
+4. Make the lamps $6$ and $7$ off. The states of the lamps become `01101001`.
 
-Since it is impossible to achieve the target states in less than 4 operations, output 4.
+Since it is impossible to achieve the target states in less than $4$ operations, output $4$.
 
 ### Sample Input 2
 

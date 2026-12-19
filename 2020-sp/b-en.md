@@ -73,7 +73,7 @@ If there are more than one way to stick the bamboo skewers satisfying the condit
 7 4
 ~~~
 
-By sticking a bamboo skewer at the cell $(2, 2)$, you can confirm how the hamburg steaks 1 and 2 are cooked, and by sticking a bamboo skewer at the cell $(7, 4)$, you can confirm how the hamburg steaks 3 and 4 are cooked.
+By sticking a bamboo skewer at the cell $(2, 2)$, you can confirm how the hamburg steaks $1$ and $2$ are cooked, and by sticking a bamboo skewer at the cell $(7, 4)$, you can confirm how the hamburg steaks $3$ and $4$ are cooked.
 
 Other than the cells $(2, 2)$ and $(7, 4)$, You can stick bamboo skewers, for example, at the cells $(3, 3)$ and $(6, 4)$.
 

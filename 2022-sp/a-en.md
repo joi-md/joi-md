@@ -2,9 +2,9 @@ Score: $100$ points
 
 ### Problem Statement
 
-In JOI Kingdom, the security of IOI Jail is strictly controlled. There are $N$ rooms in IOI Jail, numbered from 1 to $N$. There are $N - 1$ passages connecting rooms. The passage $i$ ($1 \le i \le N - 1$) connects the room $A_{i}$ and the room $B_{i}$ bidirectionally. It is possible to move from any room to any other room by passing through several passages.
+In JOI Kingdom, the security of IOI Jail is strictly controlled. There are $N$ rooms in IOI Jail, numbered from $1$ to $N$. There are $N - 1$ passages connecting rooms. The passage $i$ ($1 \le i \le N - 1$) connects the room $A_{i}$ and the room $B_{i}$ bidirectionally. It is possible to move from any room to any other room by passing through several passages.
 
-There are $M$ prisoners in IOI Jail. Each prisoner has a “ID number”, which is an integer between 1 and $M$, inclusive. The bedroom of the prisoner $j$ ($1 \le j \le M$) is the room $S_{j}$, and the workroom of the prisoner $j$ is the room $T_{j}$. A prisoner may work in the bedroom of another prisoner. However, no two prisoners share the same bedroom, and no two prisoners share the same workroom.
+There are $M$ prisoners in IOI Jail. Each prisoner has a “ID number”, which is an integer between $1$ and $M$, inclusive. The bedroom of the prisoner $j$ ($1 \le j \le M$) is the room $S_{j}$, and the workroom of the prisoner $j$ is the room $T_{j}$. A prisoner may work in the bedroom of another prisoner. However, no two prisoners share the same bedroom, and no two prisoners share the same workroom.
 
 One morning, the $M$ prisoners have to move from their bed rooms to their work rooms. Mr. APIO is the director of IOI Jail. He will give the following directions to the prisoners to move.
 
@@ -19,7 +19,7 @@ Write a program which, given information of the rooms and the passages in IOI Ja
 A test case consists of $Q$ scenarios, numbered from $1$ to $Q$. The following values are specified for each scenario. For the range of these values, see Constraints.
 
 - The number of rooms $N$ in IOI Jail.
-- Information on the passages in IOI Jail $(A_{1}, B_{1})$, $(A_{2}, B_{2})$, $\cdots$, $(A_{N - 1}, B_{N - 1})$.
+- Information on the passages in IOI Jail $(A_{1}, B_{1}), (A_{2}, B_{2}), \cdots, (A_{N - 1}, B_{N - 1})$.
 - The number of prisoners $M$ in IOI Jail.
 - Information on the bedrooms and the workrooms of the prisoners $(S_{1}, T_{1}), (S_{2}, T_{2}), \cdots, (S_{M}, T_{M})$.
 
@@ -27,8 +27,8 @@ The format of the input data is as follows. Given values are all integers.
 
 ~~~
 $Q$
-(Input for Scenario 1)
-(Input for Scenario 2)
+(Input for Scenario $1$)
+(Input for Scenario $2$)
 $\vdots$
 (Input for Scenario $Q$)
 ~~~
@@ -67,7 +67,7 @@ Write $Q$ lines to the standard output. The $k$-th line ($1 \le k \le Q$) should
 - $T_{1}, T_{2}, \cdots, T_{M}$ are different from each other.
 - $S_{j} \ne T_{j}$ ($1 \le j \le M$).
 - It is possible to move from any room to any other room by passing through several passages.
-- The sum of $N$ for the $Q$ scenarios is less than or equal to 120 000.
+- The sum of $N$ for the $Q$ scenarios is less than or equal to $120\,000$.
 
 ### Subtasks
 
@@ -106,11 +106,11 @@ Yes
 
 For this sample input, if the director gives the following directions, it is possible to move the prisoners so that every prisoner takes a shortest path.
 
-1. Move the prisoner 2 from the room 4 to the room 5.
-2. Move the prisoner 1 from the room 3 to the room 4.
-3. Move the prisoner 2 from the room 5 to the room 6.
-4. Move the prisoner 2 from the room 6 to the room 7.
-5. Move the prisoner 2 from the room 7 to the room 8.
+1. Move the prisoner $2$ from the room $4$ to the room $5$.
+2. Move the prisoner $1$ from the room $3$ to the room $4$.
+3. Move the prisoner $2$ from the room $5$ to the room $6$.
+4. Move the prisoner $2$ from the room $6$ to the room $7$.
+5. Move the prisoner $2$ from the room $7$ to the room $8$.
 
 Therefore, output `Yes`. The structure of the jail for this sample input is as follows.
 
@@ -151,17 +151,17 @@ No
 
 There are $Q = 2$ scenarios. For Scenario 1, if the director gives the following directions, it is possible to move the prisoners so that every prisoner takes a shortest path.
 
-1. Move the prisoner 1 from the room 4 to the room 3.
-2. Move the prisoner 1 from the room 3 to the room 2.
-3. Move the prisoner 2 from the room 5 to the room 4.
-4. Move the prisoner 2 from the room 4 to the room 3.
-5. Move the prisoner 2 from the room 3 to the room 6.
-6. Move the prisoner 1 from the room 2 to the room 1.
-7. Move the prisoner 2 from the room 6 to the room 7.
+1. Move the prisoner $1$ from the room $4$ to the room $3$.
+2. Move the prisoner $1$ from the room $3$ to the room $2$.
+3. Move the prisoner $2$ from the room $5$ to the room $4$.
+4. Move the prisoner $2$ from the room $4$ to the room $3$.
+5. Move the prisoner $2$ from the room $3$ to the room $6$.
+6. Move the prisoner $1$ from the room $2$ to the room $1$.
+7. Move the prisoner $2$ from the room $6$ to the room $7$.
 
 However, for Scenario 2, it is not possible to move the prisoners so that every prisoner takes a shortest path. Therefore, the first line of output should be `Yes`, and the second line of output should be `No`.
 
-This sample input satisfies the constraints of Subtasks $3$, $4$, $5$, $6$, $7$.
+This sample input satisfies the constraints of Subtasks $3, 4, 5, 6, 7$.
 
 ### Sample Input 3
 
@@ -207,4 +207,4 @@ No
 Yes
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $3$, $4$, $5$, $6$, $7$.
+This sample input satisfies the constraints of Subtasks $1, 3, 4, 5, 6, 7$.

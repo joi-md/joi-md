@@ -27,18 +27,18 @@ Score: $100$ points
 After several hundred years had passed, JOI city became a ruined city. IOI-chan, an explorer, is now exploring the area where the library was built. According to the results of exploration, the following are known:
 
 - There were $N$ books in the bookshelf of the library in JOI city. The $N$ books were placed in the bookshelf in a line from left to right.
-- The $N$ books were numbered from 1 to $N$. But, the order of books in the bookshelf might be different from the order of the numbers of the books.
+- The $N$ books were numbered from $1$ to $N$. But, the order of books in the bookshelf might be different from the order of the numbers of the books.
 - By a single operation, it was possible to take contiguously placed books from the bookshelf at once.
 
 Unfortunately, IOI-chan could not find old books in the library. But she found a machine which managed operations of the bookshelf of the library. If we specify one or more than one books by their numbers and send a query to the machine, it answers the minimum number of operations required to take only these books from the bookshelf.
 
 IOI-chan wants to know the order of the books in the bookshelf by sending queries to the machine. However, because the answers from the machine would be the same if the order of the $N$ books are reversed, she does not need to specify whether the books were placed from left to right or from right to left.
 
-Because the machine is old, she can send at most 20 000 queries to the machine.
+Because the machine is old, she can send at most $20\,000$ queries to the machine.
 
 ### Task
 
-Write a program which specifies the order of the books in the bookshelf by sending at most 20 000 queries to the machine. It is not necessary to specify whether the books were placed from left to right or from right to left.
+Write a program which specifies the order of the books in the bookshelf by sending at most $20\,000$ queries to the machine. It is not necessary to specify whether the books were placed from left to right or from right to left.
 
 ### Implementation Details
 
@@ -52,12 +52,12 @@ You need to submit one file. The name of the file is `library.cpp`. It should im
 
     - `int Query(const std::vector<int>& M)`
         If one or more than one books are specified by their numbers, this function returns the minimum number of operations required to take only these books from the bookshelf.
-        - Books taken from the bookshelf are specified by the parameter `M`, which is a vector of size $N$. For each $i$ ($1 \le i \le N$), if $\texttt{M}[i - 1] = 0$, then the book $i$ is not taken from the bookshelf. If $\texttt{M}[i - 1] = 1$, then the book $i$ is taken from the bookshelf. If the size of `M` is different from $N$, your program is considered as Wrong Answer [1]. For each $i$, `M[i-1]` should be equal to either 0 or 1. There should exist at least one $i$ ($1 \le i \le N$) with $\texttt{M}[i - 1] = 1$. If at least one of these two conditions is not satisfied, your program is considered as Wrong Answer [2]. If the function `Query` is called more than 20 000 times, your program is considered as Wrong Answer [3].
+        - Books taken from the bookshelf are specified by the parameter `M`, which is a vector of size $N$. For each $i$ ($1 \le i \le N$), if $\texttt{M}[i - 1] = 0$, then the book $i$ is not taken from the bookshelf. If $\texttt{M}[i - 1] = 1$, then the book $i$ is taken from the bookshelf. If the size of `M` is different from $N$, your program is considered as Wrong Answer [1]. For each $i$, `M[i-1]` should be equal to either $0$ or $1$. There should exist at least one $i$ ($1 \le i \le N$) with $\texttt{M}[i - 1] = 1$. If at least one of these two conditions is not satisfied, your program is considered as Wrong Answer [2]. If the function `Query` is called more than $20\,000$ times, your program is considered as Wrong Answer [3].
     - `void Answer(const std::vector<int>& res)`
         Using this function, your program answers the order of the books in the bookshelf. It is not necessary to specify whether the books were placed from left to right or from right to left.
-        - The parameter `res` is a vector of size $N$. It describes the order of the books in the bookshelf. For each $i$ ($1 \le i \le N$), the $i$-th book from left in the bookshelf has number `res[i-1]`. If the size of `res` is different from $N$, your program is considered as Wrong Answer $[4]$. `res[i-1]` should be an integer between 1 and $N$, inclusive. If this condition is not satisfied, your program is considered as Wrong Answer [5]. Also, the integers `res[0]`, `res[1]`, $\ldots$, `res[N-1]` should be different from each other. If this condition is not satisfied, your program is considered as Wrong Answer [6].
+        - The parameter `res` is a vector of size $N$. It describes the order of the books in the bookshelf. For each $i$ ($1 \le i \le N$), the $i$-th book from left in the bookshelf has number `res[i-1]`. If the size of `res` is different from $N$, your program is considered as Wrong Answer $[4]$. `res[i-1]` should be an integer between $1$ and $N$, inclusive. If this condition is not satisfied, your program is considered as Wrong Answer [5]. Also, the integers `res[0]`, `res[1]`, $\ldots$, `res[N-1]` should be different from each other. If this condition is not satisfied, your program is considered as Wrong Answer [6].
 
-    When the function `Solve` terminates, if the number of calls to the function `Answer` is different from 1, your program is considered as Wrong Answer [7].
+    When the function `Solve` terminates, if the number of calls to the function `Answer` is different from $1$, your program is considered as Wrong Answer [7].
 
     If the order of the books specified by the function `Solve` is different from the order of the books in the bookshelf, your program is considered as Wrong Answer $[8]$. It is not necessary to specify whether the books were placed from left to right or from right to left.
 
@@ -104,7 +104,7 @@ All input data satisfy the following conditions. For the meaning of $N$ and $A_{
 
 ### Subtask
 
-There are 2 subtasks. The score and additional constraints of each subtask are as follows:
+There are $2$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$19$ points]
 

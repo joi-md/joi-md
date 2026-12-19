@@ -35,9 +35,9 @@ Score: $100$ points
 
 You are active as a thief in JOI galaxy.
 
-There are $N$ stars numbered from 0 to $N - 1$ in JOI galaxy. There are $M$ warp devices numbered from 0 to $M - 1$ in JOI galaxy. The warp device $i$ ($0 \le i \le M - 1$) connects star $U_{i}$ and star $V_{i}$ bidirectionally. It is possible to travel from any star to any star by using warp devices.
+There are $N$ stars numbered from $0$ to $N - 1$ in JOI galaxy. There are $M$ warp devices numbered from $0$ to $M - 1$ in JOI galaxy. The warp device $i$ ($0 \le i \le M - 1$) connects star $U_{i}$ and star $V_{i}$ bidirectionally. It is possible to travel from any star to any star by using warp devices.
 
-A key is hidden in a certain star, and a treasure box is hidden in another certain star. Your mission is to specify numbers, the number of the star in which the key is hidden and in which the treasure box is hidden. To achieve your mission, you can ask questions up to 300 times as below.
+A key is hidden in a certain star, and a treasure box is hidden in another certain star. Your mission is to specify numbers, the number of the star in which the key is hidden and in which the treasure box is hidden. To achieve your mission, you can ask questions up to $300$ times as below.
 
 - Orient each warp device. Specifically, for each warp device $i$ ($0 \le i \le M - 1$), choose one of the following:
 
@@ -173,7 +173,7 @@ All the input data satisfy the following conditions.
         - $15$ points if $70 < T \le 120$.
         - $20$ points if $T \le 70$.
 
-The scores for Subtasks $1, 2, 3, 4, 5, 6$ do not depend on the number of function calls to `query`, as long as it does not exceed 300. However, when it is more than 70, the contest system might display “Output is partially correct”.
+The scores for Subtasks $1, 2, 3, 4, 5, 6$ do not depend on the number of function calls to `query`, as long as it does not exceed $300$. However, when it is more than $70$, the contest system might display “Output is partially correct”.
 
 ### Sample Communication
 
@@ -206,34 +206,34 @@ Here is a sample input for the sample grader and corresponding function calls.
 
 Choices corresponding to the 1-st function call to `query` are as below:
 
-- Warp device 0 allows travel only from star 0 to star 1.
-- Warp device 1 allows travel only from star 3 to star 0.
-- Warp device 2 allows travel only from star 1 to star 2.
-- Warp device 3 allows travel only from star 1 to star 4.
+- Warp device $0$ allows travel only from star $0$ to star $1$.
+- Warp device $1$ allows travel only from star $3$ to star $0$.
+- Warp device $2$ allows travel only from star $1$ to star $2$.
+- Warp device $3$ allows travel only from star $1$ to star $4$.
 
-Under these conditions, it is possible to travel from star 0 to star 4 by using warp devices 0 and 3 in this order, so the return value is 1.
+Under these conditions, it is possible to travel from star $0$ to star $4$ by using warp devices $0$ and $3$ in this order, so the return value is $1$.
 
 Choices corresponding to the 2-nd function call to `query` are as below:
 
-- Warp device 0 allows travel only from star 1 to star 0.
-- Warp device 1 allows travel only from star 3 to star 0.
-- Warp device 2 allows travel only from star 2 to star 1.
-- Warp device 3 allows travel only from star 1 to star 4.
+- Warp device $0$ allows travel only from star $1$ to star $0$.
+- Warp device $1$ allows travel only from star $3$ to star $0$.
+- Warp device $2$ allows travel only from star $2$ to star $1$.
+- Warp device $3$ allows travel only from star $1$ to star $4$.
 
-Under these conditions, it is not possible to travel from star 0 to star 4 by using warp devices, so the return value is 0.
+Under these conditions, it is not possible to travel from star $0$ to star $4$ by using warp devices, so the return value is $0$.
 
 Choices corresponding to the 3-rd function call to `query` are as below:
 
-- Warp device 0 allows travel only from star 0 to star 1.
-- Warp device 1 allows travel only from star 0 to star 3.
-- Warp device 2 allows travel only from star 2 to star 1.
-- Warp device 3 allows travel only from star 1 to star 4.
+- Warp device $0$ allows travel only from star $0$ to star $1$.
+- Warp device $1$ allows travel only from star $0$ to star $3$.
+- Warp device $2$ allows travel only from star $2$ to star $1$.
+- Warp device $3$ allows travel only from star $1$ to star $4$.
 
-Under these conditions, it is possible to travel from star 0 to star 4 by using warp devices, so the return value is 1.
+Under these conditions, it is possible to travel from star $0$ to star $4$ by using warp devices, so the return value is $1$.
 
-Under the conditions of the choices corresponding to the 4-th function call to `query`, it is not possible to travel from 0 to star 4 by using warp devices, so the return value is 0.
+Under the conditions of the choices corresponding to the 4-th function call to `query`, it is not possible to travel from $0$ to star $4$ by using warp devices, so the return value is $0$.
 
-The function call to `answer` represents that you answer that star $A$ is star 0, and star $B$ is star 4.
+The function call to `answer` represents that you answer that star $A$ is star $0$, and star $B$ is star $4$.
 
 This Sample Input satisfies the constraints of Subtasks $3, 4, 5, 6, 7, 8$. Among the files which can be obtained from the contest webpage, `sample-01-in.txt` corresponds to Sample Input 1.
 

@@ -73,11 +73,11 @@ Write $Q$ lines to the standard output. The $j$-th line ($1 \le j \le Q$) should
 1
 ~~~
 
-- When $A = 20$, $B = 50$ and $C = 120$, only the 1st and the 2nd student can score at least $20$ points in mathematics, at least 50 points in informatics, and at least 120 points in total. Therefore, the number of students passing the examination is 2.
+- When $A = 20$, $B = 50$ and $C = 120$, only the 1st and the 2nd student can score at least $20$ points in mathematics, at least $50$ points in informatics, and at least $120$ points in total. Therefore, the number of students passing the examination is $2$.
 
-- When $A = 10$, $B = 10$ and $C = 100$, only the 1st, the 2nd, the 4th and 5th student can score at least 10 points in mathematics, at least 10 points in informatics, and at least 100 points in total. Therefore, the number of students passing the examination is 4.
-- When $A = 60$, $B = 60$ and $C = 80$, only the 2nd student can score at least 60 points in mathematics, at least 60 points in informatics, and at least 80 points in total. Therefore, the number of students passing the examination is 1.
-- When $A = 0$, $B = 100$ and $C = 100$, only the 1st student can score at least 0 points in mathematics, at least 100 points in informatics, and at least 100 points in total. Therefore, the number of students passing the examination is 1.
+- When $A = 10$, $B = 10$ and $C = 100$, only the 1st, the 2nd, the 4th and 5th student can score at least $10$ points in mathematics, at least $10$ points in informatics, and at least $100$ points in total. Therefore, the number of students passing the examination is $4$.
+- When $A = 60$, $B = 60$ and $C = 80$, only the 2nd student can score at least $60$ points in mathematics, at least $60$ points in informatics, and at least $80$ points in total. Therefore, the number of students passing the examination is $1$.
+- When $A = 0$, $B = 100$ and $C = 100$, only the 1st student can score at least $0$ points in mathematics, at least $100$ points in informatics, and at least $100$ points in total. Therefore, the number of students passing the examination is $1$.
 
 ### Sample Input 2
 

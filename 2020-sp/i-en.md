@@ -12,15 +12,15 @@ Score: $100$ points
 
 ### Problem Statement
 
-Anthony is an ant living in JOI City. There are $N$ towns in JOI City, numbered from 0 to $N - 1$. Anthony lives in the town 0. There are $M$ roads, numbered from 0 to $M - 1$. The road $i$ ($0 \le i \le M - 1$) connects the town $U_{i}$ and the town $V_{i}$, and it is possible to pass through it in both directions. Different roads connect different pairs of towns. It is possible to travel from any town to any other town by passing through several roads.
+Anthony is an ant living in JOI City. There are $N$ towns in JOI City, numbered from $0$ to $N - 1$. Anthony lives in the town $0$. There are $M$ roads, numbered from $0$ to $M - 1$. The road $i$ ($0 \le i \le M - 1$) connects the town $U_{i}$ and the town $V_{i}$, and it is possible to pass through it in both directions. Different roads connect different pairs of towns. It is possible to travel from any town to any other town by passing through several roads.
 
-Catherine is a cat who is a friend of Anthony. She is planning to visit JOI City, but she does not know the information of the roads and she often strays. Anthony decided to put marks on the roads in advance. There are $A$ types for marks, numbered from 0 to $A - 1$.
+Catherine is a cat who is a friend of Anthony. She is planning to visit JOI City, but she does not know the information of the roads and she often strays. Anthony decided to put marks on the roads in advance. There are $A$ types for marks, numbered from $0$ to $A - 1$.
 
-Now Catherine arrived at a town in JOI City. Whenever she is in a town other than the town 0, she does the following:
+Now Catherine arrived at a town in JOI City. Whenever she is in a town other than the town $0$, she does the following:
 
 > For each type of marks, she can count the number of roads of that type going from her current town, except for the road which she passed lastly (if such a road exists).
 
-After that, she chooses a road to pass. Note that except for the road which she passed lastly, she can distinguish the road only by types of marks. Choosing roads suitably, she wants to arrive at the town $0$ without taking much time. More precisely, the minimum number of roads to pass to travel from her first town to the town 0 is $d$, she wants to arrive at the town 0 by choosing roads at most $d + B$ times.
+After that, she chooses a road to pass. Note that except for the road which she passed lastly, she can distinguish the road only by types of marks. Choosing roads suitably, she wants to arrive at the town $0$ without taking much time. More precisely, the minimum number of roads to pass to travel from her first town to the town $0$ is $d$, she wants to arrive at the town $0$ by choosing roads at most $d + B$ times.
 
 Write a program which, given the information of the roads, implements Anthony’s strategy to put marks on the roads, and a program which implements Catherine’s strategy to choose roads.
 
@@ -46,13 +46,13 @@ The second file is `Catherine.cpp`. It implements Catherine’s strategy and it 
     - The parameter `A` is the number of types of marks $A$.
     - The parameter `B` is the margin for the number of times Catherine can choose roads.
 - `int Move(std::vector<int> y)`
-    This function is called whenever Catherine arrives at a town different from the town 0.
+    This function is called whenever Catherine arrives at a town different from the town $0$.
     - The parameter `y` is an array of length $A$ such that `y[j]` is the number of roads from her current town whose mark is $j$ ($0 \le j \le A - 1$), except for the road she passed lastly (if such a road exists).
     - The return value `z` should satisfy $-1 \le \texttt{z} \le A - 1$. If $-1 \le \texttt{z} \le A - 1$ is not satisfied, your program is judged as Wrong Answer [3]. If $\texttt{z} = -1$, she turns back choosing the road she passed lastly. If $0 \le \texttt{z} \le A - 1$, she chooses a road whose mark is `z`. When the function `Move` is called for the first time, if $\texttt{z} = -1$, then your program is judged as Wrong Answer [4]. If $0 \le \texttt{z} \le A - 1$ and $\texttt{y}[z] = 0$, your program is judged as Wrong Answer [5].
 
 If Catherine chooses a road which is different from the road she passed lastly, the road she will actually pass will be one of the road whose mark is specified by the return value of the function `Move`. Note that this choice may not be made at random.
 
-If Catherine does not arrive at the town 0 after she passes roads $d + B$ times (i.e., if the function `Move` is called $d + B$ times), your program is judged as Wrong Answer [6].
+If Catherine does not arrive at the town $0$ after she passes roads $d + B$ times (i.e., if the function `Move` is called $d + B$ times), your program is judged as Wrong Answer [6].
 
 ### Important Notices
 
@@ -92,7 +92,7 @@ Here $S$ is the index of the town where Catherine arrived at first.
 When the program terminates successfully, the sample grader writes the following information to the standard output (quotes for clarity).
 
 - If your program is judged as Wrong Answer $[1], [2], [3], [4]$ or $[5]$, it writes its type as “`Wrong Answer [1]`”.
-- If Catherine does not arrive at the town 0 after $N + B$ moves, it writes “`Wrong Answer; Number of moves > N + B`”.
+- If Catherine does not arrive at the town $0$ after $N + B$ moves, it writes “`Wrong Answer; Number of moves > N + B`”.
 - Otherwise, it writes the number of moves (the number of calls to the function `Move`) as “`Number of moves = 4`”. Note that it does not judge whether it is correct or Wrong Answer [6].
 
 If your program is judged as several types of Wrong Answer, the sample grader reports only one of them. In the sample grader, when Catherine chooses a road which is different from the road she passed lastly, the road she will actually pass is chosen uniformly at random among the roads with the mark specified by the return value of the function `Move`, using pseudorandom numbers with a fixed seed. In order to run the program with a different seed, execute the grader as follows:
@@ -153,9 +153,9 @@ Here is a sample input for the sample grader and corresponding function calls.
 </table>
 </div>
 
-In this sample communication, Catherine visits the town 1, 5, 1, 2, 0, in this order. We have $d = 2$. Catherine moves 4 times.
+In this sample communication, Catherine visits the town $1, 5, 1, 2, 0$, in this order. We have $d = 2$. Catherine moves $4$ times.
 
-This sample input satisfies the constraints for Subtask 7.
+This sample input satisfies the constraints for Subtask $7$.
 
 Among the files you can download from the contest site, `sample-02.txt` satisfies the constraints for Subtask $4$.
 

@@ -2,7 +2,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-Today is IOI-chan’s birthday, so her brother JOI-kun pre-ordered her birthday cake. Though he planned to buy a whole cake, he mistakenly ordered $N$ pieces of cake. They are numbered from 1 to $N$ and each piece of cake has value and color. The value of the piece $i$ ($1 \le i \le N$) is $V_{i}$ and the depth of its color is $C_{i}$.
+Today is IOI-chan’s birthday, so her brother JOI-kun pre-ordered her birthday cake. Though he planned to buy a whole cake, he mistakenly ordered $N$ pieces of cake. They are numbered from $1$ to $N$ and each piece of cake has value and color. The value of the piece $i$ ($1 \le i \le N$) is $V_{i}$ and the depth of its color is $C_{i}$.
 
 In order to make a whole cake, he decided to choose $M$ distinct pieces and to arrange them in a circular form in an arbitrary order. The beauty of the whole cake he makes is defined as
 
@@ -59,11 +59,11 @@ Write one line to the standard output. The output should contain the maximum bea
 6
 ~~~
 
-If JOI-kun chooses the pieces 1, 3 and 2 and arranges them in this order, the sum of the values of its pieces is $2 + 6 + 4 = 12$ and the sum of the differences in the depth of the color is $|1 - 4| + |4 - 2| + |2 - 1| = 6$. Thus, the beauty of the whole cake is $12 - 6 = 6$.
+If JOI-kun chooses the pieces $1, 3$ and $2$ and arranges them in this order, the sum of the values of its pieces is $2 + 6 + 4 = 12$ and the sum of the differences in the depth of the color is $|1 - 4| + |4 - 2| + |2 - 1| = 6$. Thus, the beauty of the whole cake is $12 - 6 = 6$.
 
 He can also make a whole cake with beauty $6$ if he chooses the pieces $2, 3$ and $4$ and arrange them in this order.
 
-Since he cannot make a more beautiful whole cake, you should output 6.
+Since he cannot make a more beautiful whole cake, you should output $6$.
 
 ### Sample Input 2
 

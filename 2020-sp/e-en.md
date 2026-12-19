@@ -6,7 +6,7 @@ Joitter is a trending social media where you can share your memories with your f
 
 In Joitter, you can follow other users. For example, when a user $a$ follows another user $b$, user $a$ can read user $b$’s posts on the timeline. In this case, it is possible that user $b$ follows back user $a$ or not. However, it is impossible that user $a$ follows him/herself or user $a$ follows a particular user $b$ more than once.
 
-$N$ users, consisting of user 1, user 2, $\ldots$, user $N$, have started using Joitter. At first, none of them follows any other users.
+$N$ users, consisting of user $1$, user $2$, $\ldots$, user $N$, have started using Joitter. At first, none of them follows any other users.
 
 From now on, for $M$ days, following events occur: user $A_{i}$ follows user $B_{i}$ on the $i$-th day ($1 \le i \le M$).
 
@@ -77,12 +77,12 @@ Write $M$ lines to the standard output. In the $i$-th line ($1 \le i \le M$), ou
 9
 ~~~
 
-- On day 1, user 1 follows user 2. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is 1.
-- On day 2, user 2 follows user 3. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is 2.
-- On day 3, user 3 follows user 2. User 1 would follow user 3 in the social exchange event falling on the day. In this case, the total sum is 4 and this is the largest possible value of the total sum.
-- On day 4, user 1 follows user 3. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is 4.
-- On day 5, user 3 follows user 4. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is 5.
-- On day $6$, user $4$ follows user $3$. User $1$ would follow user $4$, user $2$ would follow user $4$, and user $4$ would follow user 2 in the social exchange event falling on the day. In this case, the total sum is 9 and this is the largest possible value of the total sum.
+- On day $1$, user $1$ follows user $2$. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is $1$.
+- On day $2$, user $2$ follows user $3$. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is $2$.
+- On day $3$, user $3$ follows user $2$. User $1$ would follow user $3$ in the social exchange event falling on the day. In this case, the total sum is $4$ and this is the largest possible value of the total sum.
+- On day $4$, user $1$ follows user $3$. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is $4$.
+- On day $5$, user $3$ follows user $4$. Nobody would follow anyone else in the social exchange event falling on the day, so the total sum is $5$.
+- On day $6$, user $4$ follows user $3$. User $1$ would follow user $4$, user $2$ would follow user $4$, and user $4$ would follow user $2$ in the social exchange event falling on the day. In this case, the total sum is $9$ and this is the largest possible value of the total sum.
 
 ### Sample Input 2
 

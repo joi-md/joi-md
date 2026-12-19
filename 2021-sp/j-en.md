@@ -2,11 +2,11 @@ Score: $100$ points
 
 ### Problem Statement
 
-In IOI Park, $N$ events will be held soon. The events are numbered from 1 to $N$. The $i$-th event ($1 \le i \le N$) will start at time $L_{i} + 0.1$ and finish at time $R_{i} - 0.1$. Here $L_{i}$ and $R_{i}$ are integers.
+In IOI Park, $N$ events will be held soon. The events are numbered from $1$ to $N$. The $i$-th event ($1 \le i \le N$) will start at time $L_{i} + 0.1$ and finish at time $R_{i} - 0.1$. Here $L_{i}$ and $R_{i}$ are integers.
 
 JOI-kun will attend exactly $K$ events among them. It is forbidden to enter an event after it starts, or to leave an event before it finishes. We ignore the time to move between the locations of events.
 
-JOI-kun wants to attend events with small indices. More precisely, let $a_{1}, \ldots, a_{K}$ ($1 \le a_{1} < \cdots < a_{K} \le N$) be the indices of the events JOI-kun will attend. Then ($a_{1}, \ldots, a_{K}$) should be the smallest possible sequence in lexicographic order. Here, a sequence ($a_{1}, \ldots, a_{K}$) is smaller than another sequence ($b_{1}, \ldots, b_{K}$) in lexicographic order iff there exists $j$ ($1 \le j \le K$) satisfying both “$a_{ℓ}= b_{ℓ}$ for every $1 \le ℓ\le j - 1$” and “$a_{j} < b_{j}$.”
+JOI-kun wants to attend events with small indices. More precisely, let $a_{1}, \ldots, a_{K}$ ($1 \le a_{1} < \cdots < a_{K} \le N$) be the indices of the events JOI-kun will attend. Then $(a_{1}, \ldots, a_{K})$ should be the smallest possible sequence in lexicographic order. Here, a sequence $(a_{1}, \ldots, a_{K})$ is smaller than another sequence $(b_{1}, \ldots, b_{K})$ in lexicographic order iff there exists $j$ ($1 \le j \le K$) satisfying both “$a_{ℓ}= b_{ℓ}$ for every $1 \le ℓ\le j - 1$” and “$a_{j} < b_{j}$.”
 
 Write a program which, given the information of the events and the number $K$ of events JOI-kun will attend, determines whether JOI-kun will be able to attend $K$ events or not. If it is possible for JOI-kun to attend $K$ events, the program should calculate the $K$ events JOI-kun will attend.
 
@@ -25,7 +25,7 @@ $L_{N}$ $R_{N}$
 
 If JOI-kun will not be able to attend $K$ events, output one line containing `-1` to the standard output.
 
-If JOI-kun will be able to attend $K$ events, output $K$ lines to the standard output. Let $a_{1}, \ldots, a_{K}$ ($1 \le a_{1} < \cdots < a_{K} \le N$) be the indices of the events JOI-kun will attend. The $j$-th line ($1 \le j \le K$) of output should contain $a_{j}$. Here ($a_{1}, \ldots, a_{K}$) should be the smallest possible sequence in lexicographic order.
+If JOI-kun will be able to attend $K$ events, output $K$ lines to the standard output. Let $a_{1}, \ldots, a_{K}$ ($1 \le a_{1} < \cdots < a_{K} \le N$) be the indices of the events JOI-kun will attend. The $j$-th line ($1 \le j \le K$) of output should contain $a_{j}$. Here $(a_{1}, \ldots, a_{K})$ should be the smallest possible sequence in lexicographic order.
 
 ### Constraints
 
@@ -62,12 +62,12 @@ If JOI-kun will be able to attend $K$ events, output $K$ lines to the standard o
 5
 ~~~
 
-There are 2 ways for JOI-kun to attend exactly 4 events.
+There are $2$ ways for JOI-kun to attend exactly $4$ events.
 
 - JOI-kun will attend the events $1$, $3$, $4$, $5$.
 - JOI-kun will attend the events $2$, $3$, $4$, $5$.
 
-Since the sequence ($1$, $3$, $4$, $5$) is smaller than the sequence ($2$, $3$, $4$, $5$) in lexicographic order, output $1$, $3$, $4$, $5$.
+Since the sequence $(1, 3, 4, 5)$ is smaller than the sequence $(2, 3, 4, 5)$ in lexicographic order, output $1$, $3$, $4$, $5$.
 
 ### Sample Input 2
 
@@ -85,7 +85,7 @@ Since the sequence ($1$, $3$, $4$, $5$) is smaller than the sequence ($2$, $3$, 
 -1
 ~~~
 
-Since it is impossible for JOI-kun to attend exactly 3 events, output `-1`.
+Since it is impossible for JOI-kun to attend exactly $3$ events, output `-1`.
 
 ### Sample Input 3
 

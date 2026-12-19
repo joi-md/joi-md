@@ -53,7 +53,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-In JOI Zoo, there are $2N$ chameleons, numbered from 1 to $2N$. Among them, $N$ chameleons have sex X. The remaining $N$ chameleons have sex Y.
+In JOI Zoo, there are $2N$ chameleons, numbered from $1$ to $2N$. Among them, $N$ chameleons have sex X. The remaining $N$ chameleons have sex Y.
 
 Each chameleon has its original color. The following are known about the original colors.
 
@@ -73,9 +73,9 @@ You can gather some of the chameleons and organize a meeting. For each chameleon
 
 The skin color of a chameleon may change for different meetings. For each meeting you organize, you can count the number of kinds of skin colors of the chameleons attending the meeting.
 
-By organizing meetings at most 20 000 times, you want to determine all pairs of chameleons with the same original color.
+By organizing meetings at most $20\,000$ times, you want to determine all pairs of chameleons with the same original color.
 
-Write a program which, given the number of chameleons, determines all pairs of chameleons with the same original color by organizing meetings at most 20 000 times.
+Write a program which, given the number of chameleons, determines all pairs of chameleons with the same original color by organizing meetings at most $20\,000$ times.
 
 ### Implementation Details
 
@@ -93,7 +93,7 @@ Your program can call the following function.
     You organize a meeting of chameleons by calling this function.
     - The parameter `p` is the list of chameleons attending the meeting.
     - The return value is the number of kinds of skin colors of the chameleons attending the meeting.
-    - Each element of the parameter `p` should be an integer greater between 1 and $2N$, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [1].
+    - Each element of the parameter `p` should be an integer greater between $1$ and $2N$, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [1].
     - The elements of the parameter `p` should be distinct. If this condition is not satisfied, your program is judged as Wrong Answer [2].
     - Your program should not call the function `Query` more than $20\,000$ times. If this condition is not satisfied, your program is judged as Wrong Answer [3].
 - `void Answer(int a, int b)`
@@ -134,9 +134,9 @@ $C_{1}$ $\cdots$ $C_{2N}$
 $L_{1}$ $\cdots$ $L_{2N}$
 ~~~
 
-$Y_{i}$ ($1 \le i \le 2N$) is the sex of the chameleon $i$, which is 0 or 1. It is 0 if the sex is $X$, and 1 if the sex is $Y$.
+$Y_{i}$ ($1 \le i \le 2N$) is the sex of the chameleon $i$, which is $0$ or $1$. It is $0$ if the sex is $X$, and $1$ if the sex is $Y$.
 
-$C_{i}$ ($1 \le i \le 2N$) is the original color of the chameleon $i$, which is an integer greater than or equal to 1 and less than or equal to $N$.
+$C_{i}$ ($1 \le i \le 2N$) is the original color of the chameleon $i$, which is an integer greater than or equal to $1$ and less than or equal to $N$.
 
 $L_{i}$ ($1 \le i \le 2N$) is the number of the chameleon which the chameleon $i$ loves.
 
@@ -203,7 +203,7 @@ Here is a sample input for the sample grader and corresponding function calls.
 
 </div>
 
-Among the files you can download from the contest site, `sample-02.txt` satisfies the constraints for Subtask 1, and `sample-03.txt` satisfies the constraints for Subtask 4.
+Among the files you can download from the contest site, `sample-02.txt` satisfies the constraints for Subtask $1$, and `sample-03.txt` satisfies the constraints for Subtask $4$.
 
 <style>
 .joisc2020-chameleon-en-table { position:relative;max-width:100%;overflow-x:auto;margin:1em 0; }

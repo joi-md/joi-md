@@ -2,7 +2,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-JOI-kun is a wild boar living in IOI Forest, which has $N$ food stations and $M$ roads. The food stations are numbered 1 through $N$. The $i$-th road ($1 \le i \le M$) connects food stations $A_{i}$ and $B_{i}$ in both directions, and it takes $C_{i}$ hours for JOI-kun to go along this road in either direction. It is possible to go from any food station to any other using one or more roads.
+JOI-kun is a wild boar living in IOI Forest, which has $N$ food stations and $M$ roads. The food stations are numbered $1$ through $N$. The $i$-th road ($1 \le i \le M$) connects food stations $A_{i}$ and $B_{i}$ in both directions, and it takes $C_{i}$ hours for JOI-kun to go along this road in either direction. It is possible to go from any food station to any other using one or more roads.
 
 JOI-kun is poor at U-turning. He cannot U-turn halfway on a road to return to the food station where he was. Moreover, when he arrives at a food station using a road, he cannot go along that road to return to the food station where he was just before.
 
@@ -48,7 +48,7 @@ All input data satisfy the following conditions.
 
 ### Subtasks
 
-There are 4 subtasks. The score and additional constraints of each subtask are as follows:
+There are $4$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$12$ points]
 
@@ -93,9 +93,9 @@ There are no additional constraints.
 3
 ~~~
 
-In Sample Input 1, the initial supply plan is $1$, $2$, $3$. JOI-kun changes the 3rd value of this supply plan into 1 on the morning of the 1st day. Therefore, the supply plan on the 1st day is $1$, $2$, $1$.
+In Sample Input 1, the initial supply plan is $1$, $2$, $3$. JOI-kun changes the 3rd value of this supply plan into $1$ on the morning of the 1st day. Therefore, the supply plan on the 1st day is $1$, $2$, $1$.
 
-At first, JOI-kun will supply food at food station 1. Next, he will use the 1st road to go from the food station 1 to the food station 2 and supply food at food station 2. Then, he will use the 2nd road to go from the food station 2 to the food station 3. Finally, he will use the 3rd road to go from the food station 3 to the food station 1 and supply food at food station $1$. In this way, it will take $3$ hours to execute the supply plan. Since this is the minimum possible time, output 3.
+At first, JOI-kun will supply food at food station $1$. Next, he will use the 1st road to go from the food station $1$ to the food station $2$ and supply food at food station $2$. Then, he will use the 2nd road to go from the food station $2$ to the food station $3$. Finally, he will use the 3rd road to go from the food station $3$ to the food station $1$ and supply food at food station $1$. In this way, it will take $3$ hours to execute the supply plan. Since this is the minimum possible time, output $3$.
 
 Note that JOI-kun cannot move food stations $1 \to 2 \to 1$ because he cannot U-turn.
 
@@ -125,7 +125,7 @@ Note that JOI-kun cannot move food stations $1 \to 2 \to 1$ because he cannot U-
 -1
 ~~~
 
-In Sample Input 2, the supply plan on the 1st day is $4$, $1$, $4$. First, JOI-kun will supply at food station 4. Next, he will use the 4th road to go from food station 4 to food station 1 and supply food at food station 1. Then, he will use the 1st, 2nd, 3rd and 4th roads in this order to move food stations $1 \to 2 \to 3 \to 1 \to 4$ and supply food at food station 4. This takes the minimum possible time.
+In Sample Input 2, the supply plan on the 1st day is $4$, $1$, $4$. First, JOI-kun will supply at food station $4$. Next, he will use the 4th road to go from food station $4$ to food station $1$ and supply food at food station $1$. Then, he will use the 1st, 2nd, 3rd and 4th roads in this order to move food stations $1 \to 2 \to 3 \to 1 \to 4$ and supply food at food station $4$. This takes the minimum possible time.
 
 The supply plan on the 4th day is $2$, $4$, $2$. Since JOI-kun cannot execute this supply plan, output `-1`.
 

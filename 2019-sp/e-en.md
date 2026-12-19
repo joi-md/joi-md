@@ -80,19 +80,19 @@ Write one line to the standard output. The output should contain the maximum tot
 6
 ~~~
 
-This sample input satisfies the constraints for Subtask 2.
+This sample input satisfies the constraints for Subtask $2$.
 
 In this sample input, Bitaro can perform the steps of cooking as follows, for example:
 
-1. He performs the 1st step of JOI Curry. He finishes it $3$ minutes after the contest starts. Since this is within 6 minutes, he gains 1 point.
-2. He performs the 1st step of IOI Donburi. He finishes it 5 minutes after the contest starts. Since this is not within 1 minute, he gains no artistic scores.
-3. He performs the 2nd step of IOI Donburi. He finishes it 8 minutes after the contest starts. Since this is within 8 minutes, he gains 1 point.
-4. He performs the 2nd step of JOI Curry. He finishes it $10$ minutes after the contest starts. Since this is within 11 minutes, he gains 1 point.
-5. He performs the 3rd step of IOI Donburi. He finishes it 12 minutes after the contest starts. Since this is within 13 minutes, he gains 1 point.
-6. He performs the 4th step of IOI Donburi. He finishes it 13 minutes after the contest starts. Since this is within 13 minutes, he gains 1 point.
-7. He performs the 3rd step of JOI Curry. He finishes it $15$ minutes after the contest starts. Since this is within 15 minutes, he gains 1 point.
+1. He performs the 1st step of JOI Curry. He finishes it $3$ minutes after the contest starts. Since this is within $6$ minutes, he gains $1$ point.
+2. He performs the 1st step of IOI Donburi. He finishes it $5$ minutes after the contest starts. Since this is not within $1$ minute, he gains no artistic scores.
+3. He performs the 2nd step of IOI Donburi. He finishes it $8$ minutes after the contest starts. Since this is within $8$ minutes, he gains $1$ point.
+4. He performs the 2nd step of JOI Curry. He finishes it $10$ minutes after the contest starts. Since this is within $11$ minutes, he gains $1$ point.
+5. He performs the 3rd step of IOI Donburi. He finishes it $12$ minutes after the contest starts. Since this is within $13$ minutes, he gains $1$ point.
+6. He performs the 4th step of IOI Donburi. He finishes it $13$ minutes after the contest starts. Since this is within $13$ minutes, he gains $1$ point.
+7. He performs the 3rd step of JOI Curry. He finishes it $15$ minutes after the contest starts. Since this is within $15$ minutes, he gains $1$ point.
 
-Here the total artistic scores are 6 points. He cannot gain more than 6 points, so output 6.
+Here the total artistic scores are $6$ points. He cannot gain more than $6$ points, so output $6$.
 
 ### Sample Input 2
 
@@ -118,7 +118,7 @@ Here the total artistic scores are 6 points. He cannot gain more than 6 points, 
 63
 ~~~
 
-This sample input satisfies the constraints for Subtask 1.
+This sample input satisfies the constraints for Subtask $1$.
 
 ### Sample Input 3
 

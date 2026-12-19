@@ -50,13 +50,13 @@ Score: $100$ points
 
 Anna and Bruno like fortune-telling and enjoy playing various styles of fortune-telling together. Today, they will play fortune-telling using cards, which is described below. They will play it for $Q$ times.
 
-1. They prepare many cards with 0 or 1 written on each one, shuffle them, and pile them up on the deck.
+1. They prepare many cards with $0$ or $1$ written on each one, shuffle them, and pile them up on the deck.
 2. Anna draws $N (= 900)$ cards from the deck, one at a time. Anna and Bruno know the value of $N$. Every time she draws a card, she decides whether to discard the card or put the card on the table.
 
     - If she selects to put the card on the table, she inserts the card into the sequence of cards on the table.
     - More formally, when there are $l$ cards on the table, she designates a non-negative integer $x$ ($0 \le x \le l$) and puts the card immediately right to the $x$-th leftmost card on the table. In the case of $x = 0$, she puts the card on the leftmost of the sequence of cards on the table.
 
-3. The procedure for Anna finishes when she draws and processes $N$ cards. The result of the fortune-telling is the number of cards with 1 among the $N$ cards.
+3. The procedure for Anna finishes when she draws and processes $N$ cards. The result of the fortune-telling is the number of cards with $1$ among the $N$ cards.
 4. After Anna finishes her procedure, Bruno sees the sequence of cards on the table. Using the information, he needs to guess the result of the fortune-telling. If he guesses correctly, the fortune-telling is a success.
 
 The fortune-telling is considered more proficient when fewer cards are on the table. Write a program to implement Anna’s and Bruno’s strategies to succeed in all $Q$ fortune tellings. In this task, the fewer cards Anna puts on the table, the higher the score will be.
@@ -89,12 +89,12 @@ The second file is `Bruno.cpp`. This file is intended to implement Bruno’s str
 
 - `int Bruno(int N, int L, std::vector<int> C)`
 
-    This function is called exactly once after each call of the function Anna, totaling $Q$ times. The $i$-th call ($1 \le i \le Q$) of this function corresponds to Bruno’s procedure in the $i$-th fortune-telling. It must return the number of cards with 1 among the cards Anna drew.
+    This function is called exactly once after each call of the function Anna, totaling $Q$ times. The $i$-th call ($1 \le i \le Q$) of this function corresponds to Bruno’s procedure in the $i$-th fortune-telling. It must return the number of cards with $1$ among the cards Anna drew.
 
     - The parameter `N` is the number of cards that Anna drew.
     - The parameter `L` is the number of cards on the table.
     - The parameter `C` is the array of length $L$, where $\texttt{C}[l - 1]$ is the number written on the $l$-th leftmost card ($1 \le l \le L$) on the table.
-    - If the return value of the function Bruno is not equal to the number of cards with 1 among the cards Anna drew, your program will be judged as Wrong Answer [4].
+    - If the return value of the function Bruno is not equal to the number of cards with $1$ among the cards Anna drew, your program will be judged as Wrong Answer [4].
 
 ### Important Notices
 
@@ -154,7 +154,7 @@ All the input data satisfy the following conditions.
 
 - $1 \le Q \le 100$.
 - $N = 900$.
-- $A_{i,j}$ is either 0 or 1 ($1 \le i \le Q$, $1 \le j \le N$).
+- $A_{i,j}$ is either $0$ or $1$ ($1 \le i \le Q$, $1 \le j \le N$).
 
 ### Grading
 
@@ -205,14 +205,14 @@ Here is a sample input for the sample grader and corresponding function calls.
 
 The sample input consists of $Q (= 2)$ plays of fortune-telling, and the number of cards Anna draws from the deck is $N (= 5)$. In this example, in the first fortune-telling, Anna plays in the following procedure:
 
-1. Anna draws a card from the deck. The number written on the card is 0.
-2. Anna selects to put the card on the table, and puts it on the left of the sequence of cards on the table. Then, the sequence of cards becomes 0. Anna draws another card from the deck, and 1 is written on it.
-3. Anna selects to discard the card. Then, Anna draws another card from the deck, and 0 is written on it.
-4. Anna selects to put the card on the table, and puts the card immediately right to the 1-st leftmost card on the table. Then, the sequence of cards becomes $0, 0$. Anna draws another card from the deck, and 0 is written on it.
-5. Anna selects to discard the card. Then, Anna draws another card from the deck, and 1 is written on it.
+1. Anna draws a card from the deck. The number written on the card is $0$.
+2. Anna selects to put the card on the table, and puts it on the left of the sequence of cards on the table. Then, the sequence of cards becomes $0$. Anna draws another card from the deck, and $1$ is written on it.
+3. Anna selects to discard the card. Then, Anna draws another card from the deck, and $0$ is written on it.
+4. Anna selects to put the card on the table, and puts the card immediately right to the 1-st leftmost card on the table. Then, the sequence of cards becomes $0, 0$. Anna draws another card from the deck, and $0$ is written on it.
+5. Anna selects to discard the card. Then, Anna draws another card from the deck, and $1$ is written on it.
 6. Anna selects to put the card on the table, and puts the card immediately right to the 1-st leftmost card on the table. Then, the sequence of cards becomes $0, 1, 0$.
 
-Then, Bruno sees the sequence of cards: $0, 1, 0$. Based on this information, Bruno guesses that the number of cards with 1 among the cards Anna drew is 2. Since this is correct, fortune-telling is a success. The number of cards Anna put on the table is $L = 3$.
+Then, Bruno sees the sequence of cards: $0, 1, 0$. Based on this information, Bruno guesses that the number of cards with $1$ among the cards Anna drew is $2$. Since this is correct, fortune-telling is a success. The number of cards Anna put on the table is $L = 3$.
 
 In the second fortune-telling, the number of cards Anna put on the table is $L = 4$.
 

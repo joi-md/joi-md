@@ -2,11 +2,11 @@ Score: $100$ points
 
 ### Problem Statement
 
-JOI Railways is a company operating one railway. In the railway of JOI Railways, there are $N$ stations on a straight line numbered from 1 to $N$. For each $i$ ($1 \le i \le N - 1$), the station $i$ and the station $i + 1$ are connected by a railway track.
+JOI Railways is a company operating one railway. In the railway of JOI Railways, there are $N$ stations on a straight line numbered from $1$ to $N$. For each $i$ ($1 \le i \le N - 1$), the station $i$ and the station $i + 1$ are connected by a railway track.
 
-JOI Railways has $K$ types of trains running in both directions. The types of trains are expressed as integers between $1$ and $K$ inclusive. Each station has a level which is an integer between $1$ and $K$ inclusive. For each $i$ ($1 \le i \le N$), the station $i$ has level $L_{i}$. The stations in both ends, namely the station 1 and the station $N$, have level $K$.
+JOI Railways has $K$ types of trains running in both directions. The types of trains are expressed as integers between $1$ and $K$ inclusive. Each station has a level which is an integer between $1$ and $K$ inclusive. For each $i$ ($1 \le i \le N$), the station $i$ has level $L_{i}$. The stations in both ends, namely the station $1$ and the station $N$, have level $K$.
 
-A train of type $j$ ($1 \le j \le K$) stops at every station whose level is greater than or equal to $j$, and it does not stop at any other stations. Since the stations in both ends, namely the station 1 and the station $N$, have level $K$, every train stops at these stations.
+A train of type $j$ ($1 \le j \le K$) stops at every station whose level is greater than or equal to $j$, and it does not stop at any other stations. Since the stations in both ends, namely the station $1$ and the station $N$, have level $K$, every train stops at these stations.
 
 Many passengers use JOI Railways every day. During travel, they can take a train whose direction is opposite to the destination, or they can pass the destination. In the end of the travel, they have to stop at the destination. They do not like to stop at stations very much. Hence they try to take a route with minimum number of intermediate stops regardless of the number of passed stations or the number of connections. If a passenger stops at a station to change trains, we count it as one stop. The first stop at the starting station and the last stop at the destination are not considered as intermediate stops.
 
@@ -42,7 +42,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-There are 4 subtasks. The score and additional constraints of each subtask are as follows:
+There are $4$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$5$ points]
 
@@ -92,9 +92,9 @@ There are no additional constraints.
 
 In this sample input, three queries about travels between two stations are given.
 
-- The first query is about the travel from the station 2 to the station 4. If a passenger takes a train of type 1 from the station 2 to the station 4, there is only one intermediate stop, the station 3.
-- The second query is about the travel from the station 4 to the station 9. If a passenger takes a train of type 1 from the station 4 to the station 5, then a train of type 2 from the station 5 to the station 1, and finally a train of type 3 from the station 1 to the station 9, there are three intermediate stops, the stations 5, 1, 8.
-- The third query is about the travel from the station 6 to the station 7. If a passenger takes a train of type 2 from the station 6 to the station 7, there are no intermediate stops.
+- The first query is about the travel from the station $2$ to the station $4$. If a passenger takes a train of type $1$ from the station $2$ to the station $4$, there is only one intermediate stop, the station $3$.
+- The second query is about the travel from the station $4$ to the station $9$. If a passenger takes a train of type $1$ from the station $4$ to the station $5$, then a train of type $2$ from the station $5$ to the station $1$, and finally a train of type $3$ from the station $1$ to the station $9$, there are three intermediate stops, the stations $5, 1, 8$.
+- The third query is about the travel from the station $6$ to the station $7$. If a passenger takes a train of type $2$ from the station $6$ to the station $7$, there are no intermediate stops.
 
 ### Sample Input 2
 

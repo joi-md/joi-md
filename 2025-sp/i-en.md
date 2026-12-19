@@ -14,7 +14,7 @@ Score: $100$ points
 
 Chairman K has prepared a game for the participants of the spring training camp.
 
-There are $N$ participants in the training camp, each assigned a unique number from 1 to $N$. Each participant has a board. The game follows these steps:
+There are $N$ participants in the training camp, each assigned a unique number from $1$ to $N$. Each participant has a board. The game follows these steps:
 
 1. Chairman K selects one participant to be the parent, while all other participants become children. However, the identity of the parent is not revealed to the participants.
 2. Chairman K writes the letter ‘`T`’ on the parent’s board and the letter ‘`F`’ on all the children’s boards.
@@ -89,7 +89,7 @@ Submit only the output files `output_01.txt`, `output_02.txt`, `output_03.txt`, 
 
 ### Constraints
 
-- $N$ is one of 4, 32, or 48.
+- $N$ is one of $4, 32$, or $48$.
 
 ### Scoring
 
@@ -140,7 +140,7 @@ This output example can be obtained as the result of participants following the 
 - Set $L = 3$.
 - In each turn $t$ ($1 \le t \le L$), participant $i$ writes ‘`T`’ if they are the parent, ‘`F`’ if they are a child. Note that they know whether they are a parent or a child according to the character they see in the initial step.
 - In each turn $t$ ($1 \le t \le L$), participant $i$ observes participant $t$, regardless of the letters they have read so far.
-- By the end of turn 3, each participant will have read the board of every participant including themselves at least once. Each participant then identifies the participant whose board contained ‘`T`’ and submits their number as the parent.
+- By the end of turn $3$, each participant will have read the board of every participant including themselves at least once. Each participant then identifies the participant whose board contained ‘`T`’ and submits their number as the parent.
 
 This ensures that everyone correctly identifies the parent, achieving the game’s objective. Since the strategy successfully meets the game’s objective for any chosen parent, the output is considered correct.
 

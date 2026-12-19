@@ -12,7 +12,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-Professor JOI’s laboratory is researching $N$ kinds of minerals. There are $2$ slices of each kind of mineral. There are $2N$ slices in total, numbered from 1 to $2N$.
+Professor JOI’s laboratory is researching $N$ kinds of minerals. There are $2$ slices of each kind of mineral. There are $2N$ slices in total, numbered from $1$ to $2N$.
 
 One day, as assistant Bitaro has dropped the box containing the $2N$ slices, he has no idea which slice and which slice are of the same kind of mineral.
 
@@ -21,7 +21,7 @@ The laboratory owns a device which can count the number of kinds of minerals whe
 - Inserting one slice into the device, Bitaro knows how many kinds of minerals are in the device.
 - Extracting one slice from the device, Bitaro knows how many kinds of minerals are in the device.
 
-So that Professor JOI will not find Bitaro bringing about troubles, Bitaro can perform these operations at most 1 000 000 times in total.
+So that Professor JOI will not find Bitaro bringing about troubles, Bitaro can perform these operations at most $1\,000\,000$ times in total.
 
 Write a program which, given the number of kinds of minerals, using the device, determines all the pairs of the same kind of mineral.
 
@@ -40,7 +40,7 @@ The name of the file is `minerals.cpp`. It should implement the following functi
     - `int Query(int x)`
         For the index of the slice you specify, this function extracts the slice from the device if the slice is already in the device, or inserts the slice into the device otherwise. Then it returns the number of kinds of minerals in the device.
         - You specify the index $x$ of the slice via parameter `x`. This must satisfy $1 \le x \le 2N$. Otherwise, your program is considered as Wrong Answer [1].
-        - The function `Query` must not be called more than 1 000 000 times. Otherwise, your program is considered as Wrong Answer [2].
+        - The function `Query` must not be called more than $1\,000\,000$ times. Otherwise, your program is considered as Wrong Answer [2].
     - `void Answer(int a, int b)`
         Using this function, you answer the pairs of the same mineral.
         - The parameters `a` and `b` represent that the $a$-th slice and the $b$-th slice are the same kind of mineral. These must satisfy $1 \le a \le 2N$ and $1 \le b \le 2N$. Otherwise, your program is considered as Wrong Answer [3]. If the same value appears more than once in $a$ or $b$ in total, your program is considered as Wrong Answer $[4]$. If slices of different kinds of mineral are specified, your program is considered as Wrong Answer [5].

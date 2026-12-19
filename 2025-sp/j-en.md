@@ -30,18 +30,18 @@ Score: $100$ points
 
 JOI-kun is playing with an electronic circuit set.
 
-The electronic circuit set consists of $N$ AND components, $N$ OR components, and one circuit board. The circuit board is composed of $2N + 1$ switches and $N$ component slots, where each component slot can be used by placing either an AND component or an OR component. The circuit board outputs a value of 0 or 1, depending on the placed components and the states of the switches.
+The electronic circuit set consists of $N$ AND components, $N$ OR components, and one circuit board. The circuit board is composed of $2N + 1$ switches and $N$ component slots, where each component slot can be used by placing either an AND component or an OR component. The circuit board outputs a value of $0$ or $1$, depending on the placed components and the states of the switches.
 
 #### Specifications of the Circuit Board
 
-- Each switch is assigned a number from 0 to $2N$, and each switch has an ON or OFF state. Each switch outputs a value of 0 or 1 as described below.
-- Each component slot is assigned a number from 0 to $N - 1$. Each component slot also outputs a value of 0 or 1 as described below.
+- Each switch is assigned a number from $0$ to $2N$, and each switch has an ON or OFF state. Each switch outputs a value of $0$ or $1$ as described below.
+- Each component slot is assigned a number from $0$ to $N - 1$. Each component slot also outputs a value of $0$ or $1$ as described below.
 - The output of each switch and each component slot is determined in order from the highest-numbered one to the lowest, according to the following rules. If a switch and a component slot share the same number, the component slot’s output is determined first.
 
     - For $j = 2N, 2N - 1, \ldots, N$, the output of switch $j$ is determined as follows:
 
-        - If switch $j$ is OFF, it outputs 0.
-        - If switch $j$ is ON, it outputs 1.
+        - If switch $j$ is OFF, it outputs $0$.
+        - If switch $j$ is ON, it outputs $1$.
 
     - For $j = N - 1, N - 2, \ldots, 0$, let the output of component slot $j$ be $x$. The output of switch $j$ is determined as follows:
 
@@ -54,17 +54,17 @@ The electronic circuit set consists of $N$ AND components, $N$ OR components, an
         - If component slot $i$ has an OR component, it outputs $\max(x, y)$.
 
 - For each $j = 1, 2, \ldots, 2N$, there exists exactly one $i$ ($0 \le i \le N - 1$) such that $U_{i} = j$ or $V_{i} = j$.
-- The output of the circuit board is equal to the output of switch 0.
+- The output of the circuit board is equal to the output of switch $0$.
 
-For example, when $N = 3$, $U_{0} = 1$, $V_{0} = 2$, $U_{1} = 3$, $V_{1} = 4$, $U_{2} = 5$, $V_{2} = 6$, and AND components are placed in component slots 0 and 1 while an OR component is placed in component slot 2, the circuit board is represented as shown in the figure below.
+For example, when $N = 3$, $U_{0} = 1$, $V_{0} = 2$, $U_{1} = 3$, $V_{1} = 4$, $U_{2} = 5$, $V_{2} = 6$, and AND components are placed in component slots $0$ and $1$ while an OR component is placed in component slot $2$, the circuit board is represented as shown in the figure below.
 
 <p><img src="https://img.atcoder.jp/joisp2025/circuit2-en-p2-1.png" alt="Figure" style="max-width:100%;height:auto;"></p>
 
-Now, JOI-kun attempted to place AND components in all component slots. However, it turned out that up to $R$ OR components were accidentally mixed in. Since AND and OR components look identical, they must be distinguished using the circuit board. Your task is to identify which component slots contain OR components by asking at most 1 000 queries in the following format:
+Now, JOI-kun attempted to place AND components in all component slots. However, it turned out that up to $R$ OR components were accidentally mixed in. Since AND and OR components look identical, they must be distinguished using the circuit board. Your task is to identify which component slots contain OR components by asking at most $1\,000$ queries in the following format:
 
 - You can instruct JOI-kun on how to set the $2N + 1$ switches. JOI-kun will then configure the switches accordingly and report the circuit board’s output to you.
 
-Given the connection structure of the circuit board and the upper bound on the number of OR components, write a program that determines the locations of all OR components using at most 1 000 queries.
+Given the connection structure of the circuit board and the upper bound on the number of OR components, write a program that determines the locations of all OR components using at most $1\,000$ queries.
 
 ### Implementation Details
 
@@ -195,10 +195,10 @@ Below is an example of input that the sample grader reads and the corresponding 
 
 In the first call to `query`, the output of the circuit board can be calculated as follows:
 
-- Switches 1 and 2 are ON and OFF, respectively, so switch 1 outputs 1 and switch 2 outputs 0.
-- Component slot $0$ contains an OR component, and the connected switches $1$ and $2$ output $1$ and $0$, respectively. Thus, component slot 0 outputs $\max(1, 0) = 1$.
-- Switch 0 is OFF, and component slot 0 outputs 1, so switch 0 outputs 1.
-- Therefore, the circuit board outputs 1.
+- Switches $1$ and $2$ are ON and OFF, respectively, so switch $1$ outputs $1$ and switch $2$ outputs $0$.
+- Component slot $0$ contains an OR component, and the connected switches $1$ and $2$ output $1$ and $0$, respectively. Thus, component slot $0$ outputs $\max(1, 0) = 1$.
+- Switch $0$ is OFF, and component slot $0$ outputs $1$, so switch $0$ outputs $1$.
+- Therefore, the circuit board outputs $1$.
 
 This example satisfies the constraints of all subtasks.
 

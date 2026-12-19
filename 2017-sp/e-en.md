@@ -18,9 +18,9 @@ Their tasks are as follows: Anna visits ruins and discovers artifacts, and Bruno
 
 Their investigation is scheduled for $Q(= 1\,000)$ days. Every day, Anna sends the results to Bruno using a communication device. The results for each day is expressed as an integer $X$.
 
-Anna can use the communication device once per day only. It can send a sequence of length $N (= 150)$ consisting of 0 or 1.
+Anna can use the communication device once per day only. It can send a sequence of length $N (= 150)$ consisting of $0$ or $1$.
 
-However, it was broken. There are several broken places in the sequence of length $N$. For a broken place, it always sends the value 0 regardless of the actual set value. When Anna sends a sequence, she can see the positions of the broken places. But, Bruno does not know them. The positions of broken places and the number of broken places can change every day.
+However, it was broken. There are several broken places in the sequence of length $N$. For a broken place, it always sends the value $0$ regardless of the actual set value. When Anna sends a sequence, she can see the positions of the broken places. But, Bruno does not know them. The positions of broken places and the number of broken places can change every day.
 
 There is a danger that their investigation will be delayed. Because you are a candidate of a contestant of an international programming contest in Iran, Anna and Bruno ask you to write a program which sends the results of their investigation.
 
@@ -31,7 +31,7 @@ Write two programs which achieve the communication between Anna and Bruno.
 - Given the length of the sequence $N$, the integer to be sent $X$, the number of broken places $K$, and the positions of broken places $P$, the first program sets the sequence $S$ sent by Anna.
 - Given the sequence $A$ received by Bruno, the second program recovers the integer $X$.
 
-At a place where the communication device works, the sequence $S$ and the sequence $A$ have the same value. At a broken place, the sequence $A$ always has the value 0 regardless of the values of the sequence $S$.
+At a place where the communication device works, the sequence $S$ and the sequence $A$ have the same value. At a broken place, the sequence $A$ always has the value $0$ regardless of the values of the sequence $S$.
 
 ### Implementation Details
 
@@ -49,7 +49,7 @@ You need to submit two files written by the same programming language. The first
     - `void Set( int pos, int bit )`
         This function sets a bit in the sequence $S$ to be sent by the communication device.
         - The parameter `pos` is the position of the place to be set. `pos` must be an integer between $0$ and $N - 1$, inclusive. Note that the positions are counted from $0$. If it is called with parameter outside this range, your program is considered as Wrong Answer[1]. It is not allowed to call this function more than once with the same parameter `pos`. If it is called more than once with the same parameter, your program is considered as Wrong Answer[2].
-        - The parameter `bit` is the value set to the `pos`-th position of the sequence. The value of `bit` must be either 0 or 1. If it is called with other parameters, your program is considered as Wrong Answer[3].
+        - The parameter `bit` is the value set to the `pos`-th position of the sequence. The value of `bit` must be either $0$ or $1$. If it is called with other parameters, your program is considered as Wrong Answer[3].
 
     The function `Set` must be called exactly $N$ times in the function `Anna`. When function `Anna` terminates, if the number of times the function `Set` is called is different from $N$, your program is considered as Wrong Answer[4].
 
@@ -69,7 +69,7 @@ The grading is done in the following way. If your program is considered as Wrong
 
 1. Set $\texttt{cnt} = 0$.
 2. Call the function `Anna` once.
-3. Let $S$ be the sequence set by the function `Anna`. In the sequence $S$, set the value 0 to the positions in $P$, and obtain the sequence $A$. Call the function `Bruno` once with parameter $A$.
+3. Let $S$ be the sequence set by the function `Anna`. In the sequence $S$, set the value $0$ to the positions in $P$, and obtain the sequence $A$. Call the function `Bruno` once with parameter $A$.
 4. Set $\texttt{cnt} = \texttt{cnt} + 1$. If $\texttt{cnt} < Q$, go to (2). If $\texttt{cnt} = Q$, go to (5).
 5. Your program will be scored.
 
@@ -77,7 +77,7 @@ The grading is done in the following way. If your program is considered as Wrong
 
 - Running time and memory usage are calculated for (1), (2), (3), (4) of Grading Procedure.
 - Your program must not be considered as Wrong Answer in the function call to `Anna` in (2) or `Bruno` in (3). Your program must be executed without runtime error.
-- Your program can implement other functions for internal use, or use global variables. Submitted programs will be compiled with the grader, and become a single executable file. All global variables and internal functions should be declared `static` to avoid confliction with other files. Since the programs of Anna and Bruno will be executed as 2 distinct processes when they are graded, they can not share global variables.
+- Your program can implement other functions for internal use, or use global variables. Submitted programs will be compiled with the grader, and become a single executable file. All global variables and internal functions should be declared `static` to avoid confliction with other files. Since the programs of Anna and Bruno will be executed as $2$ distinct processes when they are graded, they can not share global variables.
 - In the process, each of the functions `Anna` and `Bruno` is called $Q = 1\,000$ times. The variables used by your programs should be initialized appropriately.
 - Your program should not use standard input and standard output. Your program should not communicate with other files by any methods.
 

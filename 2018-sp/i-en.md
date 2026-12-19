@@ -10,14 +10,14 @@ Whenever a person pass through this gate, it records the information indicating 
 
 The next moment IOI-kun checked the record, the string $S$ was modified by a computer virus spread across JOI Company! After some investigation, he supposed that the modification took the following process:
 
-- First, a contiguous segment in $S$ changed as follows: for each character in the segment, if it was ‘`(`’ then it became ‘`)`’, and if it was ‘`)`’ then it became ‘`(`’. We denote the string after this change by $S^{\prime }$. The length of the changed segment might be 0, that is, $S = S^{\prime }$.
-- Then, 0 or more characters in $S^{\prime }$ became ‘`x`’. We denote the string after this change by $S^{\prime \prime }$.
+- First, a contiguous segment in $S$ changed as follows: for each character in the segment, if it was ‘`(`’ then it became ‘`)`’, and if it was ‘`)`’ then it became ‘`(`’. We denote the string after this change by $S^{\prime }$. The length of the changed segment might be $0$, that is, $S = S^{\prime }$.
+- Then, $0$ or more characters in $S^{\prime }$ became ‘`x`’. We denote the string after this change by $S^{\prime \prime }$.
 
 IOI-kun does not remember $S$ , so he tries to recover $S$ from $S^{\prime \prime }$. For that, he wants first to count the number of strings which can be $S^{\prime }$ (not $S$ , be careful).
 
 ### Task
 
-Given string $S^{\prime \prime }$, write a program which calculates the number of strings which can be $S^{\prime }$, modulo 1 000 000 007.
+Given string $S^{\prime \prime }$, write a program which calculates the number of strings which can be $S^{\prime }$, modulo $1\,000\,000\,007$.
 
 ### Input
 
@@ -28,7 +28,7 @@ Read the following data from the standard input.
 
 ### Output
 
-Write one line to the standard output. The output should contain the number of strings which can be $S^{\prime }$, modulo $1\,000\,000\,007$. If there is no such string, output 0.
+Write one line to the standard output. The output should contain the number of strings which can be $S^{\prime }$, modulo $1\,000\,000\,007$. If there is no such string, output $0$.
 
 ### Constraints
 
@@ -38,22 +38,22 @@ All input data satisfy the following conditions.
 
 ### Subtasks
 
-There are 5 subtasks. The score and additional constraints of each subtask are as follows:
+There are $5$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$4$ points]
 
 - $N \le 100$．
-- The number of ‘`x`’s in $S^{\prime \prime }$ is at most 4.
+- The number of ‘`x`’s in $S^{\prime \prime }$ is at most $4$.
 
 #### Subtask 2 [$8$ points]
 
 - $N \le 100$．
-- The number of ‘`x`’s in $S^{\prime \prime }$ is at most 12.
+- The number of ‘`x`’s in $S^{\prime \prime }$ is at most $12$.
 
 #### Subtask 3 [$18$ points]
 
 - $N \le 100$．
-- The number of ‘`x`’s in $S^{\prime \prime }$ is at most 20.
+- The number of ‘`x`’s in $S^{\prime \prime }$ is at most $20$.
 
 #### Subtask 4 [$43$ points]
 
@@ -86,7 +86,7 @@ The following three strings can be $S^{\prime }$:
 - $S^{\prime } = {}$`()))`. For example, consider $S = {}$`()()`.
 - $S^{\prime } = {}$`))))`. For example, consider $S = {}$`(())`.
 
-Since only these strings can be $S^{\prime }$, output 3.
+Since only these strings can be $S^{\prime }$, output $3$.
 
 ### Sample Input 2
 

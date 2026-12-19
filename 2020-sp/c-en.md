@@ -100,18 +100,18 @@ For each event with $T_{j} = 1$, write one line to the standard output. Output t
 ~~~
 
 - In the beginning, the 1st dust lies at $(1, 1)$, and the 2nd dust lies at $(4, 0)$. Figure 1 describes the room.
-- In the event 1, the 3rd dust is added at the point $(2, 3)$. Figure 2 describes the room.
+- In the event $1$, the 3rd dust is added at the point $(2, 3)$. Figure 2 describes the room.
 - In the event $2$, Bitaro uses a broom with width $3$ and performs the procedure V. Then, the 1st dust is moved to $(1, 3)$. Figure 3 describes the room.
-- In the event 3, Bitaro calculates the coordinates $(1, 3)$ of the 1st dust.
-- In the event 4, the 4th dust is added at the point $(1, 2)$. Figure 4 describes the room.
+- In the event $3$, Bitaro calculates the coordinates $(1, 3)$ of the 1st dust.
+- In the event $4$, the 4th dust is added at the point $(1, 2)$. Figure 4 describes the room.
 - In the event $5$, Bitaro uses a broom with width $3$ and performs the procedure H. Then, the 1st dust is moved to $(3, 3)$, the 3rd dust is moved to $(3, 3)$, and the 4th dust is moved to $(3, 2)$. Figure 5 describes the room.
 - In the event $6$, Bitaro uses a broom with width $0$ and performs the procedure H. Then, the 2nd dust is moved to $(6, 0)$. Figure 6 describes the room.
-- In the event 7, Bitaro calculates the coordinates $(3, 2)$ of the 4th dust.
-- In the event 8, Bitaro uses a broom with width 2 and performs the procedure V. No dust is moved. Figure 7 describes the room.
-- In the event 9, Bitaro calculates the coordinates $(3, 3)$ of the 3rd dust.
-- In the event 10, Bitaro calculates the coordinates $(6, 0)$ of the 2nd dust.
+- In the event $7$, Bitaro calculates the coordinates $(3, 2)$ of the 4th dust.
+- In the event $8$, Bitaro uses a broom with width $2$ and performs the procedure V. No dust is moved. Figure 7 describes the room.
+- In the event $9$, Bitaro calculates the coordinates $(3, 3)$ of the 3rd dust.
+- In the event $10$, Bitaro calculates the coordinates $(6, 0)$ of the 2nd dust.
 
-This sample input satisfies the constraints of Subtasks 1 and 5.
+This sample input satisfies the constraints of Subtasks $1, 5$.
 
 <p><img src="https://img.atcoder.jp/joisc2020/sweeping-en-p5-1.png" alt="Figure" style="max-width:100%;height:auto;"></p>
 
@@ -146,7 +146,7 @@ This sample input satisfies the constraints of Subtasks 1 and 5.
 6 3
 ~~~
 
-This sample input satisfies the constraints of Subtasks 1, 2, 4, and 5.
+This sample input satisfies the constraints of Subtasks $1, 2, 4, 5$.
 
 ### Sample Input 3
 
@@ -171,7 +171,7 @@ This sample input satisfies the constraints of Subtasks 1, 2, 4, and 5.
 3 2
 ~~~
 
-This sample input satisfies the constraints of Subtasks 1, 2, and 5.
+This sample input satisfies the constraints of Subtasks $1, 2, 5$.
 
 ### Sample Input 4
 
@@ -201,7 +201,7 @@ This sample input satisfies the constraints of Subtasks 1, 2, and 5.
 5 2
 ~~~
 
-This sample input satisfies the constraints of Subtasks 1, 3, 4, and 5.
+This sample input satisfies the constraints of Subtasks $1, 3, 4, 5$.
 
 ### Sample Input 5
 
@@ -254,4 +254,4 @@ This sample input satisfies the constraints of Subtasks 1, 3, 4, and 5.
 0 17
 ~~~
 
-This sample input satisfies the constraints of Subtasks 1 and 5.
+This sample input satisfies the constraints of Subtasks $1, 5$.

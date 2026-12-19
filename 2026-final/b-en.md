@@ -100,7 +100,7 @@ On the morning of day $4$, cells $(1,1)$,$(1,2)$, and $(3,1)$ has moisture level
 On the morning of day $5$, cells $(1,1)$, $(1,2)$, $(3,1)$, and $(3,3)$ has moisture level of at least $10$. JOI-kun chooses $u=1$, $d=3$, $l=1$, $r=3$, thereby setting a off-limits area that contains $9$ cells.
 </ul>
 
-This sample input satisfies the constraints of Subtasks 3, 4, and 5.
+This sample input satisfies the constraints of Subtasks $3, 4, 5$.
 
 ---
 
@@ -170,6 +170,6 @@ This sample input satisfies the constraints of all the subtasks.
 41864676
 ~~~
 
-This sample input satisfies the constraints of Subtasks 3, 4, and 5.
+This sample input satisfies the constraints of Subtasks $3, 4, 5$.
 
 

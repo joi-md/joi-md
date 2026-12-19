@@ -14,24 +14,24 @@ Score: $100$ points
 
 JOI Kingdom is an island surrounded by sea. The land of JOI Kingdom is a grid of square cells consisting of $N$ rows and $N$ columns. The vertical direction is the north-south direction, and the horizontal direction is the west-east direction. The cell in the $(r + 1)$-th row ($0 \le r \le N - 1$) from north and the $(c + 1)$-th column ($0 \le c \le N - 1$) from west is denoted by the cell $(r, c)$.
 
-Anna, the queen of JOI Kingdom, will invite Bruno to a party. She is now choosing the place for the party. She already selected $K (= 7)$ candidate cells of the place for the party. The candidate cells are numbered from 0 through $K - 1$. The candidate cell $i$ is the cell $(R_{i},C_{i})$. No candidate cell is adjacent to sea.
+Anna, the queen of JOI Kingdom, will invite Bruno to a party. She is now choosing the place for the party. She already selected $K (= 7)$ candidate cells of the place for the party. The candidate cells are numbered from $0$ through $K - 1$. The candidate cell $i$ is the cell $(R_{i},C_{i})$. No candidate cell is adjacent to sea.
 
 The place for the party will be determined on the day of the party.
 
-On the day before the party, in order to help Bruno arrive at the place for the party without getting lost, Anna will place a flag in every cell. On each flag, Anna will write an integer between 1 and 1 000 000 000, inclusive.
+On the day before the party, in order to help Bruno arrive at the place for the party without getting lost, Anna will place a flag in every cell. On each flag, Anna will write an integer between $1$ and $1\,000\,000\,000$, inclusive.
 
 On the day of the party, only the index $t$ ($0 \le t \le K - 1$) of the candidate cell will be told to Bruno. After that, Bruno will take a helicopter and arrive at a cell which is not adjacent to sea. Then Bruno will start moving to the place for the party.
 
-Bruno does not know where he is, but he knows the directions of north, south, east, and west. Bruno can only see a flag in his current cell and its $8$ surrounding cells. In other words, when Bruno is at the cell $(a, b)$ ($1 \le a \le N - 2$, $1 \le b \le N - 2$), he can only see the flags in the following 9 cells:
+Bruno does not know where he is, but he knows the directions of north, south, east, and west. Bruno can only see a flag in his current cell and its $8$ surrounding cells. In other words, when Bruno is at the cell $(a, b)$ ($1 \le a \le N - 2$, $1 \le b \le N - 2$), he can only see the flags in the following $9$ cells:
 
 $(a - 1, b - 1)$, $(a - 1, b)$, $(a - 1, b + 1)$, $(a, b - 1)$, $(a, b)$, $(a, b + 1)$, $(a + 1, b - 1)$, $(a + 1, b)$, $(a + 1, b + 1)$
 
-Bruno can take one of the following 5 actions.
+Bruno can take one of the following $5$ actions.
 
-- Action 0: Bruno moves one cell to the east. Namely, he moves from the cell ($a, b$) to the cell $(a, b + 1)$.
-- Action 1: Bruno moves one cell to the west. Namely, he moves from the cell ($a, b$) to the cell $(a, b - 1)$.
-- Action 2: Bruno moves one cell to the south. Namely, he moves from the cell ($a, b$) to the cell $(a + 1, b)$.
-- Action 3: Bruno moves one cell to the north. Namely, he moves from the cell ($a, b$) to the cell $(a - 1, b)$.
+- Action 0: Bruno moves one cell to the east. Namely, he moves from the cell $(a, b)$ to the cell $(a, b + 1)$.
+- Action 1: Bruno moves one cell to the west. Namely, he moves from the cell $(a, b)$ to the cell $(a, b - 1)$.
+- Action 2: Bruno moves one cell to the south. Namely, he moves from the cell $(a, b)$ to the cell $(a + 1, b)$.
+- Action 3: Bruno moves one cell to the north. Namely, he moves from the cell $(a, b)$ to the cell $(a - 1, b)$.
 - Action 4: Bruno thinks the party will be held at his current cell, and stays there. He stops moving.
 
 Since it is forbidden to arrive at the party late, Bruno has to move to the place for the party so that the number of actions is the minimum possible. Thus, by the setting of this task, Bruno will never enter into a cell adjacent to sea.
@@ -67,7 +67,7 @@ The second file is `Bruno.cpp`. It should implement Bruno’s strategy. It shoul
 
 - `std::vector<int> Bruno(int K, std::vector<int> value)` This function should describe Bruno’s next action. For each scenario (see Scoring), after the function `Anna` is called, this function is called exactly once.
     - The parameter `K` is the number of candidate cells $K(= 7)$.
-    - The parameter `value` is an array of length 9. It contains the integers written on the flags at Bruno’s current cell and its $8$ surrounding cells. More precisely, if Bruno is currently at the cell $(a, b)$ ($1 \le a \le N - 2$, $1 \le b \le N - 2$), the values of `value[0]`, `value[1]`, $\ldots$, `value[8]` are the integers written on the flags in the cells
+    - The parameter `value` is an array of length $9$. It contains the integers written on the flags at Bruno’s current cell and its $8$ surrounding cells. More precisely, if Bruno is currently at the cell $(a, b)$ ($1 \le a \le N - 2$, $1 \le b \le N - 2$), the values of `value[0]`, `value[1]`, $\ldots$, `value[8]` are the integers written on the flags in the cells
 
         $(a - 1, b - 1)$, $(a - 1, b)$, $(a - 1, b+1)$, $(a, b - 1)$, $(a, b)$, $(a, b+1)$, $(a+1, b - 1)$, $(a+1, b)$, $(a+1, b+1)$,
         respectively.
@@ -86,16 +86,16 @@ In this task, each test case consists of $Q$ scenarios. For each scenario, each 
 
 ### Scoring
 
-Each test case consists of $Q$ scenarios. The scenarios are numbered from 0 through $Q - 1$. For each scenario, the following values are fixed. For the range of these values, see Constraints.
+Each test case consists of $Q$ scenarios. The scenarios are numbered from $0$ through $Q - 1$. For each scenario, the following values are fixed. For the range of these values, see Constraints.
 
 - The vertical and the horizontal size $N$ of JOI Kingdom.
 - The number of candidate cells $K(= 7)$.
-- The candidate cells $(R_{0},C_{0})$, $(R_{1},C_{1})$, $\ldots$, $(R_{K - 1},C_{K - 1})$ of the place for the party.
+- The candidate cells $(R_{0}, C_{0}), (R_{1}, C_{1}), \ldots, (R_{K - 1}, C_{K - 1})$ of the place for the party.
 - Bruno’s current cell $(a, b)$.
 
 The function `Anna` is called for each scenario. For given parameters, Anna should write integers on flags. The function `Bruno` is also called for each scenario. It should determine Bruno’s next action. The function `Anna` and the function `Bruno` are called in the following way.
 
-1. For each $k = 0, 1, 2, \ldots, Q - 1$, in order, the following 2. and 3. are performed, in this order.
+1. For each $k = 0, 1, 2, \ldots, Q - 1$, in order, the following $2$. and $3$. are performed, in this order.
 2. The function `Anna` is called. The parameters for the scenario $k$ are given as in Implementation Details.
 3. The function `Bruno` is called. The parameters for the scenario $k$ are given as in Implementation Details.
 
@@ -121,7 +121,7 @@ The sample grader reads the following data from the standard input. Given values
 
 ~~~
 $Q$
-(Input for scenario 0)
+(Input for scenario $0$)
 $\vdots$
 (Input for scenario $Q - 1$)
 ~~~
@@ -181,7 +181,7 @@ If $L\le20$, your score is given by the following table.
 
 ### Sample Communication
 
-Here is a sample input for the sample grader and corresponding function calls. In the following example, the integers written by Anna on the 25 flags are as in the following table.
+Here is a sample input for the sample grader and corresponding function calls. In the following example, the integers written by Anna on the $25$ flags are as in the following table.
 
 ### Sample Input 1
 
@@ -226,11 +226,11 @@ Here is a sample input for the sample grader and corresponding function calls. I
 
 </div>
 
-In this sample input, $(a, b) = (1, 1)$. When the party is held at the candidate cell 0, $1, 2$, or 3, Bruno’s next action should be as follows, and the function `Bruno` should return the actions accordingly.
+In this sample input, $(a, b) = (1, 1)$. When the party is held at the candidate cell $0$, $1, 2$, or $3$, Bruno’s next action should be as follows, and the function `Bruno` should return the actions accordingly.
 
-- If the candidate 0 is chosen, the place of the party will be the cell $(1, 1)$, and Bruno has to take Action 4.
-- If the candidate 1 is chosen, the place of the party will be the cell $(1, 2)$, and Bruno has to take Action 0.
-- If the candidate 2 is chosen, the place of the party will be the cell $(2, 1)$, and Bruno has to take Action 2.
+- If the candidate $0$ is chosen, the place of the party will be the cell $(1, 1)$, and Bruno has to take Action 4.
+- If the candidate $1$ is chosen, the place of the party will be the cell $(1, 2)$, and Bruno has to take Action 0.
+- If the candidate $2$ is chosen, the place of the party will be the cell $(2, 1)$, and Bruno has to take Action 2.
 - If the candidate $3$ is chosen, the place of the party will be the cell $(2, 2)$, and Bruno has to take either Action 0 or Action 2.
 
 In this sample communication, the return values are `[4,0,2,2,2,0,0]`. There can be multiple ways to move to the place for the party with the minimum number of actions. For example, your program is judged as correct as well if the return values are `[4,0,2,0,2,0,2]`.

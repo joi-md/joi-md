@@ -2,13 +2,13 @@ Score: $100$ points
 
 ### Problem Statement
 
-Bitaro, the brave hero, is about to take on the Defense Battle quest to protect the village from monsters. The difficulty of the Defense Battle is represented by an integer between 1 and $L$, inclusive, and this value can be chosen at the start of the challenge. In a Defense Battle of difficulty $\ell$ ($1 \le \ell \le L$), the HP of monsters is multiplied by $\ell$ compared to that at difficulty 1.
+Bitaro, the brave hero, is about to take on the Defense Battle quest to protect the village from monsters. The difficulty of the Defense Battle is represented by an integer between $1$ and $L$, inclusive, and this value can be chosen at the start of the challenge. In a Defense Battle of difficulty $\ell$ ($1 \le \ell \le L$), the HP of monsters is multiplied by $\ell$ compared to that at difficulty $1$.
 
-The Defense Battle lasts for $T$ seconds, and $N$ monsters will appear throughout the battle. Each monster is assigned a unique number from 1 to $N$. Time $t$ ($0 \le t \le T$) refers to the moment $t$ seconds after the battle starts. Monster $i$ ($1 \le i \le N$) appears at time $S_{i}$ ($0 \le S_{i} < T$), has strength $P_{i}$, and its HP at difficulty $\ell$ is given by $\ell \times H_{i}$.
+The Defense Battle lasts for $T$ seconds, and $N$ monsters will appear throughout the battle. Each monster is assigned a unique number from $1$ to $N$. Time $t$ ($0 \le t \le T$) refers to the moment $t$ seconds after the battle starts. Monster $i$ ($1 \le i \le N$) appears at time $S_{i}$ ($0 \le S_{i} < T$), has strength $P_{i}$, and its HP at difficulty $\ell$ is given by $\ell \times H_{i}$.
 
 During the Defense Battle, Bitaro can perform the following action any number of times.
 
-- Select one of the monsters currently present and attack it, which takes $1$ second. The monster’s HP decreases by 1. Once a monster’s HP reaches 0, it is considered defeated and will no longer be attacked.
+- Select one of the monsters currently present and attack it, which takes $1$ second. The monster’s HP decreases by $1$. Once a monster’s HP reaches $0$, it is considered defeated and will no longer be attacked.
 
 When time reaches $T$, the Defense Battle ends, and the penalty score is computed as follows.
 
@@ -86,7 +86,7 @@ Write $Q$ lines to the standard output. In the $j$-th line ($1 \le j \le Q$), ou
 2
 ~~~
 
-In the Defense Battle of difficulty 1, the following actions can be taken to achieve a penalty score of 4. It is not possible to achieve a penalty score of 3 or lower.
+In the Defense Battle of difficulty $1$, the following actions can be taken to achieve a penalty score of $4$. It is not possible to achieve a penalty score of $3$ or lower.
 
 <div class="joisp2025-brave3-en-table" markdown="1">
 
@@ -102,7 +102,7 @@ In the Defense Battle of difficulty 1, the following actions can be taken to ach
 
 </div>
 
-Additionally, in the Defense Battle of difficulty $2$, the following actions can be taken to achieve a penalty score of 26. It is not possible to achieve a penalty score of 25 or lower.
+Additionally, in the Defense Battle of difficulty $2$, the following actions can be taken to achieve a penalty score of $26$. It is not possible to achieve a penalty score of $25$ or lower.
 
 <div class="joisp2025-brave3-en-table" markdown="1">
 
@@ -116,13 +116,13 @@ Additionally, in the Defense Battle of difficulty $2$, the following actions can
 
 </div>
 
-Furthermore, in this input example, since $L = 2$, it is not possible to choose a Defense Battle of difficulty 3 or higher. Therefore, the output will be as follows:
+Furthermore, in this input example, since $L = 2$, it is not possible to choose a Defense Battle of difficulty $3$ or higher. Therefore, the output will be as follows:
 
 - For the first threshold value $M_{1} = 0$, it is not possible to complete the quest at any difficulty, so output `0` on the first line.
-- For the second threshold value $M_{2} = 20$, it is possible to complete the quest at most at difficulty $1$, so output 1 on the second line.
-- For the third threshold value $M_{3} = 40$, it is possible to complete the quest at most at difficulty $2$, so output 2 on the third line.
+- For the second threshold value $M_{2} = 20$, it is possible to complete the quest at most at difficulty $1$, so output $1$ on the second line.
+- For the third threshold value $M_{3} = 40$, it is possible to complete the quest at most at difficulty $2$, so output $2$ on the third line.
 
-This sample input satisfies the constraints of subtasks $3, 4, 5, 6, 7$, and 8.
+This sample input satisfies the constraints of subtasks $3, 4, 5, 6, 7, 8$.
 
 ### Sample Input 2
 
@@ -160,7 +160,7 @@ This sample input satisfies the constraints of all subtasks.
 7000000
 ~~~
 
-This sample input satisfies the constraints of subtasks $2, 3, 4, 5, 6, 7$, and 8.
+This sample input satisfies the constraints of subtasks $2, 3, 4, 5, 6, 7, 8$.
 
 ### Sample Input 4
 
@@ -201,7 +201,7 @@ This sample input satisfies the constraints of subtasks $2, 3, 4, 5, 6, 7$, and 
 20
 ~~~
 
-This sample input satisfies the constraints of subtasks $5, 6, 7$, and 8.
+This sample input satisfies the constraints of subtasks $5, 6, 7, 8$.
 
 ### Sample Input 5
 
@@ -250,7 +250,7 @@ This sample input satisfies the constraints of subtasks $5, 6, 7$, and 8.
 8448125
 ~~~
 
-This sample input satisfies the constraints of subtasks $5, 6, 7$, and 8.
+This sample input satisfies the constraints of subtasks $5, 6, 7, 8$.
 
 <style>
 .joisp2025-brave3-en-table { position:relative; max-width:100%;overflow-x:auto;margin:1em 0; }

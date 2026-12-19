@@ -2,11 +2,11 @@ Score: $100$ points
 
 ### Problem Statement
 
-At the opening ceremony of IOI 2018, $N$ contestants marches along a line, which is represented by a number line. All contestants head for the positive direction of the number line. At time 0, the $i$-th contestant ($1 \le i \le N$, counted from the front) stands at coordinate $-i$. In addition, IOI-chan, the flag-bearer, stands at coordinate 0.
+At the opening ceremony of IOI 2018, $N$ contestants marches along a line, which is represented by a number line. All contestants head for the positive direction of the number line. At time $0$, the $i$-th contestant ($1 \le i \le N$, counted from the front) stands at coordinate $-i$. In addition, IOI-chan, the flag-bearer, stands at coordinate $0$.
 
 Each contestant has a value called slowness. The $i$-th contestant has slowness $D_{i}$. The contestants keep the following rule:
 
-- If the $i$-th contestant is at a distance greater than or equal to $D_{i} + 1$ from the person (a contestant or IOI-chan) right in front of him or her, the $i$-th contestant moves to the position at a distance 1 from that person. Otherwise, the $i$-th contestant does not move.
+- If the $i$-th contestant is at a distance greater than or equal to $D_{i} + 1$ from the person (a contestant or IOI-chan) right in front of him or her, the $i$-th contestant moves to the position at a distance $1$ from that person. Otherwise, the $i$-th contestant does not move.
 
 IOI-chan moves a distance $1$ in the positive direction on the line per unit time. A contestant moves instantly whenever the condition described above is satisfied.
 
@@ -44,7 +44,7 @@ All input data satisfy the following conditions.
 
 ### Subtasks
 
-There are 3 subtasks. The score and additional constraints of each subtask are as follows:
+There are $3$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$7$ points]
 
@@ -94,12 +94,12 @@ In this sample input, the contestants and IOI-chan move as follows.
 In the following, interval $[L, R]$ denotes the set of points of coordinate between $L$ and $R$, inclusive, on the number line.
 
 - At time $0$, IOI-chan stands at coordinate $0$. The 1st, 2nd and 3rd contestants stand at coordinates $-1, -2$ and $-3$, respectively.
-- At time 1, IOI-chan moves to coordinate 1. No contestants move; the 1st, 2nd and 3rd contestants stand at coordinates $-1, -2$ and $-3$, respectively. Since there are no people in interval $[2, 4]$, output $0$ for the 1st question.
-- At time 2, IOI-chan moves to coordinate 2. The distance between IOI-chan and the 1st contestant is now 3, so the 1st contestant moves to coordinate 1. The 1st, 2nd and 3rd contestants stand at coordinates 1, $-2$ and $-3$, respectively. Since there is only IOI-chan in interval $[2, 4]$, output 1 for the 2nd question.
-- At time 3, IOI-chan moves to coordinate 3. No contestants move; the 1st, 2nd and 3rd contestants stand at coordinates 1, $-2$ and $-3$, respectively. Since there is only IOI-chan in interval $[2, 4]$, output 1 for the 3rd question.
-- At time 4, IOI-chan moves to coordinate 4. The distance between IOI-chan and the 1st contestant is now 3, so the 1st contestant moves to coordinate 3. The 1st, 2nd and 3rd contestants stand at coordinates 3, $-2$ and $-3$, respectively. Since there are IOI-chan and the 1st contestant in interval $[2, 4]$, output 2 for the 4th question.
-- At time 5, IOI-chan moves to coordinate 5. No contestants move; the 1st, 2nd and 3rd contestants stand at coordinates 3, $-2$ and $-3$, respectively. Since there is only the 1st contestant in interval $[2, 4]$, output 1 for the 5th question.
-- At time 6, IOI-chan moves to coordinate 6. The distance between IOI-chan and the 1st contestant is now $3$, so the 1st contestant moves to coordinate $5$. Then, the distance between the 1st and 2nd contestants is now $7$, so the 2nd contestant moves to coordinate $4$. Furthermore, the distance between the 2st and 3nd contestants is now 7, so the 3nd contestant moves to coordinate 3. The 1st, 2nd and 3rd contestants stand at coordinate 5, 4 and 3, respectively. Since there are the 2nd and 3rd contestants in interval $[2, 4]$, output 2 for the 6th question.
+- At time $1$, IOI-chan moves to coordinate $1$. No contestants move; the 1st, 2nd and 3rd contestants stand at coordinates $-1, -2$ and $-3$, respectively. Since there are no people in interval $[2, 4]$, output $0$ for the 1st question.
+- At time $2$, IOI-chan moves to coordinate $2$. The distance between IOI-chan and the 1st contestant is now $3$, so the 1st contestant moves to coordinate $1$. The 1st, 2nd and 3rd contestants stand at coordinates $1$, $-2$ and $-3$, respectively. Since there is only IOI-chan in interval $[2, 4]$, output $1$ for the 2nd question.
+- At time $3$, IOI-chan moves to coordinate $3$. No contestants move; the 1st, 2nd and 3rd contestants stand at coordinates $1$, $-2$ and $-3$, respectively. Since there is only IOI-chan in interval $[2, 4]$, output $1$ for the 3rd question.
+- At time $4$, IOI-chan moves to coordinate $4$. The distance between IOI-chan and the 1st contestant is now $3$, so the 1st contestant moves to coordinate $3$. The 1st, 2nd and 3rd contestants stand at coordinates $3$, $-2$ and $-3$, respectively. Since there are IOI-chan and the 1st contestant in interval $[2, 4]$, output $2$ for the 4th question.
+- At time $5$, IOI-chan moves to coordinate $5$. No contestants move; the 1st, 2nd and 3rd contestants stand at coordinates $3$, $-2$ and $-3$, respectively. Since there is only the 1st contestant in interval $[2, 4]$, output $1$ for the 5th question.
+- At time $6$, IOI-chan moves to coordinate $6$. The distance between IOI-chan and the 1st contestant is now $3$, so the 1st contestant moves to coordinate $5$. Then, the distance between the 1st and 2nd contestants is now $7$, so the 2nd contestant moves to coordinate $4$. Furthermore, the distance between the 2st and 3nd contestants is now $7$, so the 3nd contestant moves to coordinate $3$. The 1st, 2nd and 3rd contestants stand at coordinate $5, 4$ and $3$, respectively. Since there are the 2nd and 3rd contestants in interval $[2, 4]$, output $2$ for the 6th question.
 
 ### Sample Input 2
 
@@ -120,7 +120,7 @@ In the following, interval $[L, R]$ denotes the set of points of coordinate betw
 0
 ~~~
 
-This sample input satisfies the constraints for subtask 1.
+This sample input satisfies the constraints for subtask $1$.
 
 ### Sample Input 3
 

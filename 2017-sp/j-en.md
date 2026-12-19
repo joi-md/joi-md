@@ -4,7 +4,7 @@ Score: $100$ points
 
 On a sunny day, there was an abduction incident at a crossing in a city. It is suspected that the criminals were Anna and Bruno, and they escaped from the abduction scene by a car. The car was not yet found. The police is searching it even now.
 
-The urban area where the criminals was driving the car is a city of rectangular grid with $H$ streets running in the east-west direction and $W$ streets running in the south-north direction. The distance between two adjacent crossings is 1 kilometer.
+The urban area where the criminals was driving the car is a city of rectangular grid with $H$ streets running in the east-west direction and $W$ streets running in the south-north direction. The distance between two adjacent crossings is $1$ kilometer.
 
 Each street has an integer, the congestion degree. The congestion degree of the $i$-th street ($1 \le i \le H$) from north running in the east-west direction is $A_{i}$, and the congestion degree of the $j$-th street ($1 \le j \le W$) from west running in the south-north direction is $B_{j}$. These $H + W$ values are different from each other. For each street, the congestion degree has the same value at any points on it.
 
@@ -52,7 +52,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-There are 5 subtasks. The score and additional constraints of each subtask are as follows:
+There are $5$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$13$ points]
 
@@ -107,12 +107,12 @@ There are no additional constraints.
 For example, for the third query, the travel distance achieves the maximum value if the criminals moved in the following way:
 
 - They moved east for $1$ kilometer from the crossing of the second street from north and the second street from west.
-- They could move south or north from the crossing of the second street from north and the third street from west. They chose to move south for 1 kilometer.
-- They could move west only from the crossing of the third street from north and the third street from west. They moved west for 1 kilometer.
-- They could move west only from the crossing of the third street from north and the second street from west. They moved west for 1 kilometer.
+- They could move south or north from the crossing of the second street from north and the third street from west. They chose to move south for $1$ kilometer.
+- They could move west only from the crossing of the third street from north and the third street from west. They moved west for $1$ kilometer.
+- They could move west only from the crossing of the third street from north and the second street from west. They moved west for $1$ kilometer.
 - They could not move from the crossing of the third street from north and the first street from west. They stopped moving at that place.
 
-If they moved as above, the travel distance is 4 kilometers.
+If they moved as above, the travel distance is $4$ kilometers.
 
 ### Sample Input 2
 

@@ -46,7 +46,7 @@ Write $Q$ lines to the standard output. In the $k$-th line ($1 \le k \le Q$), ou
 
 ### Subtasks
 
-1. ($4$ points) $N \le 50$ and the number of ‘`?`’ in $S$ is less than or equal to 13.
+1. ($4$ points) $N \le 50$ and the number of ‘`?`’ in $S$ is less than or equal to $13$.
 2. ($7$ points) $N \le 500$.
 3. ($13$ points) $N \le 5\,000$, $Q \le 10$.
 4. ($18$ points) $N \le 5\,000$.
@@ -74,13 +74,13 @@ A??B??C?A
 4
 ~~~
 
-In the first scenario, Chairman K has to assign 1 of the 5 undecided conferences to venue A, 3 to venue B, and 1 to venue C. For example, one possible assignment results in the venue information string “`ABBBBCCAA`”. In this case, the indices $j$ such that the venue for the $j$-th day differs from the venue for the $(j + 1)$-th day are $1, 5, 7$, which means there are $3$ such indices. Since it is impossible to reduce this number to $2$ or fewer, the correct output for the first line is 3.
+In the first scenario, Chairman K has to assign $1$ of the $5$ undecided conferences to venue A, $3$ to venue B, and $1$ to venue C. For example, one possible assignment results in the venue information string “`ABBBBCCAA`”. In this case, the indices $j$ such that the venue for the $j$-th day differs from the venue for the $(j + 1)$-th day are $1, 5, 7$, which means there are $3$ such indices. Since it is impossible to reduce this number to $2$ or fewer, the correct output for the first line is $3$.
 
-In the second scenario, Chairman K has to assign 4 of the 5 undecided conferences to venue A and 1 to venue B. For example, one possible assignment results in the venue information string “`AAABBACAA`”. In this case, the indices $j$ such that the venue for the $j$-th day differs from the venue for the $(j + 1)$-th day are 3, 5, 6, 7, which means there are 4 such indices. Since it is impossible to reduce this number to 3 or fewer, the correct output for the second line is 4.
+In the second scenario, Chairman K has to assign $4$ of the $5$ undecided conferences to venue A and $1$ to venue B. For example, one possible assignment results in the venue information string “`AAABBACAA`”. In this case, the indices $j$ such that the venue for the $j$-th day differs from the venue for the $(j + 1)$-th day are $3, 5, 6, 7$, which means there are $4$ such indices. Since it is impossible to reduce this number to $3$ or fewer, the correct output for the second line is $4$.
 
-In the third scenario, Chairman K has to assign all 5 undecided conferences to venue C. The indices $j$ such that the venue for the $j$-th day differs from the venue for the $(j + 1)$-th day are 1, 3, 4, 8, which means there are 4 such indices. Therefore, the correct output for the third line is 4.
+In the third scenario, Chairman K has to assign all $5$ undecided conferences to venue C. The indices $j$ such that the venue for the $j$-th day differs from the venue for the $(j + 1)$-th day are $1, 3, 4, 8$, which means there are $4$ such indices. Therefore, the correct output for the third line is $4$.
 
-This sample input satisfies the constraints of subtasks 1, 2, 3, 4, 5, and 8.
+This sample input satisfies the constraints of subtasks $1, 2, 3, 4, 5, 8$.
 
 ### Sample Input 2
 
@@ -170,4 +170,4 @@ ACB??B???BCB??B????B?AAA?BBA
 17
 ~~~
 
-This sample input satisfies the constraints of subtasks 1, 2, 4, and 8.
+This sample input satisfies the constraints of subtasks $1, 2, 4, 8$.

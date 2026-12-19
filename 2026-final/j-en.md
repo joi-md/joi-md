@@ -92,26 +92,26 @@ The $q$-th line ($1 \leq q \leq Q$) of the output should contain an integer repr
 0
 ~~~
 
-Regarding the 1st work plan, baker $2$ starting at time $3$ can fulfill the orders of $3$ customers 1, 2, and 3, for example, as follows:
+Regarding the 1st work plan, baker $2$ starting at time $3$ can fulfill the orders of $3$ customers $1, 2, 3$, for example, as follows:
 <ul>
-<li> First, to fulfill customer 1's order, start making a croissant at time $3$ and finish it 2 minutes later at time $5$. (This satisfies the condition to finish by time $T_1 + L = 0 + 6 = 6$.)
-<li> Next, to fulfill customer 2's order, start making a croissant at time $5$ and finish it 2 minutes later at time $7$. (This satisfies the condition to finish by time $T_2 + L = 2 + 6 = 8$.)
-<li> Finally, to fulfill customer 3's order, start making a croissant at time $7$ and finish it 2 minutes later at time $9$. (This satisfies the condition to finish by time $T_3 + L = 3 + 6 = 9$.)
+<li> First, to fulfill customer $1$'s order, start making a croissant at time $3$ and finish it $2$ minutes later at time $5$. (This satisfies the condition to finish by time $T_1 + L = 0 + 6 = 6$.)
+<li> Next, to fulfill customer $2$'s order, start making a croissant at time $5$ and finish it $2$ minutes later at time $7$. (This satisfies the condition to finish by time $T_2 + L = 2 + 6 = 8$.)
+<li> Finally, to fulfill customer $3$'s order, start making a croissant at time $7$ and finish it $2$ minutes later at time $9$. (This satisfies the condition to finish by time $T_3 + L = 3 + 6 = 9$.)
 </ul>
-Customer 4's order is ignored because it arrives after the baker's start time, so it cannot be fulfilled. Thus, a maximum of 3 customers' orders can be fulfilled, so the 1st line outputs 3.
+Customer $4$'s order is ignored because it arrives after the baker's start time, so it cannot be fulfilled. Thus, a maximum of $3$ customers' orders can be fulfilled, so the 1st line outputs $3$.
 
-Regarding the 2nd work plan, baker $1$ starting at time $6$ can fulfill the orders of 2 customers 2 and 3, for example, as follows:
+Regarding the 2nd work plan, baker $1$ starting at time $6$ can fulfill the orders of $2$ customers $2$ and $3$, for example, as follows:
 <ul>
-<li> First, to fulfill customer 3's order, start making a croissant at time $6$ and finish it 1 minute later at time $7$. (This satisfies the condition to finish by time $T_3 + L = 3 + 6 = 9$.)
-<li> Next, to fulfill customer 2's order, start making a croissant at time $7$ and finish it 1 minute later at time $8$. (This satisfies the condition to finish by time $T_2 + L = 2 + 6 = 8$.)
+<li> First, to fulfill customer $3$'s order, start making a croissant at time $6$ and finish it $1$ minute later at time $7$. (This satisfies the condition to finish by time $T_3 + L = 3 + 6 = 9$.)
+<li> Next, to fulfill customer $2$'s order, start making a croissant at time $7$ and finish it $1$ minute later at time $8$. (This satisfies the condition to finish by time $T_2 + L = 2 + 6 = 8$.)
 </ul>
-Customer 4's order is ignored because it arrives after the start time. Also, the order of customer 1, which needs to be finished by time 6, cannot be fulfilled. Thus, a maximum of 2 customers' orders can be fulfilled, so the 2nd line outputs 2.
+Customer $4$'s order is ignored because it arrives after the start time. Also, the order of customer $1$, which needs to be finished by time $6$, cannot be fulfilled. Thus, a maximum of $2$ customers' orders can be fulfilled, so the 2nd line outputs $2$.
 
-Regarding the 3rd work plan, baker $3$ starting at time $3$ can fulfill orders for customers 1 and 3, or customers 2 and 3, but cannot fulfill all orders for customers 1, 2, and 3. They also cannot fulfill the order for customer 4 which arrives after the start time. Thus, a maximum of 2 customers' orders can be fulfilled, so the 3rd line outputs 2.
+Regarding the 3rd work plan, baker $3$ starting at time $3$ can fulfill orders for customers $1$ and $3$, or customers $2$ and $3$, but cannot fulfill all orders for customers $1, 2, 3$. They also cannot fulfill the order for customer $4$ which arrives after the start time. Thus, a maximum of $2$ customers' orders can be fulfilled, so the 3rd line outputs $2$.
 
-Regarding the 4th work plan, baker $4$ starting at time $7$ cannot fulfill any customer's order. Thus, the 4th line outputs 0.
+Regarding the 4th work plan, baker $4$ starting at time $7$ cannot fulfill any customer's order. Thus, the 4th line outputs $0$.
 
-This sample input satisfies the constraints of Subtasks $1,2,5,$ and $6$.
+This sample input satisfies the constraints of Subtasks $1, 2, 5, 6$.
 
 ---
 
@@ -171,6 +171,6 @@ This sample input satisfies the constraints of all the subtasks.
 2
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1,2,5,$ and $6$.
+This sample input satisfies the constraints of Subtasks $1, 2, 5, 6$.
 
 

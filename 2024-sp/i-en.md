@@ -86,7 +86,7 @@ JOI-kun can reach the $13$th step of the staircase in $120$ seconds following th
 
 Since it's not possible to reach the $13$th step of the staircase in less than $120$ seconds, the output is $120$.
 
-This sample input satisfies the constraints of subtasks $1, 2$, and $4$.
+This sample input satisfies the constraints of subtasks $1, 2, 4$.
 
 ---
 
@@ -127,4 +127,4 @@ This sample input satisfies the constraints of subtasks $1, 2$, and $4$.
 55
 ~~~
 
-This sample input satisfies the constraints of subtasks $1, 2$, and $4$.
+This sample input satisfies the constraints of subtasks $1, 2, 4$.

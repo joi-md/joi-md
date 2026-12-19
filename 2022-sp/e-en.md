@@ -12,14 +12,14 @@ Score: $100$ points
 
 ### Problem Statement
 
-In Republic of JOI, there are $N$ airports numbered from 0 to $N - 1$. There are $N - 1$ airline routes numbered from 0 to $N - 2$. The airline route $i$ ($0 \le i \le N - 2$) connects the airport $U_{i}$ and the airport $V_{i}$ bidirectionally. It is possible to travel from any airport to any other airport by connecting several airline routes. For every airport, there are at most 3 airline routes connecting it with another airport.
+In Republic of JOI, there are $N$ airports numbered from $0$ to $N - 1$. There are $N - 1$ airline routes numbered from $0$ to $N - 2$. The airline route $i$ ($0 \le i \le N - 2$) connects the airport $U_{i}$ and the airport $V_{i}$ bidirectionally. It is possible to travel from any airport to any other airport by connecting several airline routes. For every airport, there are at most $3$ airline routes connecting it with another airport.
 
 Benjamin is planning to take a trip in Republic of JOI. On the last day of the trip, he wants to arrive at the airport where the hot spring is located. The amusement park is located at the airport $x$, and the hot spring is located at the airport $y$. Since Benjamin does not know anything about the airline routes, he will communicate with Ali, a staff of the airplane company. Benjamin wants to know the minimum number of airline routes he has to take to travel from the airport where the amusement park is located to the airport where the hot spring is located. Ali knows information of the airplane routes. But Benjamin does not know which airline routes he has to take.
 
-1. Ali sets an ID code for each airport. An ID code is an integer between 0 and $2N + 19$, inclusive.
+1. Ali sets an ID code for each airport. An ID code is an integer between $0$ and $2N + 19$, inclusive.
 2. Benjamin gets the ID code $X$ of the airport where the amusement park is located, and the ID code $Y$ of the airport where the hot spring is located.
-3. Benjamin sends an e-mail message to Ali. The message is a string whose length is exactly equal to 20. Every character of the message is either 0 or 1.
-4. Ali writes a letter to Benjamin. The letter contains a string whose length is between $1$ and $300\,000$, inclusive. Every character of the letter is either 0 or 1.
+3. Benjamin sends an e-mail message to Ali. The message is a string whose length is exactly equal to $20$. Every character of the message is either $0$ or $1$.
+4. Ali writes a letter to Benjamin. The letter contains a string whose length is between $1$ and $300\,000$, inclusive. Every character of the letter is either $0$ or $1$.
 
 Write programs which implement the strategy of Ali, a staff of the airplane company, and the strategy of Benjamin, a traveler. Note that in Step 2, Benjamin can get the ID codes $X, Y$ of the airports where the amusement park and the hot spring are located. However, Benjamin cannot get the airport numbers $x, y$.
 
@@ -37,9 +37,9 @@ The first file is `Ali.cpp`. It should implement Ali’s strategy. It should imp
     - The parameters `U`，`V` are arrays of length $N - 1$. This means `U[i]`，`V[i]` are the airports $U_{i}, V_{i}$ connected by the airline route $i$ ($0 \le i \le N - 2$).
 - `std::string SendA(std::string S)`
     This function implements Ali’s strategy to send a letter to Benjamin. For each scenario (see Grading for details), this function is called exactly once after the function `SendB` (see below) is called.
-    - The parameter `S` is a string of length 20. It is an e-mail message sent by Benjamin to Ali.
+    - The parameter `S` is a string of length $20$. It is an e-mail message sent by Benjamin to Ali.
     - The function `SendA` should return a string. It is a latter written by Ali to Benjamin.
-    - The return value should be a string whose length is between 1 and 300 000, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [5].
+    - The return value should be a string whose length is between $1$ and $300\,000$, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [5].
     - Each character of the return value should be either `0` or `1`. If this condition is not satisfied, your program is judged as Wrong Answer [6].
 
 For each function call to `Init`, the following function should be called once for each airport. In total, it should be called $N$ times.
@@ -60,11 +60,11 @@ The second file is `Benjamin.cpp`. It should implement Benjamin’s strategy. It
     - The parameter `X` is the ID code of the airport where the amusement park is located.
     - The parameter `Y` is the ID code of the airport where the hot spring is located.
     - The function `SendB` should return a string which is the e-mail message sent by Benjamin to Ali.
-    - If the return value is not a string of length 20, your program is judged as Wrong Answer [7].
+    - If the return value is not a string of length $20$, your program is judged as Wrong Answer [7].
     - Each character of the return value should be either `0` or `1`. If this condition is not satisfied, your program is judged as Wrong Answer [8].
 - `int Answer(std::string T)`
     This function should calculate the minimum number of airline routes Benjamin has to take to travel from the airport $x$ to the airport $y$. For each scenario (see Grading for details), this function is called exactly once after the function `SendA` is called.
-    - The parameter `T` is a string whose length is between 1 and 300 000, inclusive. It is the letter sent by Ali to Benjamin.
+    - The parameter `T` is a string whose length is between $1$ and $300\,000$, inclusive. It is the letter sent by Ali to Benjamin.
     - This function should return the minimum number of airline routes Benjamin has to take to travel from the airport $x$ to the airport $y$.
 
 ### Important Notices
@@ -74,7 +74,7 @@ The second file is `Benjamin.cpp`. It should implement Benjamin’s strategy. It
 
 ### Grading
 
-A test case consists of $Q$ scenarios, numbered from 0 to $Q - 1$. The following values are specified for each scenario. For the range of these values, see Constraints.
+A test case consists of $Q$ scenarios, numbered from $0$ to $Q - 1$. The following values are specified for each scenario. For the range of these values, see Constraints.
 
 - The number $N$ of airports in Republic of JOI.
 - The airport number $x$ of the airport where the amusement park is located.
@@ -113,8 +113,8 @@ The sample grader reads the following data from the standard input. The input va
 
 ~~~
 $Q$
-(Input for Scenario 0)
-(Input for Scenario 1)
+(Input for Scenario $0$)
+(Input for Scenario $1$)
 $\vdots$
 (Input for Scenario $Q - 1$)
 ~~~
@@ -162,7 +162,7 @@ Wrong Answer [8]
 - $0 \le y \le N - 1$.
 - $x \ne y$.
 - It is possible to travel from any airport to any other airport by connecting several airline routes.
-- For every airport, there are at most 3 airline routes connecting it with another airport.
+- For every airport, there are at most $3$ airline routes connecting it with another airport.
 
 ### Subtasks
 
@@ -173,7 +173,7 @@ Wrong Answer [8]
 
 If your program is judged as Wrong Answer in any of the scenarios for Subtask 1, your score for this subtask is $0$.
 
-If your program answers all the test cases for Subtask 1 correctly, your score for this subtask is calculated as follows. Here, $L_{1}$ is the maximum length of the strings sent by Ali to Benjamin.
+If your program answers all the test cases for Subtask $1$ correctly, your score for this subtask is calculated as follows. Here, $L_{1}$ is the maximum length of the strings sent by Ali to Benjamin.
 
 <div class="joisc2022-flights-en-table" markdown="1">
 
@@ -189,7 +189,7 @@ If your program answers all the test cases for Subtask 1 correctly, your score f
 
 If your program is judged as Wrong Answer in any of the scenarios for Subtask 2, your score for this subtask is $0$.
 
-If your program answers all the test cases for Subtask 2 correctly, your score for this subtask is calculated as follows. Here, $L_{2}$ is the maximum length of the strings sent by Ali to Benjamin. Note that if $1\,401 \le L_{2}$, your score for this subtask is $0$.
+If your program answers all the test cases for Subtask $2$ correctly, your score for this subtask is calculated as follows. Here, $L_{2}$ is the maximum length of the strings sent by Ali to Benjamin. Note that if $1\,401 \le L_{2}$, your score for this subtask is $0$.
 
 <div class="joisc2022-flights-en-table" markdown="1">
 
@@ -236,9 +236,9 @@ Here is a sample input for the sample grader and corresponding function calls. I
 
 In this sample input, there are $N (= 4)$ airports and three airline routes.
 
-- An airline route connecting the airport 0 with the airport 1.
-- An airline route connecting the airport 1 with the airport 2.
-- An airline route connecting the airport 2 with the airport 3.
+- An airline route connecting the airport $0$ with the airport $1$.
+- An airline route connecting the airport $1$ with the airport $2$.
+- An airline route connecting the airport $2$ with the airport $3$.
 
 Since we need to take at least two airilne routes to travel from the airport $x (= 0)$ to the airport $y (= 2)$, the function `Answer` should return `2`.
 

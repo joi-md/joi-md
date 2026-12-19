@@ -2,9 +2,9 @@ Score: $100$ points
 
 ### Problem Statement
 
-Beaverland consists of $N$ cities, numbered from $1$ to $N$. There are $N - 1$ roads connecting cities. The $i$-th ($1 \le i \le N - 1$) road connects the city $i$ and the city $i+1$ bidirectionally. In Beaverland, they use Byou as the unit of time. Each day in Beaverland is 1 000 000 000 Byous long. The moment $x$ Byous ($0 \le x < 1\,000\,000\,000$) after the beginning of a day is called time $x$. It takes 1 Byou to pass through any of the roads, and the $i$-th road can be passed through only between time $L_{i}$ and time $R_{i}$ every day. Specifically, to pass through the $i$-th road, we must leave the city $i$ or the city $i + 1$ at time $x$ satisfying $L_{i} \le x \le R_{i} - 1$, and must arrive at the other city at time $x + 1$.
+Beaverland consists of $N$ cities, numbered from $1$ to $N$. There are $N - 1$ roads connecting cities. The $i$-th ($1 \le i \le N - 1$) road connects the city $i$ and the city $i+1$ bidirectionally. In Beaverland, they use Byou as the unit of time. Each day in Beaverland is $1\,000\,000\,000$ Byous long. The moment $x$ Byous ($0 \le x < 1\,000\,000\,000$) after the beginning of a day is called time $x$. It takes $1$ Byou to pass through any of the roads, and the $i$-th road can be passed through only between time $L_{i}$ and time $R_{i}$ every day. Specifically, to pass through the $i$-th road, we must leave the city $i$ or the city $i + 1$ at time $x$ satisfying $L_{i} \le x \le R_{i} - 1$, and must arrive at the other city at time $x + 1$.
 
-Bitaro used to be an ordinary Beaver living in Beaverland. However, as he tries to cope with his lateness, he has finally acquired the skill of leaping through time. By using this skill once, he can go back 1 Byou ago. He cannot go back to the day before: if he uses the skill between time 0 and time 1, he will go back to time 0 of the day. He can use this skill only when he is at a city. The position of Bitaro does not change on using the skill.
+Bitaro used to be an ordinary Beaver living in Beaverland. However, as he tries to cope with his lateness, he has finally acquired the skill of leaping through time. By using this skill once, he can go back $1$ Byou ago. He cannot go back to the day before: if he uses the skill between time $0$ and time $1$, he will go back to time $0$ of the day. He can use this skill only when he is at a city. The position of Bitaro does not change on using the skill.
 
 Bitaro gets tired when he uses the skill. To find ways to travel with fewer number of usage of the skill, he decided to do a thought experiment consisting of $Q$ steps. In the $j$-th ($1 \le j \le Q$) step in the thought experiment, he does one of the followings:
 
@@ -29,10 +29,10 @@ $\vdots$
 (Query $Q$)
 ~~~
 
-Here, each (Query j) consists of 4 or 5 integers separated by a space. Let $T_{j}$ be the first integer in it. Then,
+Here, each (Query j) consists of $4$ or $5$ integers separated by a space. Let $T_{j}$ be the first integer in it. Then,
 
-- If $T_{j} = 1$, (Query $j$) consists of 4 integers $T_{j}, P_{j}, S_{j}$ and $E_{j}$. This means that, in the $j$-th step of the thought experiment, the duration in which the $P_{j}$-th road can be passed is changed to the interval between time $S_{j}$ and time $E_{j}$.
-- If $T_{j} = 2$, (Query $j$) consists of 5 integers $T_{j}, A_{j}, B_{j}, C_{j}$ and $D_{j}$. This means that, in the $j$-th step of the thought experiment, your program should compute the minimum number of usage of the skill to be at the city $C_{j}$ at time $D_{j}$ on the day, on the assumption that Bitaro is at the city $A_{j}$ at time $B_{j}$.
+- If $T_{j} = 1$, (Query $j$) consists of $4$ integers $T_{j}, P_{j}, S_{j}$ and $E_{j}$. This means that, in the $j$-th step of the thought experiment, the duration in which the $P_{j}$-th road can be passed is changed to the interval between time $S_{j}$ and time $E_{j}$.
+- If $T_{j} = 2$, (Query $j$) consists of $5$ integers $T_{j}, A_{j}, B_{j}, C_{j}$ and $D_{j}$. This means that, in the $j$-th step of the thought experiment, your program should compute the minimum number of usage of the skill to be at the city $C_{j}$ at time $D_{j}$ on the day, on the assumption that Bitaro is at the city $A_{j}$ at time $B_{j}$.
 
 ### Output
 
@@ -77,11 +77,11 @@ For each step with $T_{j} = 2$, write a line containing the minimum number of us
 4
 ~~~
 
-In the 1st step of the thought experiment, Bitaro moves from the city 1 to the city 2 in 1 Byou, then moves from the city 2 to the city 3 in 1 Byou to be at the city 3 at time 5. Therefore, by using the skill twice, he can be at the city 3 at time 3.
+In the 1st step of the thought experiment, Bitaro moves from the city $1$ to the city $2$ in $1$ Byou, then moves from the city $2$ to the city $3$ in $1$ Byou to be at the city $3$ at time $5$. Therefore, by using the skill twice, he can be at the city $3$ at time $3$.
 
-In the 2nd step of the thought experiment, the duration in which the 2nd road can be passed is changed to the interval between time 0 and time 1.
+In the 2nd step of the thought experiment, the duration in which the 2nd road can be passed is changed to the interval between time $0$ and time $1$.
 
-In the 3rd step of the thought experiment, Bitaro moves from the city 1 to the city 2 in 1 Byou to be at the city 2 at time 4. Then, he uses the skill four times, moves to the city 3 in 1 Byou and wait 2 Byous to be at the city 3 at time 3.
+In the 3rd step of the thought experiment, Bitaro moves from the city $1$ to the city $2$ in $1$ Byou to be at the city $2$ at time $4$. Then, he uses the skill four times, moves to the city $3$ in $1$ Byou and wait $2$ Byous to be at the city $3$ at time $3$.
 
 ### Sample Input 2
 

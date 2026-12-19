@@ -80,7 +80,7 @@ Output a single integer, the minimum initial strength $x$ required for Bitaro to
 </ol>
 </ul>
 
-This sample input satisfies the constraints of Subtasks $1,2,3$ and $5$.
+This sample input satisfies the constraints of Subtasks $1, 2, 3, 5$.
 
 ---
 
@@ -110,7 +110,7 @@ This sample input satisfies the constraints of Subtasks $1,2,3$ and $5$.
 </ol>
 </ul>
 
-This sample input satisfies the constraints of Subtasks $1,2,3$ and $5$.
+This sample input satisfies the constraints of Subtasks $1, 2, 3, 5$.
 
 ---
 
@@ -146,6 +146,6 @@ This sample input satisfies the constraints of all the subtasks.
 0
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1,2,3$ and $5$.
+This sample input satisfies the constraints of Subtasks $1, 2, 3, 5$.
 
 

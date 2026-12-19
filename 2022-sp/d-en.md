@@ -68,7 +68,7 @@ mississippi
 88
 ~~~
 
-By performing the following operations, we can input `mississippi` by $88$ unit time. Since it is the least amount of time needed to input `mississippi`, output 88.
+By performing the following operations, we can input `mississippi` by $88$ unit time. Since it is the least amount of time needed to input `mississippi`, output $88$.
 
 <div class="joisc2022-copypaste3-en-table" markdown="1">
 
@@ -91,7 +91,7 @@ By performing the following operations, we can input `mississippi` by $88$ unit 
 
 </div>
 
-This sample input satisfies the constraints of Subtasks $3$, $4$, $5$, $6$.
+This sample input satisfies the constraints of Subtasks $3, 4, 5, 6$.
 
 ### Sample Input 2
 
@@ -109,7 +109,7 @@ aaaaaaaaaaaaaaaa
 9
 ~~~
 
-By performing the following operations, we can input `aaaaaaaaaaaaaaaa` by $9$ unit time. Since it is the least amount of time needed to input `aaaaaaaaaaaaaaaa`, output 9.
+By performing the following operations, we can input `aaaaaaaaaaaaaaaa` by $9$ unit time. Since it is the least amount of time needed to input `aaaaaaaaaaaaaaaa`, output $9$.
 
 <div class="joisc2022-copypaste3-en-table" markdown="1">
 
@@ -128,7 +128,7 @@ By performing the following operations, we can input `aaaaaaaaaaaaaaaa` by $9$ u
 
 </div>
 
-This sample input satisfies the constraints of Subtasks $2$, $3$, $4$, $5$, $6$.
+This sample input satisfies the constraints of Subtasks $2, 3, 4, 5, 6$.
 
 ### Sample Input 3
 
@@ -146,7 +146,7 @@ aababbbababbbaabbb
 8060200000
 ~~~
 
-This sample input satisfies the constraints of Subtasks $3$, $4$, $5$, $6$.
+This sample input satisfies the constraints of Subtasks $3, 4, 5, 6$.
 
 <style>
 .joisc2022-copypaste3-en-table { position:relative;max-width:100%;overflow-x:auto;margin:1em 0; }

@@ -4,11 +4,11 @@ Score: $100$ points
 
 IOI Farm is an agricultural farm growing apples. It is famous for being located around a large circular lake.
 
-In IOI Farm, there are $N$ employees, numbered from 1 to $N$. There are $M$ apple trees, numbered from 1 to $M$. The perimeter of the lake is $L$ meter.
+In IOI Farm, there are $N$ employees, numbered from $1$ to $N$. There are $M$ apple trees, numbered from $1$ to $M$. The perimeter of the lake is $L$ meter.
 
 In the beginning, the employee $i$ ($1 \le i \le N$) is waiting at the distance of $A_{i}$ meter from the northernmost point of the lake, in the clockwise direction. The values of $A_{i}$ ($1 \le i \le N$) are distinct. The apple tree $j$ ($1 \le j \le M$) is grown up at the distance of $B_{j}$ meter from the northernmost point of the lake, in the clockwise direction. The values of $B_{j}$ ($1 \le j \le M$) are distinct. Moreover, there is no apple tree at the initial position of any employee.
 
-Due to a special breed improvement of the apple trees in IOI Farm, every apple tree can have at most one apple at the same time. Moreover, if an apple is harvested from the apple tree, it will have a new apple exactly after $C$ seconds. At time 0, every apple tree has an apple, and every employee starts walking around the lake in the clockwise direction. The speed of every employee is $1$ meter per second. If an employee arrives at an apple tree with an apple, then the employee will always harvest it (If an apple tree has a new apple at the same time when an employee arrives there, then the employee will harvest it too). We ignore the time it takes for an employee to harvest an apple.
+Due to a special breed improvement of the apple trees in IOI Farm, every apple tree can have at most one apple at the same time. Moreover, if an apple is harvested from the apple tree, it will have a new apple exactly after $C$ seconds. At time $0$, every apple tree has an apple, and every employee starts walking around the lake in the clockwise direction. The speed of every employee is $1$ meter per second. If an employee arrives at an apple tree with an apple, then the employee will always harvest it (If an apple tree has a new apple at the same time when an employee arrives there, then the employee will harvest it too). We ignore the time it takes for an employee to harvest an apple.
 
 President K is an stock holder of IOI Farm. Since you are a manager of IOI Farm, President K asked you to report on the efficiency of the employees. More precisely, President K wants to know the following $Q$ values.
 
@@ -77,13 +77,13 @@ Write $Q$ lines to the standard output. In the $k$-th line ($1 \le k \le Q$), ou
 1
 ~~~
 
-- At time 1, the employee 2 harvests an apple from the apple tree 2, and the employee 3 harvests an apple from the apple tree 1.
+- At time $1$, the employee $2$ harvests an apple from the apple tree $2$, and the employee $3$ harvests an apple from the apple tree $1$.
 - At time $3$, the employee $2$ arrives at the apple tree $1$. Since it has no apple at that time, the employee does no harvest an apple.
-- At time 4, the employee 1 harvests an apple from the apple tree 2.
-- At time 6, the employee 1 harvests an apple from the apple tree 1. The employee 3 arrives at the apple tree 2, but does not harvest an apple since the apple tree has no apple at that time.
-- At time 8, the employee 2 harvests an apple from the apple tree 2. The employee 3 arrives at the apple tree 1, but does not harvest an apple since the apple tree has no apple at that time.
+- At time $4$, the employee $1$ harvests an apple from the apple tree $2$.
+- At time $6$, the employee $1$ harvests an apple from the apple tree $1$. The employee $3$ arrives at the apple tree $2$, but does not harvest an apple since the apple tree has no apple at that time.
+- At time $8$, the employee $2$ harvests an apple from the apple tree $2$. The employee $3$ arrives at the apple tree $1$, but does not harvest an apple since the apple tree has no apple at that time.
 
-As the number of apples harvested by the employee 1 until time 7 (including an apple harvested at time 7) is 2, output 2 in the first line.
+As the number of apples harvested by the employee $1$ until time $7$ (including an apple harvested at time $7$) is $2$, output $2$ in the first line.
 
 ### Sample Input 2
 

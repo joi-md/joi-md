@@ -118,7 +118,7 @@ In this sample, the color of each cell in the grid will be as follows:
 
 The color number painted on the largest number of cells is $5$, which appears on $4$ cells. Thus, print $5$ and $4$ in this order, separated by a space.
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, and $5$.
+This sample input satisfies the constraints of Subtasks $1, 2, 5$.
 
 ---
 
@@ -160,7 +160,7 @@ In this sample, the color of each cell in the grid will be as follows:
 
 The color numbers painted on the largest number of cells are $7$ and $8$, each painted on $3$ cells. In this case, output the larger color number, $8$, followed by the number of cells, $3$, separated by a space.
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, $4$, and $5$.
+This sample input satisfies the constraints of Subtasks $1, 2, 4, 5$.
 
 ---
 
@@ -178,4 +178,4 @@ This sample input satisfies the constraints of Subtasks $1$, $2$, $4$, and $5$.
 2 10
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, $3$, and $5$.
+This sample input satisfies the constraints of Subtasks $1, 2, 3, 5$.

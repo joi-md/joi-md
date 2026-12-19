@@ -71,7 +71,7 @@ Write $Q$ lines to the standard output. The $j$-th line ($1 \le j \le Q$) should
 99
 ~~~
 
-The antenna 1 and the antenna 2 are not in communication, so the answer to the 1st complaint is $-1$.
+The antenna $1$ and the antenna $2$ are not in communication, so the answer to the 1st complaint is $-1$.
 
 The pair of antennas in communication which has the maximum communication cost for the 2nd, 3rd, 4th and 5th complaint is $(2, 3)$, $(1, 3)$, $(1, 3)$, and $(4, 5)$, respectively.
 
@@ -109,4 +109,4 @@ The pair of antennas in communication which has the maximum communication cost f
 806460109
 ~~~
 
-This sample input satisfies the constraints for Subtask 3.
+This sample input satisfies the constraints for Subtask $3$.

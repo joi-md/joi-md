@@ -2,9 +2,9 @@ Score: $100$ points
 
 ### Problem Statement
 
-There are $N$ towns in JOI Kingdom, numbered from 1 to $N$. There are $N - 1$ roads connecting towns. The $i$-th road ($1 \le i \le N - 1$) connects the town $A_{i}$ and the town $B_{i}$. Every road can be passed through in either direction. You can travel from any town to any other town using some roads.
+There are $N$ towns in JOI Kingdom, numbered from $1$ to $N$. There are $N - 1$ roads connecting towns. The $i$-th road ($1 \le i \le N - 1$) connects the town $A_{i}$ and the town $B_{i}$. Every road can be passed through in either direction. You can travel from any town to any other town using some roads.
 
-Currently, JOI Kingdom is divided into $K$ cities, numbered from 1 to $K$. The town $j$ ($1 \le j \le N$) belongs to the city $C_{j}$. Every city contains at least one town.
+Currently, JOI Kingdom is divided into $K$ cities, numbered from $1$ to $K$. The town $j$ ($1 \le j \le N$) belongs to the city $C_{j}$. Every city contains at least one town.
 
 President K is the king of JOI Kingdom. He will choose one city as the capital city. For security reasons, the capital city must satisfy the following condition.
 
@@ -80,9 +80,9 @@ Write one line to the standard output. Output the minimum number of merging citi
 1
 ~~~
 
-In Sample Input 1, for example, you merge the city 3 and the city 1, choosing $(x, y) = (1, 3)$. Then you can choose the city 1 as the capital city. Initially, you cannot choose any city as the capital city. Thus the minimum number of merging cities is 1.
+In Sample Input 1, for example, you merge the city $3$ and the city $1$, choosing $(x, y) = (1, 3)$. Then you can choose the city $1$ as the capital city. Initially, you cannot choose any city as the capital city. Thus the minimum number of merging cities is $1$.
 
-Sample Input 1 satisfies the constraints for Subtasks 1, 2 and 4.
+Sample Input 1 satisfies the constraints for Subtasks $1, 2, 4$.
 
 ### Sample Input 2
 
@@ -111,7 +111,7 @@ Sample Input 1 satisfies the constraints for Subtasks 1, 2 and 4.
 1
 ~~~
 
-Sample Input 2 satisfies the constraints for Subtasks 1, 2, 3 and 4.
+Sample Input 2 satisfies the constraints for Subtasks $1, 2, 3, 4$.
 
 ### Sample Input 3
 
@@ -148,4 +148,4 @@ Sample Input 2 satisfies the constraints for Subtasks 1, 2, 3 and 4.
 2
 ~~~
 
-Sample Input 3 satisfies the constraints of Subtasks 1, 2 and 4.
+Sample Input 3 satisfies the constraints of Subtasks $1, 2, 4$.

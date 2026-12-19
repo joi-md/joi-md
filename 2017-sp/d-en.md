@@ -2,9 +2,9 @@ Score: $100$ points
 
 ### Problem Statement
 
-In Republic of JOI, there are $N$ stations numbered from 1 to $N$. They are located clockwise on a circular railway in order.
+In Republic of JOI, there are $N$ stations numbered from $1$ to $N$. They are located clockwise on a circular railway in order.
 
-There are $N$ types of train tickets numbered from $1$ to $N$. By using one ticket of type $i$ ($1 \le i \le N - 1$), one person can travel from the station $i$ to the station $i + 1$, or from the station $i + 1$ to the station $i$. By using one ticket of type $N$, one person can travel from the station 1 to the station $N$, or from the station $N$ to the station 1. We can only buy a package of $N$ tickets consisting of one ticket for each type.
+There are $N$ types of train tickets numbered from $1$ to $N$. By using one ticket of type $i$ ($1 \le i \le N - 1$), one person can travel from the station $i$ to the station $i + 1$, or from the station $i + 1$ to the station $i$. By using one ticket of type $N$, one person can travel from the station $1$ to the station $N$, or from the station $N$ to the station $1$. We can only buy a package of $N$ tickets consisting of one ticket for each type.
 
 You are working at a travel agency in Republic of JOI. Your task is to arrange tickets for customers.
 
@@ -40,7 +40,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-There are 5 subtasks. The score and additional constraints of each subtask are as follows:
+There are $5$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$10$ points]
 
@@ -108,7 +108,7 @@ You need three tickets for each type if people travel in the following way:
 
 Hence it is enough to buy three packages of tickets.
 
-We output 3 because it is impossible to travel if you buy only two packages.
+We output $3$ because it is impossible to travel if you buy only two packages.
 
 ### Sample Input 3
 
@@ -127,8 +127,8 @@ We output 3 because it is impossible to travel if you buy only two packages.
 
 For example, you buy two packages of tickets, and distribute them in the following way:
 
-- Give tickets $1$, $2$, $3$ to the person who wants to travel from the station 1 to the station 4.
-- Give tickets $1$, $6$, $5$ to the person who wants to travel from the station 2 to the station 5.
-- Give tickets $3$, $4$, $5$ to the person who wants to travel from the station 3 to the station 6.
+- Give tickets $1$, $2$, $3$ to the person who wants to travel from the station $1$ to the station $4$.
+- Give tickets $1$, $6$, $5$ to the person who wants to travel from the station $2$ to the station $5$.
+- Give tickets $3$, $4$, $5$ to the person who wants to travel from the station $3$ to the station $6$.
 
-We output 2 because it is impossible to travel if you buy one package only.
+We output $2$ because it is impossible to travel if you buy one package only.

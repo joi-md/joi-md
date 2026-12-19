@@ -10,10 +10,10 @@ The cautious Bitaro decided to run a simulation to prepare for actual emergency 
 
 The ambulances transport patients according to the following rules:
 
-- Each ambulance can start moving at time 0 or later. It repeats the following (possibly 0 times): depart from its hospital, move to the patient’s location, pick up the patient, and then return to the hospital to drop off the patient.
-- Each ambulance can carry at most 1 patient at a time.
+- Each ambulance can start moving at time $0$ or later. It repeats the following (possibly $0$ times): depart from its hospital, move to the patient’s location, pick up the patient, and then return to the hospital to drop off the patient.
+- Each ambulance can carry at most $1$ patient at a time.
 - Each ambulance can only transport patients to the hospital where it was initially stationed. Patients cannot be dropped off at any location other than a hospital.
-- Each ambulance moves to an adjacent cell (up, down, left, or right) in 1 unit of time. The time taken to pick up and drop off a patient can be ignored.
+- Each ambulance moves to an adjacent cell (up, down, left, or right) in $1$ unit of time. The time taken to pick up and drop off a patient can be ignored.
 - Ambulances from different hospitals may occupy the same cell at the same time.
 
 Unfortunately, Bitaro was unable to determine the outcome of his envisioned scenario, so he has asked you to investigate it on his behalf.
@@ -74,7 +74,7 @@ Yes
 
 By transporting the 1st and 2nd patients to the hospital at $(1, 1)$, the 3rd patient to the hospital at $(1, 6)$, and the 4th patient to the hospital at $(6, 6)$, all patients can be transported to a hospital by time $8$, so the output is `Yes`.
 
-For example, if the ambulance stationed at the hospital in $(1, 1)$ moves in the following order, it can transport both the 1st and 2nd patients to the hospital by time 8.
+For example, if the ambulance stationed at the hospital in $(1, 1)$ moves in the following order, it can transport both the 1st and 2nd patients to the hospital by time $8$.
 
 <div class="joisp2025-ambulance-en-table" markdown="1">
 
@@ -92,7 +92,7 @@ For example, if the ambulance stationed at the hospital in $(1, 1)$ moves in the
 
 </div>
 
-This sample input satisfies the constraints of subtasks $1, 2, 3, 4, 6$ and 7.
+This sample input satisfies the constraints of subtasks $1, 2, 3, 4, 6, 7$.
 
 ### Sample Input 2
 
@@ -111,7 +111,7 @@ This sample input satisfies the constraints of subtasks $1, 2, 3, 4, 6$ and 7.
 No
 ~~~
 
-Since it is not possible to transport all patients to a hospital by time 19, the output is `No`.
+Since it is not possible to transport all patients to a hospital by time $19$, the output is `No`.
 
 This sample input satisfies the constraints of all subtasks.
 
@@ -134,7 +134,7 @@ This sample input satisfies the constraints of all subtasks.
 Yes
 ~~~
 
-This sample input satisfies the constraints of subtasks $1, 2, 3, 4, 6$ and 7.
+This sample input satisfies the constraints of subtasks $1, 2, 3, 4, 6, 7$.
 
 ### Sample Input 4
 
@@ -163,7 +163,7 @@ This sample input satisfies the constraints of subtasks $1, 2, 3, 4, 6$ and 7.
 No
 ~~~
 
-This sample input satisfies the constraints of subtasks $4, 6$ and 7.
+This sample input satisfies the constraints of subtasks $4, 6, 7$.
 
 <style>
 .joisp2025-ambulance-en-table { position:relative; max-width:100%;overflow-x:auto;margin:1em 0; }

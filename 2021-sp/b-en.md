@@ -2,14 +2,14 @@ Score: $100$ points
 
 ### Problem Statement
 
-JOI Kingdom is represented by a $xy$-plane. There are $N$ houses in JOI Kingdom numbered from 1 to $N$. The coordinate of the house $i$ ($1 \le i \le N$) is $(X_{i}, Y_{i})$. Different houses have different coordinates. A citizen lives in each house. The citizen in the house $i$ is called the citizen $i$.
+JOI Kingdom is represented by a $xy$-plane. There are $N$ houses in JOI Kingdom numbered from $1$ to $N$. The coordinate of the house $i$ ($1 \le i \le N$) is $(X_{i}, Y_{i})$. Different houses have different coordinates. A citizen lives in each house. The citizen in the house $i$ is called the citizen $i$.
 
-A long holiday season begins in JOI Kingdom. At time 0, every citizen leaves the house, and starts traveling. In the beginning, every citizen chooses one of ‘east’, ‘west’, ‘south’, ‘north’, which is the direction for traveling. The citizens will travel in the following way.
+A long holiday season begins in JOI Kingdom. At time $0$, every citizen leaves the house, and starts traveling. In the beginning, every citizen chooses one of ‘east’, ‘west’, ‘south’, ‘north’, which is the direction for traveling. The citizens will travel in the following way.
 
-- If the citizen $i$ chooses ‘east’, the citizen moves along the $x$-axis toward the positive direction with speed 1. In other words, at time $t$ ($t \ge0$), the coordinates of the citizen $i$ becomes $(X_{i} + t, Y_{i})$.
-- If the citizen $i$ chooses ‘west’, the citizen moves along the $x$-axis toward the negative direction with speed 1. In other words, at time $t$ ($t \ge0$), the coordinates of the citizen $i$ becomes $(X_{i} - t, Y_{i})$.
-- If the citizen $i$ chooses ‘south’, the citizen moves along the $y$-axis toward the negative direction with speed 1. In other words, at time $t$ ($t \ge0$), the coordinates of the citizen $i$ becomes $(X_{i}, Y_{i} - t)$.
-- If the citizen $i$ chooses ‘north’, the citizen moves along the $y$-axis toward the positive direction with speed 1. In other words, at time $t$ ($t \ge0$), the coordinates of the citizen $i$ becomes $(X_{i}, Y_{i} + t)$.
+- If the citizen $i$ chooses ‘east’, the citizen moves along the $x$-axis toward the positive direction with speed $1$. In other words, at time $t$ ($t \ge0$), the coordinates of the citizen $i$ becomes $(X_{i} + t, Y_{i})$.
+- If the citizen $i$ chooses ‘west’, the citizen moves along the $x$-axis toward the negative direction with speed $1$. In other words, at time $t$ ($t \ge0$), the coordinates of the citizen $i$ becomes $(X_{i} - t, Y_{i})$.
+- If the citizen $i$ chooses ‘south’, the citizen moves along the $y$-axis toward the negative direction with speed $1$. In other words, at time $t$ ($t \ge0$), the coordinates of the citizen $i$ becomes $(X_{i}, Y_{i} - t)$.
+- If the citizen $i$ chooses ‘north’, the citizen moves along the $y$-axis toward the positive direction with speed $1$. In other words, at time $t$ ($t \ge0$), the coordinates of the citizen $i$ becomes $(X_{i}, Y_{i} + t)$.
 
 Unfortunately, at time $0$, the citizen $1$ is infected with IOI fever, which is a newly discovered infectious disease. At time $0$, there are no infected people other than the citizen $1$. The IOI fever is transmitted among citizens in the following way.
 
@@ -73,13 +73,13 @@ In this sample input, the positions of the houses are as follows.
 
 <p><img src="https://img.atcoder.jp/joisc2021/fever-en-p3-1.png" alt="Figure" style="max-width:100%;height:auto;"></p>
 
-For example, assume that the citizen 1 chooses ‘east’ and the citizen 2 chooses ‘west.’
+For example, assume that the citizen $1$ chooses ‘east’ and the citizen $2$ chooses ‘west.’
 
-Then, at any time, the coordinates of citizens $1$ and $2$ are different. Thus the citizen $2$ will not be infected. Therefore the citizen 1 is the only infected citizen at time $10^{100}$. The number of infected citizens is 1.
+Then, at any time, the coordinates of citizens $1$ and $2$ are different. Thus the citizen $2$ will not be infected. Therefore the citizen $1$ is the only infected citizen at time $10^{100}$. The number of infected citizens is $1$.
 
-Regardless of the choices of the directions of the citizens 1 and 2, the number of infected citizens cannot be larger than 1. Hence the largest possible number of infected citizens is 1, and output 1.
+Regardless of the choices of the directions of the citizens $1$ and $2$, the number of infected citizens cannot be larger than $1$. Hence the largest possible number of infected citizens is $1$, and output $1$.
 
-This sample input satisfies the constraints of Subtasks 1, 2, 3, 4, 5, 6, 7.
+This sample input satisfies the constraints of Subtasks $1, 2, 3, 4, 5, 6, 7$.
 
 ### Sample Input 2
 
@@ -102,13 +102,13 @@ In this sample input, the positions of the houses are as follows.
 
 For example, assume that the citizen $1$ chooses ‘east,’ the citizen $2$ chooses ‘north,’ the citizen $3$ chooses ‘west.’ Then the IOI fever is transmitted among citizens in the following way.
 
-- At time 0, the citizen 1 is the only infected citizen.
-- At time 1, the coordinates of the citizens $1$, $2$, $3$ are $(2, 2)$, $(2, 2)$, $(3, 3)$, respectively. The coordinates of the citizens 1 and 2 are the same. At that time, the citizen 1 is infected with IOI fever, and the citizen 2 is not infected with IOI fever. Hence the citizen 2 becomes infected with IOI fever.
-- At time 2, the coordinates of the citizens $1$, $2$, $3$ are $(3, 2)$, $(2, 3)$, $(2, 3)$, respectively. The coordinates of the citizens 2 and 3 are the same. At that time, the citizen 2 is infected with IOI fever, and the citizen 3 is not infected with IOI fever. Hence the citizen 3 becomes infected with IOI fever.
+- At time $0$, the citizen $1$ is the only infected citizen.
+- At time $1$, the coordinates of the citizens $1$, $2$, $3$ are $(2, 2)$, $(2, 2)$, $(3, 3)$, respectively. The coordinates of the citizens $1$ and $2$ are the same. At that time, the citizen $1$ is infected with IOI fever, and the citizen $2$ is not infected with IOI fever. Hence the citizen $2$ becomes infected with IOI fever.
+- At time $2$, the coordinates of the citizens $1$, $2$, $3$ are $(3, 2)$, $(2, 3)$, $(2, 3)$, respectively. The coordinates of the citizens $2$ and $3$ are the same. At that time, the citizen $2$ is infected with IOI fever, and the citizen $3$ is not infected with IOI fever. Hence the citizen $3$ becomes infected with IOI fever.
 
-Finally, the number of infected citizens becomes 3. Since it is the largest possible value, output 3.
+Finally, the number of infected citizens becomes $3$. Since it is the largest possible value, output $3$.
 
-This sample input satisfies the constraints of Subtasks 1, 2, 4, 5, 6, 7.
+This sample input satisfies the constraints of Subtasks $1, 2, 4, 5, 6, 7$.
 
 ### Sample Input 3
 
@@ -124,14 +124,14 @@ This sample input satisfies the constraints of Subtasks 1, 2, 4, 5, 6, 7.
 2
 ~~~
 
-Assume that the citizen 1 chooses ‘north’ and the citizen 2 chooses ‘south.’ Then the IOI fever is transmitted among citizens in the following way.
+Assume that the citizen $1$ chooses ‘north’ and the citizen $2$ chooses ‘south.’ Then the IOI fever is transmitted among citizens in the following way.
 
-- At time 0, the citizen 1 is the only infected citizen.
-- At time $0.5$, both of the coordinates of the citizens $1$, $2$ are $(20, 20.5)$. At that time, the citizen 1 is infected with IOI fever, and the citizen 2 is not infected with IOI fever. Hence the citizen 2 becomes infected with IOI fever.
+- At time $0$, the citizen $1$ is the only infected citizen.
+- At time $0.5$, both of the coordinates of the citizens $1$, $2$ are $(20, 20.5)$. At that time, the citizen $1$ is infected with IOI fever, and the citizen $2$ is not infected with IOI fever. Hence the citizen $2$ becomes infected with IOI fever.
 
-Finally, the number of infected citizens becomes 2. Since it is the largest possible value, output 2.
+Finally, the number of infected citizens becomes $2$. Since it is the largest possible value, output $2$.
 
-This sample input satisfies the constraints of Subtasks 5, 7.
+This sample input satisfies the constraints of Subtasks $5, 7$.
 
 ### Sample Input 4
 
@@ -160,7 +160,7 @@ This sample input satisfies the constraints of Subtasks 5, 7.
 9
 ~~~
 
-This sample input satisfies the constraints of Subtasks 2, 4, 5, 6, 7.
+This sample input satisfies the constraints of Subtasks $2, 4, 5, 6, 7$.
 
 ### Sample Input 5
 
@@ -204,4 +204,4 @@ This sample input satisfies the constraints of Subtasks 2, 4, 5, 6, 7.
 11
 ~~~
 
-This sample input satisfies the constraints of Subtasks 4, 5, 6, 7.
+This sample input satisfies the constraints of Subtasks $4, 5, 6, 7$.

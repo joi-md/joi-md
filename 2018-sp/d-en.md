@@ -14,7 +14,7 @@ Kukai wants to read the whole sutra as fast as possible. However, how many days 
 
 ### Task
 
-Given the number of sentences $N$ and an integer $K$, calculate the number of possible ways of integers on the sentences that takes Kukai exactly $K$ days to finish reading, if he reads optimally, modulo 1 000 000 007.
+Given the number of sentences $N$ and an integer $K$, calculate the number of possible ways of integers on the sentences that takes Kukai exactly $K$ days to finish reading, if he reads optimally, modulo $1\,000\,000\,007$.
 
 ### Input
 
@@ -24,7 +24,7 @@ Read the following data from the standard input.
 
 ### Output
 
-Print the number of possible ways of integers on the sentences that takes Kukai exactly $K$ days to finish reading, if he reads optimally, modulo 1 000 000 007.
+Print the number of possible ways of integers on the sentences that takes Kukai exactly $K$ days to finish reading, if he reads optimally, modulo $1\,000\,000\,007$.
 
 ### Constraints
 
@@ -35,7 +35,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-There are 4 subtasks. The score and additional constraints of each subtask are as follows:
+There are $4$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$4$ points]
 
@@ -67,12 +67,12 @@ There are no additional constraints.
 4
 ~~~
 
-There are 4 possible ways of integers on the sentences that takes him 2 days to finish reading.
+There are $4$ possible ways of integers on the sentences that takes him $2$ days to finish reading.
 
-- The first sentence has 1, the next sentence has 3 and the last sentence has 2. He reads the first two sentences (numbered 1 and 3 each) on the first day, and the last sentence (numbered 2) on the second day.
-- The first sentence has 2, the next sentence has 1 and the last sentence has 3.
-- The first sentence has 2, the next sentence has 3 and the last sentence has 1.
-- The first sentence has 3, the next sentence has 1 and the last sentence has 2.
+- The first sentence has $1$, the next sentence has $3$ and the last sentence has $2$. He reads the first two sentences (numbered $1$ and $3$ each) on the first day, and the last sentence (numbered $2$) on the second day.
+- The first sentence has $2$, the next sentence has $1$ and the last sentence has $3$.
+- The first sentence has $2$, the next sentence has $3$ and the last sentence has $1$.
+- The first sentence has $3$, the next sentence has $1$ and the last sentence has $2$.
 
 ### Sample Input 2
 

@@ -6,7 +6,7 @@ In the JOI plain, people are living with dragons.
 
 The JOI plain is a wide coordinate plane with $X$ and $Y$ coordinates. The point with $X$-coordinate $x$ and $Y$-coordinate $y$ is denoted by $(x, y)$.
 
-There are $N$ dragons in the JOI plain, numbered from $1$ to $N$. There are $M$ tribes of dragons. The tribes are numbered from 1 to $M$. The dragon $i$ ($1 \le i \le N$) is always staying at the point ($A_{i}, B_{i}$) in the JOI plain, and its tribe is $C_{i}$. It is not always the case that dragons of all kinds live in the JOI plain.
+There are $N$ dragons in the JOI plain, numbered from $1$ to $N$. There are $M$ tribes of dragons. The tribes are numbered from $1$ to $M$. The dragon $i$ ($1 \le i \le N$) is always staying at the point $(A_{i}, B_{i})$ in the JOI plain, and its tribe is $C_{i}$. It is not always the case that dragons of all kinds live in the JOI plain.
 
 In the JOI plain, there are two villages of human beings at the points $(D_{1}, E_{1})$, $(D_{2}, E_{2})$. The two villages are connected by a road, which is a line segment connecting the two points of the villages.
 
@@ -25,7 +25,7 @@ Given the information of the dragons and the villages of human beings and a list
 Read the following data from the standard input.
 
 - The first line of input contains two space separated integers $N, M$. This means there are $N$ dragons in the JOI plain, and there are $M$ tribes of dragons.
-- The $i$-th line ($1 \le i \le N$) of the following $N$ lines contains three space separated integers $A_{i}, B_{i},C_{i}$. This means the dragon $i$ ($1 \le i \le N$) is staying at the point ($A_{i}, B_{i}$) in the JOI plain, and its tribe is $C_{i}$.
+- The $i$-th line ($1 \le i \le N$) of the following $N$ lines contains three space separated integers $A_{i}, B_{i},C_{i}$. This means the dragon $i$ ($1 \le i \le N$) is staying at the point $(A_{i}, B_{i})$ in the JOI plain, and its tribe is $C_{i}$.
 - The following line contains four space separated integers $D_{1}, E_{1}, D_{2}, E_{2}$. This means there are two villages of human beings at the points $(D_{1}, E_{1})$, $(D_{2}, E_{2})$ in the JOI plain.
 - The following line contains an integer $Q$, the number of possible conflicts between tribes of dragons.
 - The $j$-th line ($1 \le j \le Q$) of the following $Q$ lines contains two space separated integers $F_{j},G_{j}$. This means, in the $j$-th possible conflict, the tribe $F_{j}$ gets hostile to the tribe $G_{j}$.
@@ -47,7 +47,7 @@ All input data satisfy the following conditions.
 - $-1\,000\,000\,000 \le E_{1} \le 1\,000\,000\,000$.
 - $-1\,000\,000\,000 \le D_{2} \le 1\,000\,000\,000$.
 - $-1\,000\,000\,000 \le E_{2} \le 1\,000\,000\,000$.
-- The $N+2$ points $(A_1,B_1)$, $\ldots$, $(A_N,B_N)$, $(D_1,E_1)$, and $(D_2,E_2)$ are different from each other. No three of them lie on a straight line.
+- The $N+2$ points $(A_1, B_1), \ldots, (A_N, B_N), (D_1, E_1)$, and $(D_2,E_2)$ are different from each other. No three of them lie on a straight line.
 - $1 \le Q \le 100\,000$.
 - $1 \le F_{j} \le M$ ($1 \le j \le Q$).
 - $1 \le G_{j} \le M$ ($1 \le j \le Q$).
@@ -56,7 +56,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-There are 3 subtasks. The score and additional constraints of each subtask are as follows:
+There are $3$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$15$ points]
 
@@ -95,19 +95,19 @@ There are no additional constraints.
 
 In the first conflict between tribes, the following are satisfied:
 
-- The ball of fire launched by the dragon 1 toward the dragon 3 does not come across the road.
-- The ball of fire launched by the dragon 1 toward the dragon 4 does not come across the road.
-- The ball of fire launched by the dragon 2 toward the dragon 3 comes across the road.
-- The ball of fire launched by the dragon 2 toward the dragon 4 does not come across the road.
+- The ball of fire launched by the dragon $1$ toward the dragon $3$ does not come across the road.
+- The ball of fire launched by the dragon $1$ toward the dragon $4$ does not come across the road.
+- The ball of fire launched by the dragon $2$ toward the dragon $3$ comes across the road.
+- The ball of fire launched by the dragon $2$ toward the dragon $4$ does not come across the road.
 
 Hence one ball of fire comes across the road.
 
 In the second conflict between tribes, the following are satisfied:
 
-- The ball of fire launched by the dragon 3 toward the dragon 1 comes across the road.
-- The ball of fire launched by the dragon 3 toward the dragon 2 comes across the road.
-- The ball of fire launched by the dragon 4 toward the dragon 1 does not come across the road.
-- The ball of fire launched by the dragon 4 toward the dragon 2 does not come across the road.
+- The ball of fire launched by the dragon $3$ toward the dragon $1$ comes across the road.
+- The ball of fire launched by the dragon $3$ toward the dragon $2$ comes across the road.
+- The ball of fire launched by the dragon $4$ toward the dragon $1$ does not come across the road.
+- The ball of fire launched by the dragon $4$ toward the dragon $2$ does not come across the road.
 
 Hence two balls of fire come across the road.
 

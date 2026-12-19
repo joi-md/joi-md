@@ -8,7 +8,7 @@ Some time ago, President K had a string $S$ of length $N$ consisting of lower ca
 
 Here, $T_{A_{j}} \le T_{B_{j}}$ means either $T_{A_{j}}$ is equal to $T_{B_{j}}$, or $T_{A_{j}}$ is smaller than $T_{B_{j}}$ in the lexicographic order (alphabetical order).
 
-Write a program which, given information on the string $S$ remembered by President K, calculates the number of strings $S$ modulo 1 000 000 007 which do not contradict given information.
+Write a program which, given information on the string $S$ remembered by President K, calculates the number of strings $S$ modulo $1\,000\,000\,007$ which do not contradict given information.
 
 ### Input
 
@@ -24,7 +24,7 @@ $A_{M}$ $B_{M}$
 
 ### Output
 
-Write one line to the standard output. The output should contain the number of strings $S$ modulo 1 000 000 007 which do not contradict given information.
+Write one line to the standard output. The output should contain the number of strings $S$ modulo $1\,000\,000\,007$ which do not contradict given information.
 
 ### Constraints
 
@@ -59,7 +59,7 @@ Write one line to the standard output. The output should contain the number of s
 5876
 ~~~
 
-For example, if the string $S$ is `bab`, we have $T_{1} = {}$`ab`，$T_{2} = {}$`bb`，$T_{3} = {}$`ba`. The relations $T_{1} \le T_{3}$ and $T_{3} \le T_{2}$ hold. This string does not contradict given information. In total, there are 5876 strings $S$ which do not contradict given information. Therefore, output 5876.
+For example, if the string $S$ is `bab`, we have $T_{1} = {}$`ab`，$T_{2} = {}$`bb`，$T_{3} = {}$`ba`. The relations $T_{1} \le T_{3}$ and $T_{3} \le T_{2}$ hold. This string does not contradict given information. In total, there are $5876$ strings $S$ which do not contradict given information. Therefore, output $5876$.
 
 On the other hand, for example, if the strings $S$ is `aab`, we have $T_{1} = {}$`ab`，$T_{2} = {}$`ab`，$T_{3} = {}$`aa`. The relation $T_{1} \le T_{3}$ does not hold. Therefore, this string contradicts given information.
 
@@ -83,7 +83,7 @@ This sample input satisfies the constraints of all the subtasks.
 656981
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, $4$, $5$.
+This sample input satisfies the constraints of Subtasks $1, 2, 4, 5$.
 
 ### Sample Input 3
 
@@ -106,9 +106,9 @@ This sample input satisfies the constraints of Subtasks $1$, $2$, $4$, $5$.
 206289833
 ~~~
 
-The number of strings $S$ which do not contradict given information is $824\,206\,295\,601$. Therefore, output 206 289 833, which is the remainder of 824 206 295 601 when divided by 1 000 000 007.
+The number of strings $S$ which do not contradict given information is $824\,206\,295\,601$. Therefore, output $206\,289\,833$, which is the remainder of $824\,206\,295\,601$ when divided by $1\,000\,000\,007$.
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, $4$, $5$.
+This sample input satisfies the constraints of Subtasks $1, 2, 4, 5$.
 
 ### Sample Input 4
 

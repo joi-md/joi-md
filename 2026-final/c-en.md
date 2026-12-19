@@ -256,13 +256,13 @@ Since the value of $X$ has been answered, the game ends at this point.
 Because the answered value of $X$ is correct, the game succeeds.
 The number of rounds used in this game is $2$.
 
-This sample input satisfies the constraints of Subtasks $3, 4, 5,$ and $6$.
+This sample input satisfies the constraints of Subtasks $3, 4, 5, 6$.
 
 Among the files downloadable from the contest site, <code>sample-01-in.txt</code> corresponds to Sample Input 1.
 The archive downloadable from the contest site also contains further sample inputs:
 <code>sample-02-in.txt</code>, <code>sample-03-in.txt</code>, and <code>sample-04-in.txt</code>.
 <code>sample-02-in.txt</code> satisfies the constraints of all subtasks,
-<code>sample-03-in.txt</code> satisfies the constraints of Subtasks $3, 4, 5,$ and $6$,
-and <code>sample-04-in.txt</code> satisfies the constraints of Subtasks $4, 5,$ and $6$.
+<code>sample-03-in.txt</code> satisfies the constraints of Subtasks $3, 4, 5, 6$,
+and <code>sample-04-in.txt</code> satisfies the constraints of Subtasks $4, 5, 6$.
 
 

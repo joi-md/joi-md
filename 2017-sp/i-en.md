@@ -14,7 +14,7 @@ Score: $100$ points
 
 The JOI island is a sightseeing area. The whole island is designated as a natural park.
 
-There are $N$ places and several roads in the JOI island. The places are numbered from 0 to $N - 1$. Every road connects two different places, and we can pass it in both directions. For each place, there are at most $7$ roads connecting it with other places. For each pair of two different places, there is at most one road connecting them. We can travel from every place to any other places if we pass through several roads.
+There are $N$ places and several roads in the JOI island. The places are numbered from $0$ to $N - 1$. Every road connects two different places, and we can pass it in both directions. For each place, there are at most $7$ roads connecting it with other places. For each pair of two different places, there is at most one road connecting them. We can travel from every place to any other places if we pass through several roads.
 
 You and your friend IOI-chan will investigate the JOI island. To investigate it efficiently, you need to figure out the structure of the JOI island. The JOI island is dangerous because there are many wild animals. Since IOI-chan has high athletic ability, she will explore the JOI island, and you will specify the structure of the JOI island according to IOI-chan’s reports.
 
@@ -53,7 +53,7 @@ Moreover, your program can call the following function:
 - `int Ask(int A, int B, int Place[])`
     This function is used to ask IOI-chan.
     - `Place` is the pointer of an array of possible intermediate places. For each $i$ ($0 \le i \le N - 1$), $\texttt{Place}[i] = 1$ is we can pass through the place $i$, and $\texttt{Place}[i] = 0$ is we can not pass through the place $i$.
-    - The return value of this function is $1$ if we can travel from the place `A` to the place `B` if we can pass through some of the places specified by the array `Place[]` only. Otherwise, the return value is 0.
+    - The return value of this function is $1$ if we can travel from the place `A` to the place `B` if we can pass through some of the places specified by the array `Place[]` only. Otherwise, the return value is $0$.
 
     The parameters should satisfy the following conditions:
 
@@ -63,7 +63,7 @@ Moreover, your program can call the following function:
     - $\texttt{Place}[B] = 1$.
 
     If these conditions are not satisfied, your program is considered as Wrong Answer[4]. However, the behavior of the function is not guaranteed if the length of the array `Place[]` is not equal to $N$.
-    The function `Ask` should not be called more than 45 000 times. If it exceeds, your program is considered as Wrong Answer[5].
+    The function `Ask` should not be called more than $45\,000$ times. If it exceeds, your program is considered as Wrong Answer[5].
 
 When the function `Detect` terminates, if there is a road which is not a parameter of the previous calls to the function `Answer`, your program is considered as Wrong Answer[6].
 
@@ -113,13 +113,13 @@ All input data satisfy the following conditions. For the meaning of $T, N, M$, s
 - $1 \le T \le 5$.
 - $2 \le N \le 1\,400$.
 - $1 \le M \le 1\,500$.
-- For each place, there are at most 7 roads connecting it with other places.
+- For each place, there are at most $7$ roads connecting it with other places.
 - We can travel from every place to any other places if we pass through several roads.
 - For each pair of two different places, there is at most one road connecting them.
 
 ### Subtask
 
-There are 5 subtasks. The score and additional constraints of each subtask are as follows:
+There are $5$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$10$ points]
 
@@ -130,13 +130,13 @@ There are 5 subtasks. The score and additional constraints of each subtask are a
 
 - $T = 2$.
 - $M = N - 1$.
-- For the place 0 or $N - 1$, there is exactly one road connecting it with another place. For every other place, there are exactly 2 roads connecting it with other places.
+- For the place $0$ or $N - 1$, there is exactly one road connecting it with another place. For every other place, there are exactly $2$ roads connecting it with other places.
 
 #### Subtask 3 [$27$ points]
 
 - $T = 3$.
 - $M = N - 1$.
-- For every $i$ ($1 \le i \le N - 1$), we can travel from the place 0 to the place $i$ if we pass through at most 8 other places.
+- For every $i$ ($1 \le i \le N - 1$), we can travel from the place $0$ to the place $i$ if we pass through at most $8$ other places.
 
 #### Subtask 4 [$30$ points]
 
@@ -192,8 +192,8 @@ In this example, the structure of the JOI island is as follows:
 
 The structure of the JOI island. The circles and numbers denote the places and their numbers. The line segments denote the roads.
 
-- The first call to the function `Ask` asks whether we can travel from the place 3 to the place 5 if we can pass through the places 2, 3, 4, 5 only. Because it is possible, the function `Ask` returns 1.
-- The second call to the function `Ask` asks whether we can travel from the place $0$ to the place $4$ if we can pass through the places 0, 2, 4 only. Because it is impossible, the function `Ask` returns 0.
+- The first call to the function `Ask` asks whether we can travel from the place $3$ to the place $5$ if we can pass through the places $2, 3, 4, 5$ only. Because it is possible, the function `Ask` returns $1$.
+- The second call to the function `Ask` asks whether we can travel from the place $0$ to the place $4$ if we can pass through the places $0, 2, 4$ only. Because it is impossible, the function `Ask` returns $0$.
 
 <style>
 .joisc2017-natural-park-en-table { position:relative; max-width:100%;overflow-x:auto;margin:1em 0; }

@@ -105,7 +105,7 @@ Since they cannot place player $1$'s piece on cell $3$ in $1$ or fewer moves, th
 
 Similarly, it can be verified that the answer for $T=4$ is $2$ and for $T=5$ is $3$.
 
-This sample input satisfies the constraints of subtasks $1,4,5,6,7$, and $8$.
+This sample input satisfies the constraints of subtasks $1, 4, 5, 6, 7, 8$.
 
 ---
 
@@ -141,7 +141,7 @@ For $T=3$, they can place player $1$'s piece on cell $3$ with the following $4$ 
 
 Since they cannot place player $1$'s piece on cell $3$ in $3$ or fewer moves, the answer for $T=3$ is $4$.
 
-This sample input satisfies the constraints of subtasks $2,4,5,6,7$, and $8$.
+This sample input satisfies the constraints of subtasks $2, 4, 5, 6, 7, 8$.
 
 ---
 
@@ -168,7 +168,7 @@ This sample input satisfies the constraints of subtasks $2,4,5,6,7$, and $8$.
 4
 ~~~
 
-This sample input satisfies the constraints of subtasks $3,4,5,6,7$, and $8$.
+This sample input satisfies the constraints of subtasks $3, 4, 5, 6, 7, 8$.
 
 ---
 
@@ -200,7 +200,7 @@ This sample input satisfies the constraints of subtasks $3,4,5,6,7$, and $8$.
 24
 ~~~
 
-This sample input satisfies the constraints of subtasks $4,6,7$, and $8$.
+This sample input satisfies the constraints of subtasks $4, 6, 7, 8$.
 
 ---
 
@@ -242,4 +242,4 @@ This sample input satisfies the constraints of subtasks $4,6,7$, and $8$.
 9
 ~~~
 
-This sample input satisfies the constraints of subtasks $4,6,7$, and $8$.
+This sample input satisfies the constraints of subtasks $4, 6, 7, 8$.
