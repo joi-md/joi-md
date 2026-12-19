@@ -4,9 +4,9 @@ Score: $100$ points
 
 Cook Bitaro is participating in a cooking contest. In this contest, a contestant is required to cook two dishes: IOI Donburi and JOI Curry.
 
-The cooking process of IOI Donburi consists of $N$ steps. The $i$-th ($1 \le i \le N$) step takes exactly $A_{i}$ minutes. Initially, he can perform only the first step. To perform the $i$-th ($2 \le i \le N$) step, he needs to have finished the $(i - 1)$-th step.
+The cooking process of IOI Donburi consists of $N$ steps. The $i$-th ($1 \le i \le N$) step takes exactly $A_{i}$ minutes. Initially, he can perform only the first step. To perform the $i$-th ($2 \le i \le N$) step, he needs to have finished the <span style="white-space: nowrap;">$(i - 1)$-th</span> step.
 
-The cooking process of JOI Curry consists of $M$ steps. The $j$-th ($1 \le j \le M$) step takes exactly $B_{j}$ minutes. Initially, he can perform only the first step. To perform the $j$-th ($2 \le j \le M$) step, he needs to have finished the $( j - 1)$-th step.
+The cooking process of JOI Curry consists of $M$ steps. The $j$-th ($1 \le j \le M$) step takes exactly $B_{j}$ minutes. Initially, he can perform only the first step. To perform the $j$-th ($2 \le j \le M$) step, he needs to have finished the <span style="white-space: nowrap;">$( j - 1)$-th</span> step.
 
 The steps need concentration, so if he starts performing a step, he cannot perform other steps until he finishes it. Between steps, he may switch from a dish to the other dish. Once the contest starts, he cannot take a rest until he completes two dishes.
 

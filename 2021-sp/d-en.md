@@ -86,7 +86,7 @@ $U_{Q - 1}$ $V_{Q - 1}$ $T_{Q - 1}$
 
 ### Output of the Grader
 
-The grader outputs $Q$ lines to the standard output. The $(k + 1)$-th line ($0 \le k \le Q - 1$) of output contains `answer[k]`.
+The grader outputs $Q$ lines to the standard output. The <span style="white-space: nowrap;">$(k + 1)$-th</span> line ($0 \le k \le Q - 1$) of output contains `answer[k]`.
 
 ### Constraints
 

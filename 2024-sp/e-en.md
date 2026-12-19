@@ -127,7 +127,7 @@ The second file is `Bruno.cpp`. It should implement Bruno's strategy. It should 
     This function is called $Q$ times after function `init` is called and corresponds to steps 1 and 2 of each round in the game.
 
     - The argument `u` is a string of length $l$ consisting of `R`, `G`, `B`, representing the sequence of colors illuminated for lights $a_j,a_j+1,\ldots,a_j+l - 1$.
-    - Let $u_k$ denote the $k$-th character of $u$ ($1 \le k \le l$). If $u_k$ is `R`, the color of the $(a_j+k - 1)$-th light that Anna illuminated is red; if $u_k$ is `G`, it's green; and if $u_k$ is `B`, it's blue.
+    - Let $u_k$ denote the $k$-th character of $u$ ($1 \le k \le l$). If $u_k$ is `R`, the color of the <span style="white-space: nowrap;">$(a_j+k - 1)$-th</span> light that Anna illuminated is red; if $u_k$ is `G`, it's green; and if $u_k$ is `B`, it's blue.
     - The return value is the integer Bruno responds with.
     - The return value must match $a_j$. Otherwise, it will be judged as **Wrong Answer [5]**.
 

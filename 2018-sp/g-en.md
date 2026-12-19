@@ -12,7 +12,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-Alice is living in JOI Kingdom. She will invite Bob, who is living in Republic of IOI. Before she invites him, she is planning to send the airline route map of JOI Kingdom to him. JOI Kingdom is an island country consisting of $N$ islands, numbered from $0$ to $N - 1$. There are $M$ airline routes in JOI Kingdom. For each $i$ ($0 \le i \le M - 1$), the $(i + 1)$-th airline route connects the island $A_{i}$ and the island $B_{i}$, in both directions. No two airline routes connect the same two islands. She must use a special telegraph machine operated by JOI Kingdom. She can send an undirected graph using the telegraph machine. However, when she uses it, the numbers of the vertices and the number of the edges will be shuffled randomly.
+Alice is living in JOI Kingdom. She will invite Bob, who is living in Republic of IOI. Before she invites him, she is planning to send the airline route map of JOI Kingdom to him. JOI Kingdom is an island country consisting of $N$ islands, numbered from $0$ to $N - 1$. There are $M$ airline routes in JOI Kingdom. For each $i$ ($0 \le i \le M - 1$), the <span style="white-space: nowrap;">$(i + 1)$-th</span> airline route connects the island $A_{i}$ and the island $B_{i}$, in both directions. No two airline routes connect the same two islands. She must use a special telegraph machine operated by JOI Kingdom. She can send an undirected graph using the telegraph machine. However, when she uses it, the numbers of the vertices and the number of the edges will be shuffled randomly.
 
 Precisely, the information will be sent as follows. Let $G$ be the graph sent by Alice. (Let $V$ be the number of vertices of $G$, and $U$ the number of edges of $G$.)
 

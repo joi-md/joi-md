@@ -14,7 +14,7 @@ More precisely, JOI-kun chooses four integers $u,d,l,r$ ($1\leq  u\leq  d\leq  H
 Initially, the moisture level of every cell in the JOI Garden is $0$.
 
 Starting today, it will rain once every evening for $N$ days.
-On the evening of the $(k - 1)$-th day after ($1\leq  k\leq  N$), rain falls on every cell $(i,j)$ satisfying $U_k\leq  i\leq  D_k$ and $L_k\leq  j\leq  R_k$, and the moisture level of each such cell increases by $C_k$.
+On the evening of the <span style="white-space: nowrap;">$(k - 1)$-th</span> day after ($1\leq  k\leq  N$), rain falls on every cell $(i,j)$ satisfying $U_k\leq  i\leq  D_k$ and $L_k\leq  j\leq  R_k$, and the moisture level of each such cell increases by $C_k$.
 
 For each $k=1,2,\ldots ,N$, write a program that computes the minimum possible number of cells contained in the off-limits area that JOI-kun sets on the morning of the $k$-th day after.
 

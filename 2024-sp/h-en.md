@@ -73,7 +73,7 @@ To avoid customers getting bored, Rie decided to choose three towns $i_0, i_1, i
 - The restaurant at town $i_2$ is an ice cream restaurant.
 - When we move from town $i_0$ to town $i_1$ then from town $i_1$ to town $i_2$, both using the shortest routes, we don't pass the same road twice.
 
-In IOI country, there will be $Q$ events involving change of restaurant type. When the $(k + 1)$-th event ($0 \le k \le Q - 1$) happens, two integers $X_k$ and $Y_k$ will be given to you, which holds $0 \le X_k \le N - 1$ and $0 \le Y_k \le 2$. Then, the type of the restaurant at town $X_k$ is changed to the type represented by integer $Y_k$. That is, when $Y_k = 0, 1, 2$, it is changed to juice, omelette, ice cream restaurant, respectively. After each event, you should immediately compute the up-to-date number of good JOI tours and tell the result to Rie.
+In IOI country, there will be $Q$ events involving change of restaurant type. When the <span style="white-space: nowrap;">$(k + 1)$-th</span> event ($0 \le k \le Q - 1$) happens, two integers $X_k$ and $Y_k$ will be given to you, which holds $0 \le X_k \le N - 1$ and $0 \le Y_k \le 2$. Then, the type of the restaurant at town $X_k$ is changed to the type represented by integer $Y_k$. That is, when $Y_k = 0, 1, 2$, it is changed to juice, omelette, ice cream restaurant, respectively. After each event, you should immediately compute the up-to-date number of good JOI tours and tell the result to Rie.
 
 Write a program which, given information of roads and restaurants, computes the number of good JOI tours after each event of change of restaurant type.
 
@@ -98,8 +98,8 @@ In `joitour.cpp`, the following functions should be implemented.
 
     - With this function call, the information of change of restaurant type is given.
     - This function is called $Q$ times.
-    - In $(k + 1)$-th call of this function ($0 \le k \le Q - 1$), the parameter `X` is the index of town that change of restaurant type happens, that is, $X_k$.
-    - In $(k + 1)$-th call of this function ($0 \le k \le Q - 1$), the parameter `Y` represents the new type of restaurant, that is, $Y_k$. It is guaranteed that new type is different from the old type.
+    - In <span style="white-space: nowrap;">$(k + 1)$-th</span> call of this function ($0 \le k \le Q - 1$), the parameter `X` is the index of town that change of restaurant type happens, that is, $X_k$.
+    - In <span style="white-space: nowrap;">$(k + 1)$-th</span> call of this function ($0 \le k \le Q - 1$), the parameter `Y` represents the new type of restaurant, that is, $Y_k$. It is guaranteed that new type is different from the old type.
 
 - `long long num_tours()`
 

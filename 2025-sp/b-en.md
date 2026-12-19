@@ -77,12 +77,12 @@ For each call of the function `Anna`, this function must call the following func
 
 - `int DrawCard(int x)`
 
-    Using this function, Anna draws the card from the deck, and selects whether to discard it or put it on the table. She obtains the number written on the $j$-th card via the return value of the $j$-th call ($1 \le j \le N$) of this function. She designates the operation for the $(k - 1)$-th card via the parameter for the $k$-th call ($2 \le k \le N + 1$) of this function.
+    Using this function, Anna draws the card from the deck, and selects whether to discard it or put it on the table. She obtains the number written on the $j$-th card via the return value of the $j$-th call ($1 \le j \le N$) of this function. She designates the operation for the <span style="white-space: nowrap;">$(k - 1)$-th</span> card via the parameter for the $k$-th call ($2 \le k \le N + 1$) of this function.
 
     - The return value of the $j$-th call ($1 \le j \le N$) of this function is $0$ or $1$, representing the number written on the $j$-th card.
-    - The return value of the $(N + 1)$-th call of this function is $- 1$, representing that Anna finished drawing cards.
+    - The return value of the <span style="white-space: nowrap;">$(N + 1)$-th</span> call of this function is $- 1$, representing that Anna finished drawing cards.
     - The parameter $x$ for the 1-st call of this function must satisfy $x = -1$. If not, your program will be judged as Wrong Answer [1].
-    - The parameter $x$ for the $k$-th call of this function represents the operation for the $(k - 1)$-th card. If $x = - 1$, the $(k - 1)$-th card will be discarded. If $0 \le x$, the $(k - 1)$-th card will be put immediately right to the $x$-th leftmost card on the table. In the case of $x = 0$, the card will be put on the leftmost of the sequence of cards on the table. Here, the parameter must satisfy $-1 \le x \le l$, where $l$ is the current number of cards on the table. If not, your program will be judged as Wrong Answer [2].
+    - The parameter $x$ for the $k$-th call of this function represents the operation for the <span style="white-space: nowrap;">$(k - 1)$-th</span> card. If $x = - 1$, the <span style="white-space: nowrap;">$(k - 1)$-th</span> card will be discarded. If $0 \le x$, the <span style="white-space: nowrap;">$(k - 1)$-th</span> card will be put immediately right to the $x$-th leftmost card on the table. In the case of $x = 0$, the card will be put on the leftmost of the sequence of cards on the table. Here, the parameter must satisfy $-1 \le x \le l$, where $l$ is the current number of cards on the table. If not, your program will be judged as Wrong Answer [2].
     - If the number of calls of the function DrawCard is not $N + 1$, your program will be judged as Wrong Answer [3].
 
 The second file is `Bruno.cpp`. This file is intended to implement Bruno’s strategy and should implement the following function. The program should include Bruno.h using the preprocessor directive `#include`.

@@ -9,7 +9,7 @@ Vertex $C$ is the northernmost point of the country of JOI.
 
 The country of JOI is divided into $L^2$ <strong>regions</strong>, each of which is an equilateral triangle with side length $1$.
 A point that is a vertex of some region is called a <strong>lattice point</strong>.
-For integers $x, y$ satisfying $0\leq y\leq L$ and $0\leq x\leq L-y$, the lattice point that is the $(1+y)$-st from the south and the $(1+x)$-st from the west is denoted by $(x,y)$.
+For integers $x, y$ satisfying $0\leq y\leq L$ and $0\leq x\leq L-y$, the lattice point that is the <span style="white-space: nowrap;">$(1+y)$-st</span> from the south and the <span style="white-space: nowrap;">$(1+x)$-st</span> from the west is denoted by $(x,y)$.
 In particular, $A, B, C$ are denoted by $(0,0)$, $(L,0)$, and $(0,L)$, respectively.
 For example, the following figure shows the regions and the lattice points when $L=5$.
 

@@ -18,7 +18,7 @@ In Bitaro’s room, $Q$ events will happen sequentially. The event $j$ ($1 \le j
 - Bitaro calculates the coordinates of the dust $P_{j}$.
 - Bitaro uses a broom with width $L_{j}$ and performs the procedure $H$.
 - Bitaro uses a broom with width $L_{j}$ and performs the procedure $V$.
-- A new dust is added at the point $(A_{j}, B_{j})$. If there are $c$ dusts before this event, the new dust is the $(c + 1)$-th dust in the room.
+- A new dust is added at the point $(A_{j}, B_{j})$. If there are $c$ dusts before this event, the new dust is the <span style="white-space: nowrap;">$(c + 1)$-th</span> dust in the room.
 
 Write a program which, given the length of the legs of the room, the coordinates of the dusts in the room, and the details of the events, calculates the coordinates of the dusts.
 

@@ -12,7 +12,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-JOI Kingdom is an island surrounded by sea. The land of JOI Kingdom is a grid of square cells consisting of $N$ rows and $N$ columns. The vertical direction is the north-south direction, and the horizontal direction is the west-east direction. The cell in the $(r + 1)$-th row ($0 \le r \le N - 1$) from north and the $(c + 1)$-th column ($0 \le c \le N - 1$) from west is denoted by the cell $(r, c)$.
+JOI Kingdom is an island surrounded by sea. The land of JOI Kingdom is a grid of square cells consisting of $N$ rows and $N$ columns. The vertical direction is the north-south direction, and the horizontal direction is the west-east direction. The cell in the <span style="white-space: nowrap;">$(r + 1)$-th</span> row ($0 \le r \le N - 1$) from north and the <span style="white-space: nowrap;">$(c + 1)$-th</span> column ($0 \le c \le N - 1$) from west is denoted by the cell $(r, c)$.
 
 Anna, the queen of JOI Kingdom, will invite Bruno to a party. She is now choosing the place for the party. She already selected $K (= 7)$ candidate cells of the place for the party. The candidate cells are numbered from $0$ through $K - 1$. The candidate cell $i$ is the cell $(R_{i},C_{i})$. No candidate cell is adjacent to sea.
 
@@ -72,7 +72,7 @@ The second file is `Bruno.cpp`. It should implement Bruno’s strategy. It shoul
         $(a - 1, b - 1)$, $(a - 1, b)$, $(a - 1, b+1)$, $(a, b - 1)$, $(a, b)$, $(a, b+1)$, $(a+1, b - 1)$, $(a+1, b)$, $(a+1, b+1)$,
         respectively.
 
-    - For every $t = 0, 1, 2, \ldots, K - 1$, the function `Bruno` should determine Bruno’s next action when the party will be held at the candidate cell $t$. The return value is an array of length $K$. The $(i + 1)$-th element ($0 \le i \le K - 1$) of the array should be Bruno’s next action for $t = i$.
+    - For every $t = 0, 1, 2, \ldots, K - 1$, the function `Bruno` should determine Bruno’s next action when the party will be held at the candidate cell $t$. The return value is an array of length $K$. The <span style="white-space: nowrap;">$(i + 1)$-th</span> element ($0 \le i \le K - 1$) of the array should be Bruno’s next action for $t = i$.
     - If the return value is not an array of length $K$, your program is judged as Wrong Answer [5].
     - Every element in the array should be one of $0, 1, 2, 3$, or $4$. If this condition is not satisfied, your program is judged as Wrong Answer [6].
     - For every $t$, the action given by the function `Bruno` should be Bruno’s next action so that he will move to the place of the party with minimum number of actions. In particular, if his next action is Action $4$, his current cell should be the place for the party. If this condition is not satisfied, your program is judged as Wrong Answer $[7]$. If there are multiple ways to move to the place for the party with the minimum number of actions, the return value can be any one of them.
