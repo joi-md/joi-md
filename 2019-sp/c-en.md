@@ -4,14 +4,14 @@ Score: $100$ points
 
 JOI Curry Shop is famous for serving very long naans. They have $L$ kinds of flavors, numbered from $1$ through $L$, to flavor naans. “JOI Special Naan” is the most popular menu in the shop. The length of the naan is $L$ cm. We define “the position $x$” as the position on the naan which is $x$ cm distant from the left end of the naan. The segment between position $j - 1$ and position $j$ is flavored by flavor $j$ ($1 \le j \le L$).
 
-$N$ people came to JOI Curry Shop. Their preferences are different from each other. Specifically, when the $i$-th ($1\le i\le N$) person eats naan with flavor $j$ ($1 \le j \le L$), they will get happiness $V_{i,j}$ per 1 cm.
+$N$ people came to JOI Curry Shop. Their preferences are different from each other. Specifically, when the $i$-th ($1\le i\le N$) person eats naan with flavor $j$ ($1 \le j \le L$), they will get happiness $V_{i,j}$ per $1$ cm.
 
 They ordered only one JOI Special Naan. They will share the naan in the following manner:
 
 1. Choose $N - 1$ rational numbers $X_{1}, \ldots, X_{N - 1}$ which satisfy $0 < X_{1} < X_{2} < \cdots < X_{N - 1} < L$.
-2. Choose $N$ integers $P_{1}, \ldots, P_{N}$ which form a permutation of $1$, $\ldots$, $N$.
+2. Choose $N$ integers $P_{1}, \ldots, P_{N}$ which form a permutation of $1, \ldots, N$.
 3. For each $k$ ($1 \le k \le N - 1$), cut the naan at the position $X_{k}$. Thus, the naan will be separated into $N$ pieces.
-4. For each $k$ ($1 \le k \le N$), give the piece between the position $X_{k - 1}$ and position $X_{k}$ to the $P_{k}$-th person. We consider $X_{0}$ as 0 and $X_{N}$ as $L$.
+4. For each $k$ ($1 \le k \le N$), give the piece between the position $X_{k - 1}$ and position $X_{k}$ to the $P_{k}$-th person. We consider $X_{0}$ as $0$ and $X_{N}$ as $L$.
 
 We want to distribute the naan fairly. We say a distribution is fair if each person gets happiness of more than or equal to $\dfrac{1}{N}$ of the amount of happiness they will get by eating the whole JOI Special Naan.
 
@@ -113,7 +113,7 @@ If you cut the naan at the position $\dfrac{14}{5}$, the first person will get h
 3 1 4 2 7 6 5
 ~~~
 
-In this sample, the naan has only one flavor. If you equally divide the naan into 7 pieces, the distribution will be fair, regardless of $P_{1}, \ldots, P_{N}$.
+In this sample, the naan has only one flavor. If you equally divide the naan into $7$ pieces, the distribution will be fair, regardless of $P_{1}, \ldots, P_{N}$.
 
 ### Sample Input 3
 

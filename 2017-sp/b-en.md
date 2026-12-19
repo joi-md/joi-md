@@ -25,7 +25,7 @@ Read the following data from the standard input.
 
 ### Output
 
-Write one line to the standard output. The output contains the number of ways to put and take containers satisfying the conditions modulo 1 000 000 007.
+Write one line to the standard output. The output contains the number of ways to put and take containers satisfying the conditions modulo $1\,000\,000\,007$.
 
 ### Constraints
 
@@ -39,7 +39,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-There are 4 subtasks. The score and additional constraints of each subtask are as follows:
+There are $4$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$10$ points]
 
@@ -75,7 +75,7 @@ There are no additional constraints.
 4
 ~~~
 
-There are 4 ways to put and take containers. Denote the areas by A, B. The following ways to put containers satisfy the condition.
+There are $4$ ways to put and take containers. Denote the areas by A, B. The following ways to put containers satisfy the condition.
 
 - Put $1$, $2$, $3$, $4$-th container to the area A,B,A,A, respectively.
 - Put $1$, $2$, $3$, $4$-th container to the area A,B,A,B, respectively.

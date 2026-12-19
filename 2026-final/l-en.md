@@ -169,18 +169,18 @@ The actual grader is not adaptive; it has a fixed answer from the beginning of t
 <li> $0 \leq B_i \leq N - 1$ ($0 \leq i \leq M - 1$).
 <li> $A_i \neq B_i$ ($0 \leq i \leq M - 1$).
 <li> $(A_i, B_i) \neq (A_j, B_j)$ and $(A_i, B_i) \neq (B_j, A_j)$ ($0 \leq i &lt; j \leq M - 1$).
-<li> $N$, $M$, $A_i$, and $B_i$ are integers ($0 \leq i \leq M - 1$).
+<li> $N, M, A_i, B_i$ are integers ($0 \leq i \leq M - 1$).
 </ul>
 
 ### Subtasks
 
 <ol>
-<li> (10 points) $N \leq 100$, $M = N - 1$, $B_i = A_{i+1}$ ($0 \leq i \leq N - 3$), and the $N$ values $A_0, A_1, \ldots, A_{N-2}, B_{N-2}$ are all distinct.
-<li> (12 points) $M = N - 1$, $B_i = A_{i+1}$ ($0 \leq i \leq N - 3$), and the $N$ values $A_0, A_1, \ldots, A_{N-2}, B_{N-2}$ are all distinct.
-<li> (27 points) $N \leq 100$, $A_i \neq A_j$ ($0 \leq i &lt; j \leq M - 1$).
-<li> (18 points) $A_i \neq A_j$ ($0 \leq i &lt; j \leq M - 1$).
-<li> (17 points) $N \leq 100$.
-<li> (16 points) No additional constraints.
+<li> ($10$ points) $N \leq 100$, $M = N - 1$, $B_i = A_{i+1}$ ($0 \leq i \leq N - 3$), and the $N$ values $A_0, A_1, \ldots, A_{N-2}, B_{N-2}$ are all distinct.
+<li> ($12$ points) $M = N - 1$, $B_i = A_{i+1}$ ($0 \leq i \leq N - 3$), and the $N$ values $A_0, A_1, \ldots, A_{N-2}, B_{N-2}$ are all distinct.
+<li> ($27$ points) $N \leq 100$, $A_i \neq A_j$ ($0 \leq i &lt; j \leq M - 1$).
+<li> ($18$ points) $A_i \neq A_j$ ($0 \leq i &lt; j \leq M - 1$).
+<li> ($17$ points) $N \leq 100$.
+<li> ($16$ points) No additional constraints.
 </ol>
 
 ### Example Interaction

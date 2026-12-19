@@ -26,11 +26,11 @@ Score: $100$ points
 
 ### Problem Statement
 
-In IOI Kingdom, they use Byou as the unit of time. A day in IOI Kingdom is divided into $S$ units of time. The moment $x$ Byous ($0 \le x < S$ ) after the beginning of a day is called time $x$. The IOI Kingdom consists of $N$ cities, numbered from 0 to $N - 1$. There are $M$ roads connecting cities, numbered from 0 to $M - 1$. You can travel from any city to any other city by passing through some of the roads. The road $i$ ($0 \le i \le M - 1$) connects the city $A_{i}$ and the city $B_{i}$ bidirectionally. It takes $L_{i}$ Byous to pass through the road $i$ from an endpoint to the other endpoint. Every day, a strict security inspection is performed on the road $i$ from time $C_{i}$ to the end of the day.
+In IOI Kingdom, they use Byou as the unit of time. A day in IOI Kingdom is divided into $S$ units of time. The moment $x$ Byous ($0 \le x < S$ ) after the beginning of a day is called time $x$. The IOI Kingdom consists of $N$ cities, numbered from $0$ to $N - 1$. There are $M$ roads connecting cities, numbered from $0$ to $M - 1$. You can travel from any city to any other city by passing through some of the roads. The road $i$ ($0 \le i \le M - 1$) connects the city $A_{i}$ and the city $B_{i}$ bidirectionally. It takes $L_{i}$ Byous to pass through the road $i$ from an endpoint to the other endpoint. Every day, a strict security inspection is performed on the road $i$ from time $C_{i}$ to the end of the day.
 
 JOI Group is one of the secret sects in IOI Kingdom. Since it is a secret sect, the members of JOI Group is strictly confidential. This means members of JOI Group should not encounter a strict security inspection performed every day. Therefore, if a member of JOI Group wants to pass through the road $i$, the member should depart from either the city $A_{i}$ or the city $B_{i}$ at time $x$ and arrive at the other city at time $x + L_{i}$ for some $0 \le x \le C_{i} - L_{i}$. Since a strict security inspection is not performed in the cities, a member of JOI Group may be at in either the city $A_{i}$ or the city $B_{i}$ when a strict security inspection is performed on the road $i$.
 
-There are $Q$ members in JOI Group, numbered from 0 to $Q - 1$. The member $j$ ($0 \le j \le Q - 1$) departs from the city $U_{j}$ at time $T_{j}$ on some day and starts traveling to the city $V_{j}$. Members are allowed to stay in cities on the way for a while. It may take multiple days for the member $j$ to arrive at the city $V_{j}$.
+There are $Q$ members in JOI Group, numbered from $0$ to $Q - 1$. The member $j$ ($0 \le j \le Q - 1$) departs from the city $U_{j}$ at time $T_{j}$ on some day and starts traveling to the city $V_{j}$. Members are allowed to stay in cities on the way for a while. It may take multiple days for the member $j$ to arrive at the city $V_{j}$.
 
 Write a program which, given the information of the cities and the roads of IOI Kingdom, the information of strict security inspections, and the information of the members of JOI Group, calculates for each $j$ ($0 \le j \le Q - 1$) the minimum amount of time required for the member $j$ to travel from the city $U_{j}$ to the city $V_{j}$.
 
@@ -86,7 +86,7 @@ $U_{Q - 1}$ $V_{Q - 1}$ $T_{Q - 1}$
 
 ### Output of the Grader
 
-The grader outputs $Q$ lines to the standard output. The $(k + 1)$-th line ($0 \le k \le Q - 1$) of output contains `answer[k]`.
+The grader outputs $Q$ lines to the standard output. The <span style="white-space: nowrap;">$(k + 1)$-th</span> line ($0 \le k \le Q - 1$) of output contains `answer[k]`.
 
 ### Constraints
 
@@ -144,28 +144,28 @@ The grader outputs $Q$ lines to the standard output. The $(k + 1)$-th line ($0 \
 7
 ~~~
 
-This sample input satisfies the constraints of Subtasks 1, 3, 4, 5.
+This sample input satisfies the constraints of Subtasks $1, 3, 4, 5$.
 
-At time 5, the member 0 starts traveling from the city 0 to the city 3. If the member 0 travels in the following way, it takes 3 Byous.
+At time $5$, the member $0$ starts traveling from the city $0$ to the city $3$. If the member $0$ travels in the following way, it takes $3$ Byous.
 
-- Using the road 1, the member 0 departs from the city 0 at time 5, and arrives at the city 2 at time 7.
-- Using the road 4, the member 0 departs from the city 2 at time 7, and arrives at the city 3 at time 8.
+- Using the road $1$, the member $0$ departs from the city $0$ at time $5$, and arrives at the city $2$ at time $7$.
+- Using the road $4$, the member $0$ departs from the city $2$ at time $7$, and arrives at the city $3$ at time $8$.
 
 Since this is the minimum value, we have $\texttt{answer}[0] = 3$.
 
-At time 7, the member 1 starts traveling from the city 0 to the city 3. If the member 1 travels in the following way, it takes 8 Byous.
+At time $7$, the member $1$ starts traveling from the city $0$ to the city $3$. If the member $1$ travels in the following way, it takes $8$ Byous.
 
-- Using the road 0, the member 1 departs from the city 0 at time 7, and arrives at the city 1 at time 10.
-- Using the road 2, the member 1 departs from the city 1 at time 10, and arrives at the city 2 at time 14.
-- Using the road 4, the member 1 departs from the city 2 at time 14, and arrives at the city 3 at time 15.
+- Using the road $0$, the member $1$ departs from the city $0$ at time $7$, and arrives at the city $1$ at time $10$.
+- Using the road $2$, the member $1$ departs from the city $1$ at time $10$, and arrives at the city $2$ at time $14$.
+- Using the road $4$, the member $1$ departs from the city $2$ at time $14$, and arrives at the city $3$ at time $15$.
 
 Since this is the minimum value, we have $\texttt{answer}[1] = 8$.
 
-At time 9, the member 2 starts traveling from the city 0 to the city 3. If the member 2 travels in the following way, the member 2 arrives at the city 3 at time 3 on the next day. In total, it takes 14 Byous.
+At time $9$, the member $2$ starts traveling from the city $0$ to the city $3$. If the member $2$ travels in the following way, the member $2$ arrives at the city $3$ at time $3$ on the next day. In total, it takes $14$ Byous.
 
-- The member 2 stays in the city 0 until time 0 on the next day.
-- Using the road 1, the member 2 departs from the city 0 at time 0, and arrives at the city 2 at time 2.
-- Using the road 4, the member 2 departs from the city 2 at time 2, and arrives at the city 3 at time 3.
+- The member $2$ stays in the city $0$ until time $0$ on the next day.
+- Using the road $1$, the member $2$ departs from the city $0$ at time $0$, and arrives at the city $2$ at time $2$.
+- Using the road $4$, the member $2$ departs from the city $2$ at time $2$, and arrives at the city $3$ at time $3$.
 
 Since this is the minimum value, we have $\texttt{answer}[2] = 14$.
 
@@ -259,4 +259,4 @@ This sample input satisfies the constraints of all Subtasks.
 674500988551485
 ~~~
 
-This sample input satisfies the constraints of Subtasks 1, 3, 4, 5.
+This sample input satisfies the constraints of Subtasks $1, 3, 4, 5$.

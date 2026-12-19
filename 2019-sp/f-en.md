@@ -12,13 +12,13 @@ Score: $100$ points
 
 ### Problem Statement
 
-There are $N$ cities in JOI country, numbered from 0 to $N - 1$. There are $A$ railway lines, numbered from 0 to $A - 1$. The railway line $i$ ($0 \le i \le A - 1$) connects the city $U_{i}$ and the city $V_{i}$ bidirectionally, and its fare is $C_{i}$. Different railway lines connect different pairs of cities. There are $B$ bus lines, numbered from 0 to $B - 1$. The bus line $j$ ($0 \le j \le B - 1$) connects the city $S_{j}$ and the city $T_{j}$ bidirectionally, and its fare is $D_{j}$. Different bus lines connect different pairs of cities, but a railway line and a bus line might connect the same pair of cities. It is possible to travel between any pair of cities by taking railways and/or buses.
+There are $N$ cities in JOI country, numbered from $0$ to $N - 1$. There are $A$ railway lines, numbered from $0$ to $A - 1$. The railway line $i$ ($0 \le i \le A - 1$) connects the city $U_{i}$ and the city $V_{i}$ bidirectionally, and its fare is $C_{i}$. Different railway lines connect different pairs of cities. There are $B$ bus lines, numbered from $0$ to $B - 1$. The bus line $j$ ($0 \le j \le B - 1$) connects the city $S_{j}$ and the city $T_{j}$ bidirectionally, and its fare is $D_{j}$. Different bus lines connect different pairs of cities, but a railway line and a bus line might connect the same pair of cities. It is possible to travel between any pair of cities by taking railways and/or buses.
 
-Azer wants to know the minimum total fare needed to travel from the city 0 to each city. As Azer knows only about railway lines, he cooperates with Baijan, who knows only about bus lines.
+Azer wants to know the minimum total fare needed to travel from the city $0$ to each city. As Azer knows only about railway lines, he cooperates with Baijan, who knows only about bus lines.
 
-They communicate with each other by sending and receiving characters 0 or 1. The total number of the sent characters should be less than or equal to 58 000.
+They communicate with each other by sending and receiving characters $0$ or $1$. The total number of the sent characters should be less than or equal to $58\,000$.
 
-Write programs which, Azer’s program given the information of railway lines, and Baijan’s given the information of bus lines, communicating with each other, help Azer find the minimum total fare needed to travel from the city 0 to each city.
+Write programs which, Azer’s program given the information of railway lines, and Baijan’s given the information of bus lines, communicating with each other, help Azer find the minimum total fare needed to travel from the city $0$ to each city.
 
 ### Implementation Details
 
@@ -34,15 +34,15 @@ The name of the first file is `Azer.cpp`. It represents the behavior of Azer and
     - Parameter `C` is an array of length $A$. `C[i]` is $C_{i}$, the fare of the railway line $i$ ($0 \le i \le A - 1$).
 - `void ReceiveA(bool x)`
     This function is executed every time a character is sent from Baijan.
-    - The parameter `x` represents the character sent from Baijan: `true` for character $1$, and `false` for character 0.
-- `std::vector<int> Answer()` This function is executed exactly once when all the sent characters have been received. This function must return an array `Z` containing the minimum total fare needed to travel from the city 0 to each city.
-    - The return value `Z` must be an array of length $N$. If its length is not $N$, your program is judged as Wrong Answer [1]. `Z[k]` ($0 \le k \le N - 1$) must be the minimum total fare needed to travel from the city 0 to the city $k$. In particular, note that $\texttt{Z}[0] = 0$ must be satisfied.
+    - The parameter `x` represents the character sent from Baijan: `true` for character $1$, and `false` for character $0$.
+- `std::vector<int> Answer()` This function is executed exactly once when all the sent characters have been received. This function must return an array `Z` containing the minimum total fare needed to travel from the city $0$ to each city.
+    - The return value `Z` must be an array of length $N$. If its length is not $N$, your program is judged as Wrong Answer [1]. `Z[k]` ($0 \le k \le N - 1$) must be the minimum total fare needed to travel from the city $0$ to the city $k$. In particular, note that $\texttt{Z}[0] = 0$ must be satisfied.
 
 Your program can call the following function in this file.
 
 - `void SendA(bool y)`
     Use this function to send a character to Baijan.
-    - The parameter `y` represents the character to send to Baijan: `true` for character $1$, and `false` for character 0.
+    - The parameter `y` represents the character to send to Baijan: `true` for character $1$, and `false` for character $0$.
 
 The name of the second file is `Baijan.cpp`. It represents the behavior of Baijan and should implement the following functions. The file should include `Baijan.h`.
 
@@ -54,13 +54,13 @@ The name of the second file is `Baijan.cpp`. It represents the behavior of Baija
     - Parameter `D` is an array of length $B$. `D[j]` is $D_{j}$, the fare of bus line $j$ ($0 \le j \le B - 1$).
 - `void ReceiveB(bool y)`
     This function is executed every time a character is sent from Azer.
-    - The parameter `y` represents the character sent from Azer: `true` for character $1$, and `false` for character 0.
+    - The parameter `y` represents the character sent from Azer: `true` for character $1$, and `false` for character $0$.
 
 Your program can call the following function in this file.
 
 - `void SendB(bool x)`
     Use this function to send a character to Azer.
-    - The parameter `x` represents the character to send to Azer: `true` for character $1$, and `false` for character 0.
+    - The parameter `x` represents the character to send to Azer: `true` for character $1$, and `false` for character $0$.
 
 You can assume that the program is executed as follows. For each test case, two queues are prepared: $Q_{Y}$, where characters Azer sends are stored, and $Q_{X}$, where characters Baijan sends are stored. First, `InitA` and `InitB` are executed, and the sent characters are pushed to the corresponding queues.
 

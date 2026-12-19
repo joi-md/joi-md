@@ -2,7 +2,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-The Olympic Games will be held in JOI Kingdom soon. In order to welcome participants from all over the world, the buildings on the way from the airport to the accommodation will be decorated. There are $2N$ buildings, numbered from 1 to $2N$ from the airport.
+The Olympic Games will be held in JOI Kingdom soon. In order to welcome participants from all over the world, the buildings on the way from the airport to the accommodation will be decorated. There are $2N$ buildings, numbered from $1$ to $2N$ from the airport.
 
 President K is in charge of the decoration project. He asked the public to make decoration plans. After examining them, he finally chose two plans, the plan A and the plan B. In the plan A, the luxury level of the building $i$ ($1 \le i \le 2N$) is $A_{i}$. In the plan B, the luxury level of the building $i$ ($1 \le i \le 2N$) is $B_{i}$.
 
@@ -53,7 +53,7 @@ Otherwise, output a string $S$ of length $2N$ describing a way to decorate the b
 AABABB
 ~~~
 
-Choose the plan A, A, B, A, B, B for each building, respectively. Then both the plan A and B are chosen three times. The luxury level of each building is 2, 5, 6, 9, 12, 14, respectively. The condition is satisfied.
+Choose the plan A, A, B, A, B, B for each building, respectively. Then both the plan A and B are chosen three times. The luxury level of each building is $2, 5, 6, 9, 12, 14$, respectively. The condition is satisfied.
 
 ### Sample Input 2
 

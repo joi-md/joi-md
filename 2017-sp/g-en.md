@@ -2,11 +2,11 @@ Score: $100$ points
 
 ### Problem Statement
 
-There is a long-distance coach between the city I and the city O. It has a water supply machine. Passengers and the driver can drink water from it. The coach departs from the city I at time 0, and arrives the city O at time $X$. On the route, there are $N$ refilling points where we can put water into the machine. The coach will arrive at the $i$-th refilling point ($1 \le i \le N$) at time $S_{i}$.
+There is a long-distance coach between the city I and the city O. It has a water supply machine. Passengers and the driver can drink water from it. The coach departs from the city I at time $0$, and arrives the city O at time $X$. On the route, there are $N$ refilling points where we can put water into the machine. The coach will arrive at the $i$-th refilling point ($1 \le i \le N$) at time $S_{i}$.
 
 In the beginning, the machine does not have water in it. We can put water into it before departure. Also, we can put water into it when the coach is at a refilling point. The cost of water is $W$ yen per liter regardless of the position of the coach.
 
-At the city I, $M$ passengers get on the coach. The passengers are numbered from 1 to $M$. No passengers get on the coach at places other than the city I. The $j$-th passenger ($1 \le j \le M$) needs a liter of water at time $D_{j}$. If he drinks water, he will need a liter of water after a lapse of time $T$. In other words, the $j$-th passenger needs water at time $D_{j}+kT$ ($k = 0, 1, 2, \ldots$). Here, $1 \le D_{j} < T$ is satisfied, and the value of $T$ is the same for all passengers. If the machine does not have water in it when a passenger needs water, the passenger leaves the coach. If the $j$-th passenger leaves the coach before getting to the city O, we need to refund the fare. The cost for refund is $C_{j}$ yen.
+At the city I, $M$ passengers get on the coach. The passengers are numbered from $1$ to $M$. No passengers get on the coach at places other than the city I. The $j$-th passenger ($1 \le j \le M$) needs a liter of water at time $D_{j}$. If he drinks water, he will need a liter of water after a lapse of time $T$. In other words, the $j$-th passenger needs water at time $D_{j}+kT$ ($k = 0, 1, 2, \ldots$). Here, $1 \le D_{j} < T$ is satisfied, and the value of $T$ is the same for all passengers. If the machine does not have water in it when a passenger needs water, the passenger leaves the coach. If the $j$-th passenger leaves the coach before getting to the city O, we need to refund the fare. The cost for refund is $C_{j}$ yen.
 
 The driver also needs water. If he drinks water, he will need a liter of water after a lapse of time $T$, just in the same way as passengers. In other words, the driver needs water at time $kT$ ($k = 0, 1, 2, \ldots$). If the machine does not have water in it when the driver needs water, the operation of the coach is stopped
 
@@ -47,7 +47,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-There are 4 subtasks. The score and additional constraints of each subtask are as follows:
+There are $4$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$16$ points]
 
@@ -87,20 +87,20 @@ There are no additional constraints.
 103
 ~~~
 
-In this sample input, if we put 7 liters of water into the machine before departure, and 4 liters of water into the machine at the first refilling point, the coach will be operated as follows:
+In this sample input, if we put $7$ liters of water into the machine before departure, and $4$ liters of water into the machine at the first refilling point, the coach will be operated as follows:
 
-1. The coach departs from the city I. At this time, the water supply machine has 7 liters of water.
-2. The driver and the passengers $1$, $2$, $3$, $4$ drink 1 liter of water at time $0$, $1$, $2$, $4$, $6$, respectively. The remaining amount of water is 2 liters.
-3. The driver and the passenger $1$ drink $1$ liter of water at time $7, 8$, respectively. The remaining amount of water is 0 liter.
-4. At time 9, the passenger 2 needs water. But he leaves the coach because the machine does not have water in it.
-5. At time 10, we put 4 liters of water into the machine at the first refilling point. The remaining amount of water is 4 liters.
-6. The passengers $3$, $4$, the driver, and the passenger 1 drink 1 liter of water at time $11$, $13$, $14$, $15$, respectively. The remaining amount of water is 0 liter.
-7. At time 18, the passenger 3 needs water. But he leaves the coach because the machine does not have water in it.
-8. At time 19, the coach arrives at the city O.
+1. The coach departs from the city I. At this time, the water supply machine has $7$ liters of water.
+2. The driver and the passengers $1$, $2$, $3$, $4$ drink $1$ liter of water at time $0$, $1$, $2$, $4$, $6$, respectively. The remaining amount of water is $2$ liters.
+3. The driver and the passenger $1$ drink $1$ liter of water at time $7, 8$, respectively. The remaining amount of water is $0$ liter.
+4. At time $9$, the passenger $2$ needs water. But he leaves the coach because the machine does not have water in it.
+5. At time $10$, we put $4$ liters of water into the machine at the first refilling point. The remaining amount of water is $4$ liters.
+6. The passengers $3$, $4$, the driver, and the passenger $1$ drink $1$ liter of water at time $11$, $13$, $14$, $15$, respectively. The remaining amount of water is $0$ liter.
+7. At time $18$, the passenger $3$ needs water. But he leaves the coach because the machine does not have water in it.
+8. At time $19$, the coach arrives at the city O.
 
-Total amount of water used is $11$ liters. The cost of water is $88$ yen. The sum of the cost of refund for the passengers $2$, $3$ is 15 yen. The total sum is 103 yen.
+Total amount of water used is $11$ liters. The cost of water is $88$ yen. The sum of the cost of refund for the passengers $2$, $3$ is $15$ yen. The total sum is $103$ yen.
 
-We output 103 because it is impossible to operate the coach if the total cost is less than or equal to 102 yen,
+We output $103$ because it is impossible to operate the coach if the total cost is less than or equal to $102$ yen,
 
 ### Sample Input 2
 

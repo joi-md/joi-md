@@ -4,7 +4,7 @@ Score: $100$ points
 
 IOI Center is a training center equipped with living facilities. There is a food court for large groups. In the food court, there are $N$ shops in a row, numbered from $1$ to $N$. In front of each shop, there is a queue for customers. Customers will make a line in each queue.
 
-Today, there are $M$ groups staying in IOI Center, numbered from 1 to $M$. Members of groups will make lines in a rather strange way to enjoy chatting.
+Today, there are $M$ groups staying in IOI Center, numbered from $1$ to $M$. Members of groups will make lines in a rather strange way to enjoy chatting.
 
 In this food court, shops sometimes give free desserts to customers in their queue. JOI-kun, working in this food court, has a job to record the groups the customers who receive free desserts belong to.
 
@@ -46,7 +46,7 @@ Output one line to the standard output for each “Service”, i.e., for each ev
 - $1 \le N \le 250\,000$.
 - $1 \le M \le 250\,000$.
 - $1 \le Q \le 250\,000$.
-- $T_{i}$ is either 1, 2, or 3 ($1 \le i \le Q$).
+- $T_{i}$ is either $1, 2$, or $3$ ($1 \le i \le Q$).
 - If $T_{i} = 1$, we have $1 \le L_{i} \le R_{i} \le N$, $1 \le C_{i} \le M$, $1 \le K_{i} \le 1\,000\,000\,000$ ($1 \le i \le Q$).
 - If $T_{i} = 2$, we have $1 \le L_{i} \le R_{i} \le N$, $1 \le K_{i} \le 1\,000\,000\,000$ ($1 \le i \le Q$).
 - If $T_{i} = 3$, we have $1 \le A_{i} \le N$, $1 \le B_{i} \le 1\,000\,000\,000\,000\,000 (= 10^{15})$ ($1 \le i \le Q$).
@@ -88,17 +88,17 @@ Output one line to the standard output for each “Service”, i.e., for each ev
 
 In the following, a queue is written as an integer sequence representing the groups of the customers in the queue. For example, if there are $3$ customers in the queue of a shop and the groups they belong to are $1, 2, 2$ from the beginning of the queue, we write it as $(1, 2, 2)$. The empty queue is written as ().
 
-In this sample input, 7 events happened.
+In this sample input, $7$ events happened.
 
-1. The 1-th event is “Join”, and 2 customers from the group 5 joined the queue of each of the shops $2, 3$. After that, the queues of the shops $1$, $2$, 3 became $()$, $(5, 5)$, $(5, 5)$.
-2. The 2-nd event is “Join”, and 4 customers from the group 2 joined the queue of each the shops $1$, $2$. After that, the queues of the shops $1$, $2$, 3 became $(2, 2, 2, 2)$, $(5, 5, 2, 2, 2, 2)$, $(5, 5)$.
-3. The 3-rd event is “Service”. There were 6 customers in the queue of the shop 2. Since it is larger than or equal to 3, the third customer in the queue received a free dessert. Since this customer belongs to the group 2, output 2.
-4. The 4-th event is “Leave”. For each of the shops $1, 2$, there were $3$ customers in the queue. Thus $3$ customers left the queue of each of the shops $1$, $2$. Since there were less than 3 customers in the queue of the shop $3$, all the customers in the queue left. After that, the queues of the shops $1, 2, 3$ became $(2)$, $(2, 2, 2)$, $()$.
-5. The 5-th event is “Service”. There were 1 customer in the queue of the shop 1. Since it is smaller than 2, the staff of the shop 1 ate the free dessert. Hence output 0.
-6. The 6-th event is “Join”, and 2 customers from the group 4 joined the queue of each of the shops $2$, $3$. After that, the queues of the shops $1$, $2$, 3 became $(2)$, $(2, 2, 2, 4, 4)$, $(4, 4)$.
-7. The 7-th event is “Service”. There were 2 customers in the queue of the shop 3. Since it is larger than or equal to 2, the second customer received a free dessert. Since this customer belongs to the group 4, output 4.
+1. The 1-th event is “Join”, and $2$ customers from the group $5$ joined the queue of each of the shops $2, 3$. After that, the queues of the shops $1$, $2$, $3$ became $()$, $(5, 5)$, $(5, 5)$.
+2. The 2-nd event is “Join”, and $4$ customers from the group $2$ joined the queue of each the shops $1$, $2$. After that, the queues of the shops $1$, $2$, $3$ became $(2, 2, 2, 2)$, $(5, 5, 2, 2, 2, 2)$, $(5, 5)$.
+3. The 3-rd event is “Service”. There were $6$ customers in the queue of the shop $2$. Since it is larger than or equal to $3$, the third customer in the queue received a free dessert. Since this customer belongs to the group $2$, output $2$.
+4. The 4-th event is “Leave”. For each of the shops $1, 2$, there were $3$ customers in the queue. Thus $3$ customers left the queue of each of the shops $1$, $2$. Since there were less than $3$ customers in the queue of the shop $3$, all the customers in the queue left. After that, the queues of the shops $1, 2, 3$ became $(2)$, $(2, 2, 2)$, $()$.
+5. The 5-th event is “Service”. There were $1$ customer in the queue of the shop $1$. Since it is smaller than $2$, the staff of the shop $1$ ate the free dessert. Hence output $0$.
+6. The 6-th event is “Join”, and $2$ customers from the group $4$ joined the queue of each of the shops $2$, $3$. After that, the queues of the shops $1$, $2$, $3$ became $(2)$, $(2, 2, 2, 4, 4)$, $(4, 4)$.
+7. The 7-th event is “Service”. There were $2$ customers in the queue of the shop $3$. Since it is larger than or equal to $2$, the second customer received a free dessert. Since this customer belongs to the group $4$, output $4$.
 
-This sample input satisfies the constraints of Subtasks $2$, $7$, $8$.
+This sample input satisfies the constraints of Subtasks $2, 7, 8$.
 
 ### Sample Input 2
 
@@ -120,7 +120,7 @@ This sample input satisfies the constraints of Subtasks $2$, $7$, $8$.
 0
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, $3$, $5$, $7$, $8$.
+This sample input satisfies the constraints of Subtasks $1, 2, 3, 5, 7, 8$.
 
 ### Sample Input 3
 

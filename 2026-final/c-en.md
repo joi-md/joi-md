@@ -6,7 +6,7 @@ Score: $100$ points
 
 President K has prepared a game for the contestants of the JOI Final Stage.
 President K secretly has an $N \times N$ table $A$, each of whose cells contains a non-negative integer.
-Let $A_{i,j}$ denote the integer written in the cell in the $(i + 1)$-st row from the top ($0 \leq i \leq N - 1$) and the $(j + 1)$-st column from the left ($0 \leq j \leq N - 1$).
+Let $A_{i,j}$ denote the integer written in the cell in the <span style="white-space: nowrap;">$(i + 1)$-st</span> row from the top ($0 \leq i \leq N - 1$) and the <span style="white-space: nowrap;">$(j + 1)$-st</span> column from the left ($0 \leq j \leq N - 1$).
 The table $A$ satisfies the following conditions.
 
 <ul>
@@ -53,7 +53,7 @@ Round $r$ ($0 \leq r \leq R-1$) proceeds as follows.
 <li> President K gives contestant $(r, i)$ the following information.
 <ul>
 <li> the contestant's number $(r, i)$,
-<li> the information in the $(i + 1)$-st row of the table $A$, namely $A_{i,0}, A_{i,1}, \dots, A_{i,N-1}$,
+<li> the information in the <span style="white-space: nowrap;">$(i + 1)$-st</span> row of the table $A$, namely $A_{i,0}, A_{i,1}, \dots, A_{i,N-1}$,
 <li> the integers $B_{r,i,0}, B_{r,i,1}, \dots, B_{r,i,N-1}$, each of which is an integer between $0$ and $2^{64}-1$, inclusive, sent to contestant $(r, i)$ from the contestants in the previous round.
 <ul>
 <li> If $r > 0$, these integers are determined in interaction 3 described below.
@@ -83,7 +83,7 @@ Your submission must include <code>multi.h</code> using a <code>#include</code> 
 <ul>
 <li> The argument <code>N</code> represents the number of rows and columns of the table $A$.
 <li> The arguments <code>r</code> and <code>i</code> represent the contestant number $(r, i)$.
-<li> The argument <code>A</code> is a sequence of non-negative integers of length $N$, where <code>A[j]</code> ($0 \leq j \leq N - 1$) represents the integer $A_{i,j}$ written in the cell in the $(i + 1)$-st row from the top and the $(j + 1)$-st column from the left of the table $A$.
+<li> The argument <code>A</code> is a sequence of non-negative integers of length $N$, where <code>A[j]</code> ($0 \leq j \leq N - 1$) represents the integer $A_{i,j}$ written in the cell in the <span style="white-space: nowrap;">$(i + 1)$-st</span> row from the top and the <span style="white-space: nowrap;">$(j + 1)$-st</span> column from the left of the table $A$.
 <li> The argument <code>B</code> is a sequence of non-negative integers of length $N$, where <code>B[j]</code> ($0 \leq j \leq N - 1$) represents the integer $B_{r,i,j}$ sent from contestant $(r-1, j)$ to contestant $(r, i)$.
 If $r = 0$, then $\texttt{B[j]} = 0$.
 <li> This function must return a sequence of non-negative integers of length $1$ or $N$, representing the action taken by contestant $(r, i)$ given the information in the arguments <code>A</code>, <code>B</code>.
@@ -256,13 +256,13 @@ Since the value of $X$ has been answered, the game ends at this point.
 Because the answered value of $X$ is correct, the game succeeds.
 The number of rounds used in this game is $2$.
 
-This sample input satisfies the constraints of Subtasks $3, 4, 5,$ and $6$.
+This sample input satisfies the constraints of Subtasks $3, 4, 5, 6$.
 
 Among the files downloadable from the contest site, <code>sample-01-in.txt</code> corresponds to Sample Input 1.
 The archive downloadable from the contest site also contains further sample inputs:
 <code>sample-02-in.txt</code>, <code>sample-03-in.txt</code>, and <code>sample-04-in.txt</code>.
 <code>sample-02-in.txt</code> satisfies the constraints of all subtasks,
-<code>sample-03-in.txt</code> satisfies the constraints of Subtasks $3, 4, 5,$ and $6$,
-and <code>sample-04-in.txt</code> satisfies the constraints of Subtasks $4, 5,$ and $6$.
+<code>sample-03-in.txt</code> satisfies the constraints of Subtasks $3, 4, 5, 6$,
+and <code>sample-04-in.txt</code> satisfies the constraints of Subtasks $4, 5, 6$.
 
 

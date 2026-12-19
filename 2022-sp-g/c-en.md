@@ -64,13 +64,13 @@ Write one line to the standard output. The output should contain the maximum pos
 
 If we make a team consisting of the beaver $1$, the beaver $4$, and the beaver $5$, the condition of the task is satisfied.
 
-- The value of the luck of the beaver 1 is strictly larger than the values of the luck of the other two members.
-- The value of the implementation skill of the beaver 4 is strictly larger than the values of the implementation skill of the other two members.
-- The value of the consideration skill of the beaver 5 is strictly larger than the values of the consideration skill of the other two members.
+- The value of the luck of the beaver $1$ is strictly larger than the values of the luck of the other two members.
+- The value of the implementation skill of the beaver $4$ is strictly larger than the values of the implementation skill of the other two members.
+- The value of the consideration skill of the beaver $5$ is strictly larger than the values of the consideration skill of the other two members.
 
-Then, the maximum values of the consideration skill, implementation skill, luck of the members of the team are $5$, $4$, $4$, respectively. The total ability of the team is 13. Since it is impossible to make a team whose total ability is larger than or equal to 14, output 13.
+Then, the maximum values of the consideration skill, implementation skill, luck of the members of the team are $5$, $4$, $4$, respectively. The total ability of the team is $13$. Since it is impossible to make a team whose total ability is larger than or equal to $14$, output $13$.
 
-Note that if we make a team consisting of the beaver $1$, the beaver $3$, and the beaver $5$, the total ability becomes 15. However, since the beaver 1 does not have an ability whose value is strictly larger than the values of the same ability of the other two members, the condition of the task is not satisfied.
+Note that if we make a team consisting of the beaver $1$, the beaver $3$, and the beaver $5$, the total ability becomes $15$. However, since the beaver $1$ does not have an ability whose value is strictly larger than the values of the same ability of the other two members, the condition of the task is not satisfied.
 
 This sample input satisfies the constraints of all the subtasks.
 
@@ -94,7 +94,7 @@ This sample input satisfies the constraints of all the subtasks.
 15
 ~~~
 
-If we make a team consisting of the beaver 2, the beaver 3, and the beaver 4, the total ability of the team is $15$. Since it is impossible to make a team whose total ability is larger than or equal to 16, output 15. This sample input satisfies the constraints of all the subtasks.
+If we make a team consisting of the beaver $2$, the beaver $3$, and the beaver $4$, the total ability of the team is $15$. Since it is impossible to make a team whose total ability is larger than or equal to $16$, output $15$. This sample input satisfies the constraints of all the subtasks.
 
 ### Sample Input 3
 

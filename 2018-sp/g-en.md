@@ -12,7 +12,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-Alice is living in JOI Kingdom. She will invite Bob, who is living in Republic of IOI. Before she invites him, she is planning to send the airline route map of JOI Kingdom to him. JOI Kingdom is an island country consisting of $N$ islands, numbered from 0 to $N - 1$. There are $M$ airline routes in JOI Kingdom. For each $i$ ($0 \le i \le M - 1$), the $(i + 1)$-th airline route connects the island $A_{i}$ and the island $B_{i}$, in both directions. No two airline routes connect the same two islands. She must use a special telegraph machine operated by JOI Kingdom. She can send an undirected graph using the telegraph machine. However, when she uses it, the numbers of the vertices and the number of the edges will be shuffled randomly.
+Alice is living in JOI Kingdom. She will invite Bob, who is living in Republic of IOI. Before she invites him, she is planning to send the airline route map of JOI Kingdom to him. JOI Kingdom is an island country consisting of $N$ islands, numbered from $0$ to $N - 1$. There are $M$ airline routes in JOI Kingdom. For each $i$ ($0 \le i \le M - 1$), the <span style="white-space: nowrap;">$(i + 1)$-th</span> airline route connects the island $A_{i}$ and the island $B_{i}$, in both directions. No two airline routes connect the same two islands. She must use a special telegraph machine operated by JOI Kingdom. She can send an undirected graph using the telegraph machine. However, when she uses it, the numbers of the vertices and the number of the edges will be shuffled randomly.
 
 Precisely, the information will be sent as follows. Let $G$ be the graph sent by Alice. (Let $V$ be the number of vertices of $G$, and $U$ the number of edges of $G$.)
 
@@ -24,7 +24,7 @@ Precisely, the information will be sent as follows. Let $G$ be the graph sent by
 
 Note that only a simple graph can be sent using this telegraph machine. Here, a simple graph means a graph without multiple edges and self-loops.
 
-In other words, she can send a graph satisfying the following conditions: $(C_{i}, D_{i}) \ne (C_{j}, D_{j})$ and $(C_{i}, D_{i}) \ne$ $(D_{j},C_{j})$ are satisfied for every $i, j$ ($0 \le i < j \le U - 1$), and $C_{i} \ne D_{i}$ is satisfied for every $i$ ($0 \le i \le U - 1$).
+In other words, she can send a graph satisfying the following conditions: $(C_{i}, D_{i}) \ne (C_{j}, D_{j})$ and $(C_{i}, D_{i}) \ne (D_{j}, C_{j})$ are satisfied for every $i, j$ ($0 \le i < j \le U - 1$), and $C_{i} \ne D_{i}$ is satisfied for every $i$ ($0 \le i \le U - 1$).
 
 Alice wants to send the airline route map of JOI Kingdom to Bob using a graph with minimum number of vertices.
 
@@ -49,12 +49,12 @@ You need to submit two files. The first file is `Alice.cpp`. This file outputs i
 
     - `void InitG( int V, int U )`
         This function specifies the number of vertices of $G$ and the number of edges of $G$.
-        - The parameter `V` is the number of vertices of $G$. The parameter `V` should be an integer between 1 and 1500, inclusive. If the call to this function has parameters outside this range, your program is considered as Wrong Answer [1].
+        - The parameter `V` is the number of vertices of $G$. The parameter `V` should be an integer between $1$ and $1500$, inclusive. If the call to this function has parameters outside this range, your program is considered as Wrong Answer [1].
         - The parameter `U` is the number of edges of $G$. The parameter `U` should be an integer between $0$ and $V(V - 1)/2$, inclusive. If the call to this function has parameters outside this range, your program is considered as Wrong Answer [2].
     - `void MakeG( int pos, int C, int D )`
         This function specifies the edges of $G$.
-        - The parameter `pos` is the number of the edge specified by the call. The parameter `pos` should be an integer between 0 and $U - 1$, inclusive. If the call to this function has parameters outside this range, your program is considered as Wrong Answer [3]. This function should not be called more than once with the same parameter `pos`. If this function is called more than once with the same parameter, your program is considered as Wrong Answer [4].
-        - The parameters `C` and `D` are the vertices of the edge `pos` of the graph $G$. `C` and `D` should be integers between 0 and $V - 1$, inclusive. Also, $\texttt{C} \ne \texttt{D}$ should be satisfied. If `C` or `D` does not satisfy these conditions, your program is considered as Wrong Answer [5].
+        - The parameter `pos` is the number of the edge specified by the call. The parameter `pos` should be an integer between $0$ and $U - 1$, inclusive. If the call to this function has parameters outside this range, your program is considered as Wrong Answer [3]. This function should not be called more than once with the same parameter `pos`. If this function is called more than once with the same parameter, your program is considered as Wrong Answer [4].
+        - The parameters `C` and `D` are the vertices of the edge `pos` of the graph $G$. `C` and `D` should be integers between $0$ and $V - 1$, inclusive. Also, $\texttt{C} \ne \texttt{D}$ should be satisfied. If `C` or `D` does not satisfy these conditions, your program is considered as Wrong Answer [5].
 
         Here, $U$ and $V$ are the integers specified by `InitG`.
 
@@ -78,7 +78,7 @@ The second file is `Bob.cpp`. This file outputs, given information of the graph 
         - The parameter `M` is the recovered number of airline routes in JOI Kingdom. `M` is an integer which should be equal to the actual number of airline routes in JOI Kingdom. If they are not equal, your program is considered as Wrong Answer [11].
     - `void MakeMap( int A, int B )`
         This function specifies the number of airline routes in JOI Kingdom.
-        - The parameters `A` and `B` mean there is an airline route connecting the island `A` and the island `B`. `A` and `B` are integers between 0 and $N - 1$, inclusive. Also, $\texttt{A} \ne \texttt{B}$ should be satisfied. If `A` or `B` does not satisfy these conditions, your program is considered as Wrong Answer $[12]$. If there does not exist an airline route connecting the island `A` and the island `B` in JOI Kingdom, your program is considered as Wrong Answer [13]. The airline route described by a call to this function should be different from the airline routes of previous calls. When `MakeMap( A, B )` is called, if either `MakeMap( A, B )` or `MakeMap( B, A )` was already called before, your program is considered as Wrong Answer [14].
+        - The parameters `A` and `B` mean there is an airline route connecting the island `A` and the island `B`. `A` and `B` are integers between $0$ and $N - 1$, inclusive. Also, $\texttt{A} \ne \texttt{B}$ should be satisfied. If `A` or `B` does not satisfy these conditions, your program is considered as Wrong Answer $[12]$. If there does not exist an airline route connecting the island `A` and the island `B` in JOI Kingdom, your program is considered as Wrong Answer [13]. The airline route described by a call to this function should be different from the airline routes of previous calls. When `MakeMap( A, B )` is called, if either `MakeMap( A, B )` or `MakeMap( B, A )` was already called before, your program is considered as Wrong Answer [14].
         Here, $N$ is the integer value specified by `InitMap`.
 
     In the function `Bob`, after calling the function `InitMap` once, the function `MakeMap` should be called exactly $M$ times. If the function `InitMap` is called twice, your program is considered as Wrong Answer [15]. If the function `MakeMap` is called before the function `InitMap` is called, your program is considered as Wrong Answer [16]. If `InitMap` is not called when the function `Bob` terminates, or, the function `MakeMap` is not called $M$ times, your program is considered as Wrong Answer [17]. Here, $M$ is the integer value specified by `InitMap`.
@@ -141,7 +141,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-There are 3 subtasks. The score and additional constraints of each subtask are as follows:
+There are $3$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$22$ points]
 
@@ -157,8 +157,8 @@ There are no additional constraints.
 
 ### Grading
 
-- In Subtask 1 or Subtask 2, if your program solves all of the test cases, you get full score.
-- In Subtask 3, if your program solves all of the test cases, your score is calculated as follows. Let $\mathrm{MaxDiff}$ be the maximum of the difference $V - N$.
+- In Subtask $1$ or Subtask $2$, if your program solves all of the test cases, you get full score.
+- In Subtask $3$, if your program solves all of the test cases, your score is calculated as follows. Let $\mathrm{MaxDiff}$ be the maximum of the difference $V - N$.
     - When $101\le\mathrm{MaxDiff}$, your score is $0$.
     - When $21\le\mathrm{MaxDiff}\le100$, your score is $13+\left[\dfrac{100 - \mathrm{MaxDiff}}{4}\right]$. Here, $[x]$ is the largest integer not exceeding $x$.
     - When $13\le\mathrm{MaxDiff}\le20$, your score is $33+(20 - \mathrm{MaxDiff})\times3$.

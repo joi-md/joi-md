@@ -19,7 +19,7 @@ Given the size of the pasture and the data of fences already built, write a prog
 Read the following data from the standard input.
 
 - The first line of the input contains two space separated integers $N$ and $S$. This means the pasture is the area with the X-coordinate and the Y-coordinate both between $-S$ and $S$ , inclusive, and there have already been $N$ fences in Mr. JOI’s lot.
-- The $i$-th line ($1 \le i \le N$) of the following $N$ lines contains four space separated integers $A_{i}, B_{i}, C_{i}$ and $D_{i}$. This means the $i$-th fence already built is the line segment connecting two points ($A_{i}, B_{i}$) and $(C_{i}, D_{i})$.
+- The $i$-th line ($1 \le i \le N$) of the following $N$ lines contains four space separated integers $A_{i}, B_{i}, C_{i}$ and $D_{i}$. This means the $i$-th fence already built is the line segment connecting two points $(A_{i}, B_{i})$ and $(C_{i}, D_{i})$.
 
 ### Output
 
@@ -41,7 +41,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-There are 3 subtasks. The score and additional constraints of each subtask are as follows:
+There are $3$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$18$ points]
 
@@ -74,7 +74,7 @@ There are no additional constraints.
 
 The fences already built in Sample Input 1 are depicted on the left of the following picture. The dotted square at the center is the boundary of the pasture.
 
-A way to enclose the pasture in this sample input is depicted on the right, where thin line segments represent new fences. Building these fences costs 29, and this is the minimum possible cost. In this sample input, other than `29.0000000000`, outputs such as `29` and `28.999` are also judged correct.
+A way to enclose the pasture in this sample input is depicted on the right, where thin line segments represent new fences. Building these fences costs $29$, and this is the minimum possible cost. In this sample input, other than `29.0000000000`, outputs such as `29` and `28.999` are also judged correct.
 
 <p><img src="https://img.atcoder.jp/joisc2018/fences-en-p3-1.png" alt="Figure" style="max-width:100%;height:auto;"></p>
 

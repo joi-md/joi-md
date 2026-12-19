@@ -10,7 +10,7 @@ Sometimes, beavers living in some islands gather in an island, and have a meetin
 
 Here, when the attendees of a meeting are fixed, each attendee of the meeting moves from his/her island of residence to the location of the meeting by passing through the minimum number of bridges.
 
-The attendees of a meeting are looking forward to it very much if there are many candidates for the location of the meeting. When the attendees of a meeting are fixed, the expectation score of the meeting is calculated as the number of candidate islands for the location of the meeting satisfying the above condition. For each integer $j$ between 1 and $N$, inclusive, you want to know the maximum expectation score of a meeting where $j$ beavers will attend.
+The attendees of a meeting are looking forward to it very much if there are many candidates for the location of the meeting. When the attendees of a meeting are fixed, the expectation score of the meeting is calculated as the number of candidate islands for the location of the meeting satisfying the above condition. For each integer $j$ between $1$ and $N$, inclusive, you want to know the maximum expectation score of a meeting where $j$ beavers will attend.
 
 Write a program which, given the information of the islands, calculates, for each number of attendees, the maximum expectation score of a meeting.
 
@@ -65,15 +65,15 @@ Write $N$ lines to the standard output. In the $j$-th line ($1 \le j \le N$), ou
 1
 ~~~
 
-For example, we consider a meeting where the beaver in the island 1 and the beaver in the island 3 will attend. For each island, the sum of the numbers of bridges they have to pass through is calculated as follows.
+For example, we consider a meeting where the beaver in the island $1$ and the beaver in the island $3$ will attend. For each island, the sum of the numbers of bridges they have to pass through is calculated as follows.
 
-- If they gather in the island 1, the the beaver in the island 1 does not pass through bridges, and the beaver in the island 3 has to pass through 2 bridges. The sum is 2.
-- If they gather in the island 2, the sum of the numbers of bridges they have to pass through is 2.
-- If they gather in the island 3, the sum of the numbers of bridges they have to pass through is 2.
-- If they gather in the island 4, the sum of the numbers of bridges they have to pass through is 4.
-- If they gather in the island 5, the sum of the numbers of bridges they have to pass through is 4.
+- If they gather in the island $1$, the the beaver in the island $1$ does not pass through bridges, and the beaver in the island $3$ has to pass through $2$ bridges. The sum is $2$.
+- If they gather in the island $2$, the sum of the numbers of bridges they have to pass through is $2$.
+- If they gather in the island $3$, the sum of the numbers of bridges they have to pass through is $2$.
+- If they gather in the island $4$, the sum of the numbers of bridges they have to pass through is $4$.
+- If they gather in the island $5$, the sum of the numbers of bridges they have to pass through is $4$.
 
-The candidates for the location of the meeting are the islands $1, 2, 3$. Therefore, the expectation score of this meeting is 3.
+The candidates for the location of the meeting are the islands $1, 2, 3$. Therefore, the expectation score of this meeting is $3$.
 
 ### Sample Input 2
 

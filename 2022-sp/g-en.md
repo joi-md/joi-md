@@ -19,7 +19,7 @@ In this game, Anna and Bruno stay in different rooms. They can communicate with 
 When the game starts, in the beginning, Anna declares an integer $m$ between $1$ and $2\,000$, inclusive. Then they play $Q$ rounds. The round $i$ ($1 \le i \le Q$) is performed as follows.
 
 1. D-taro gives an integer $A_{i}$ to Anna.
-2. Anna inputs arrays $s_{i}, t_{i}$ into the device. Every element of the arrays $s_{i}, t_{i}$ should be either $0$ or $1$. The arrays $s_{i}, t_{i}$ should have the same length, and the length is between 1 and $m$, inclusive.
+2. Anna inputs arrays $s_{i}, t_{i}$ into the device. Every element of the arrays $s_{i}, t_{i}$ should be either $0$ or $1$. The arrays $s_{i}, t_{i}$ should have the same length, and the length is between $1$ and $m$, inclusive.
 3. Let $u_{i}$ be an array obtained from the arrays $s_{i}$ and $t_{i}$ by riffle shuffle (see below). Then the device sends $u_{i}$ to Bruno.
 4. Bruno sends an integer to D-taro. If this integer is the same as the integer $A_{i}$ given by D-taro to Anna, Anna and Bruno win for this round.
 
@@ -50,7 +50,7 @@ The first file is `Anna.cpp`. It should implement Anna’s strategy. It should i
     - The parameter `A` is the integer $A_{i}$ given by D-taro to Anna.
     - The return value is the pair of the two arrays $s_{i}, t_{i}$ input by Anna into the device.
     - Every element of the arrays $s_{i}, t_{i}$ should be either $0$ or $1$. If this condition is not satisfied, your program is judged as Wrong Answer [2].
-    - Both of the lengths of the arrays $s_{i}, t_{i}$ should be between 1 and $m$, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [3].
+    - Both of the lengths of the arrays $s_{i}, t_{i}$ should be between $1$ and $m$, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [3].
     - The arrays $s_{i}, t_{i}$ should have the same length. If this condition is not satisfied, your program is judged as Wrong Answer [4].
 
 The second file is `Bruno.cpp`. It should implement Bruno’s strategy. It should implement the following function. The program should include `Bruno.h` using the preprocessing directive `#include`.

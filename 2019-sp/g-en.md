@@ -2,7 +2,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-There are $N$ cities in JOI Country. The cities are numbered from 1 to $N$. There are $N - 1$ roads, numbered from 1 to $N - 1$. The road $i$ ($1 \le i \le N - 1$) contains two lanes: a lane from the city $A_{i}$ toward the city $B_{i}$ and a lane from the city $B_{i}$ toward the city $A_{i}$. Thus, the all roads are bidirectional. It is possible to travel between any pair of cities by using roads.
+There are $N$ cities in JOI Country. The cities are numbered from $1$ to $N$. There are $N - 1$ roads, numbered from $1$ to $N - 1$. The road $i$ ($1 \le i \le N - 1$) contains two lanes: a lane from the city $A_{i}$ toward the city $B_{i}$ and a lane from the city $B_{i}$ toward the city $A_{i}$. Thus, the all roads are bidirectional. It is possible to travel between any pair of cities by using roads.
 
 Currently, all lanes of all roads are not paved. For each lane of each road, we know the cost to pave the lane. Of the road $i$ ($1 \le i \le N - 1$), the cost to pave the lane from the city $A_{i}$ toward the city $B_{i}$ is $C_{i}$ and the cost to pave the lane from the city $B_{i}$ toward the city $A_{i}$ is $D_{i}$.
 
@@ -77,9 +77,9 @@ Write $Q$ lines to the standard output. The $j$-th ($1 \le j \le Q$) line should
 1
 ~~~
 
-Consider the plan 1: Mr. K will designate exactly 1 city as a resort city. If he designates the city 1 as a resort city, the lane from the city 2 toward the city 1 of the road 1, the lane from the city 3 toward the city 1 of the road 2, and the lane from the city 4 toward the city 1 of the road 3 will be paved. Hence, the following lanes will be left unpaved: the lane from the city 1 toward the city 2 of the road 1, the lane from the city 1 toward the city 3 of the road 2, and the lane from the city 1 toward the city 4 of the road 3. The total cost of paving these lanes is $1 + 3 + 5 = 9$. There is no way to designate a city so that the total cost is less than 9. Thus, the answer is 9.
+Consider the plan 1: Mr. K will designate exactly $1$ city as a resort city. If he designates the city $1$ as a resort city, the lane from the city $2$ toward the city $1$ of the road $1$, the lane from the city $3$ toward the city $1$ of the road $2$, and the lane from the city $4$ toward the city $1$ of the road $3$ will be paved. Hence, the following lanes will be left unpaved: the lane from the city $1$ toward the city $2$ of the road $1$, the lane from the city $1$ toward the city $3$ of the road $2$, and the lane from the city $1$ toward the city $4$ of the road $3$. The total cost of paving these lanes is $1 + 3 + 5 = 9$. There is no way to designate a city so that the total cost is less than $9$. Thus, the answer is $9$.
 
-Consider the plan 2: Mr. K will designate exactly 2 cities as resort cities. If he designates the city 3 and the city $4$ as resort cities, the lane from the city $1$ toward the city $2$ of the road $1$ will be the only lane to be left unpaved. The cost to pave this lane is 1. There is no way to designate 2 cities so that the total cost is less than $1$. Thus, the answer is 1.
+Consider the plan 2: Mr. K will designate exactly $2$ cities as resort cities. If he designates the city $3$ and the city $4$ as resort cities, the lane from the city $1$ toward the city $2$ of the road $1$ will be the only lane to be left unpaved. The cost to pave this lane is $1$. There is no way to designate $2$ cities so that the total cost is less than $1$. Thus, the answer is $1$.
 
 ### Sample Input 2
 
@@ -99,7 +99,7 @@ Consider the plan 2: Mr. K will designate exactly 2 cities as resort cities. If 
 36
 ~~~
 
-This sample input satisfies the constraints for Subtask 2.
+This sample input satisfies the constraints for Subtask $2$.
 
 ### Sample Input 3
 
@@ -120,7 +120,7 @@ This sample input satisfies the constraints for Subtask 2.
 14
 ~~~
 
-This sample input satisfies the constraints for Subtask 3.
+This sample input satisfies the constraints for Subtask $3$.
 
 ### Sample Input 4
 

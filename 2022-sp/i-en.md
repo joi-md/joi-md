@@ -47,7 +47,7 @@ Write $Q$ lines to the standard output. The $k$-th line ($1 \le k \le Q$) of out
 
 - $1 \le Q \le 500\,000$.
 - $1 \le L \le 1\,000\,000\,000 (= 10^{9})$.
-- $T_{i}$ is 1 or 2 ($1 \le i \le Q$).
+- $T_{i}$ is $1$ or $2$ ($1 \le i \le Q$).
 - $0 \le X_{i} \le 1\,000\,000\,000 (= 10^{9})$ ($1 \le i \le Q$).
 - $1 \le A_{i} \le 1\,000\,000\,000 (= 10^{9})$ ($1 \le i \le Q$).
 
@@ -81,12 +81,12 @@ Write $Q$ lines to the standard output. The $k$-th line ($1 \le k \le Q$) of out
 
 In this sample input, the operations and the answer to the question for each $k$ are as follows.
 
-1. JOI-kun places an ant at the point of coordinate 1. Assume that JOI-kun claps hands. Since there is no sugar cube, the answer to the question for $k = 1$ is 0.
-2. JOI-kun places a sugar cube at the point of coordinate 2. Assume that JOI-kun claps hands. Then, the ant of coordinate $1$ eats the sugar cube of coordinate $2$. Therefore, the answer to the question for $k = 2$ is 1.
-3. JOI-kun places an ant at the point of coordinate 3. Assume that JOI-kun claps hands. Then, both of the ants of coordinates $1, 3$ eat the sugar cube of coordinate 2. Therefore, the answer to the question for $k = 3$ is 1.
-4. JOI-kun places a sugar cube at the point of coordinate 0. Assume that JOI-kun claps hands. The number of sugar cubes eaten by at least one ant becomes maximum if the ant of coordinates 1 eats the sugar cube of coordinate 0 and the ant of coordinates 3 eats the sugar cube of coordinate 2. Therefore, the answer to the question for $k = 4$ is 2.
+1. JOI-kun places an ant at the point of coordinate $1$. Assume that JOI-kun claps hands. Since there is no sugar cube, the answer to the question for $k = 1$ is $0$.
+2. JOI-kun places a sugar cube at the point of coordinate $2$. Assume that JOI-kun claps hands. Then, the ant of coordinate $1$ eats the sugar cube of coordinate $2$. Therefore, the answer to the question for $k = 2$ is $1$.
+3. JOI-kun places an ant at the point of coordinate $3$. Assume that JOI-kun claps hands. Then, both of the ants of coordinates $1, 3$ eat the sugar cube of coordinate $2$. Therefore, the answer to the question for $k = 3$ is $1$.
+4. JOI-kun places a sugar cube at the point of coordinate $0$. Assume that JOI-kun claps hands. The number of sugar cubes eaten by at least one ant becomes maximum if the ant of coordinates $1$ eats the sugar cube of coordinate $0$ and the ant of coordinates $3$ eats the sugar cube of coordinate $2$. Therefore, the answer to the question for $k = 4$ is $2$.
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, $4$.
+This sample input satisfies the constraints of Subtasks $1, 2, 4$.
 
 ### Sample Input 2
 
@@ -139,7 +139,7 @@ This sample input satisfies the constraints of Subtasks $1$, $2$, $4$.
 2858949076
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, $4$.
+This sample input satisfies the constraints of Subtasks $1, 2, 4$.
 
 ### Sample Input 3
 
@@ -192,7 +192,7 @@ This sample input satisfies the constraints of Subtasks $1$, $2$, $4$.
 44
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $4$.
+This sample input satisfies the constraints of Subtasks $1, 4$.
 
 ### Sample Input 4
 
@@ -245,4 +245,4 @@ This sample input satisfies the constraints of Subtasks $1$, $4$.
 4501234333
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $3$, $4$.
+This sample input satisfies the constraints of Subtasks $1, 3, 4$.

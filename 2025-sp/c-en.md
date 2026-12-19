@@ -84,7 +84,7 @@ Write $Q$ lines to the standard output. In the $k$-th line ($1 \le k \le Q$), ou
 1
 ~~~
 
-For the first trip, Bitaro can move from the summit of the mountain at cell $(1, 1)$ to the summit of the mountain at cell $(2, 2)$ by using 3 high jumps, in the following way:
+For the first trip, Bitaro can move from the summit of the mountain at cell $(1, 1)$ to the summit of the mountain at cell $(2, 2)$ by using $3$ high jumps, in the following way:
 
 - First high jump
 
@@ -105,7 +105,7 @@ For the first trip, Bitaro can move from the summit of the mountain at cell $(1,
     - Move to cell $(2, 2)$.
     - Land at the summit of the cell $(2, 2)$’s mountain.
 
-It is impossible to end the first trip with less than 3 high jumps. Therefore, output 3 in the first line.
+It is impossible to end the first trip with less than $3$ high jumps. Therefore, output $3$ in the first line.
 
 For the second trip, it is impossible to realize the trip. Therefore, output `-1` in the second line.
 
@@ -189,4 +189,4 @@ This sample input satisfies the constraints of all subtasks.
 1
 ~~~
 
-This sample input satisfies the constraints of Subtasks 1, 2, 4, and 5.
+This sample input satisfies the constraints of Subtasks $1, 2, 4, 5$.

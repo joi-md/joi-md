@@ -14,7 +14,7 @@ Score: $100$ points
 
 Anna and Bruno are archaeologists. They excavate ruins of IOI Kingdom. In the ruin A, Anna discovered the layout of an old machine. In the ruin B, Bruno discovered the actual machine.
 
-This machine consists of $N$ devices. The devices are attached to an electric wire in a row. There are three types of devices called `X`, `Y`, `Z`. From the left, the devices are numbered from 0 through $N - 1$. The type of the device $i$ ($0 \le i \le N - 1$) is $S_{i}$. In other words, $S_{i}$ is either `X`, `Y`, or `Z`.
+This machine consists of $N$ devices. The devices are attached to an electric wire in a row. There are three types of devices called `X`, `Y`, `Z`. From the left, the devices are numbered from $0$ through $N - 1$. The type of the device $i$ ($0 \le i \le N - 1$) is $S_{i}$. In other words, $S_{i}$ is either `X`, `Y`, or `Z`.
 
 Since the machine is too big, Bruno decided to remove the devices, one by one, from the machine. However, since the devices interact with each other by an electric wire, he must be very careful about the order of removal.
 
@@ -25,7 +25,7 @@ Concerning a way to remove a device from the machine, we define the following.
 
 Bruno has to remove all of the $N$ devices from the machine so that the number of good removals is the maximum possible. However, since the three types of devices look similar, he cannot distinguish the types of the devices.
 
-Since Anna has the layout of the machine, she knows the type of each device attached to the machine. Thus, she will use a transmitter to help Bruno. Using the transmitter, she can send a sequence of characters. Each character she can send is either 0 or 1.
+Since Anna has the layout of the machine, she knows the type of each device attached to the machine. Thus, she will use a transmitter to help Bruno. Using the transmitter, she can send a sequence of characters. Each character she can send is either $0$ or $1$.
 
 Write a program which implements Anna’s strategy and Bruno’s strategy so that the number of good removals is the maximum possible. In this task, if the number of characters sent by Anna to Bruno is smaller, your will get higher score.
 
@@ -43,17 +43,17 @@ The first file is `Anna.cpp`. It should implement Anna’s strategy. It should i
 Your program can call the following function.
 
 - `void Send(int a)`
-    Using this function, Anna sends a character, 0 or 1, to Bruno.
-    - The parameter `a` is an information sent to Bruno. It should be 0 or 1. If this condition is not satisfied, your program is judged as Wrong Answer [1].
-    - The function `Send` should not be called more than 200 000 times. If it is called more than 200 000 times, your program is judged as Wrong Answer [2].
+    Using this function, Anna sends a character, $0$ or $1$, to Bruno.
+    - The parameter `a` is an information sent to Bruno. It should be $0$ or $1$. If this condition is not satisfied, your program is judged as Wrong Answer [1].
+    - The function `Send` should not be called more than $200\,000$ times. If it is called more than $200\,000$ times, your program is judged as Wrong Answer [2].
 
 The second file is `Bruno.cpp`. It should implement Bruno’s strategy. It should implement the following function. The program should include `Bruno.h` using the preprocessing directive `#include`.
 
 - `void Bruno(int N, int L, std::vector<int> A)`
     After the function `Anna` is called, this function is called exactly once.
     - The parameter `N` is the number of devices $N$.
-    - The parameter `L` is the number $L$ of characters, 0 or 1, sent by Anna.
-    - The parameter `A` is an array of length $L$. It means Anna sent the sequence `A[0],A[1],...,A[L-1]` of characters to Bruno, in this order. Each character of the sequence is either 0 or 1.
+    - The parameter `L` is the number $L$ of characters, $0$ or $1$, sent by Anna.
+    - The parameter `A` is an array of length $L$. It means Anna sent the sequence `A[0],A[1],...,A[L-1]` of characters to Bruno, in this order. Each character of the sequence is either $0$ or $1$.
 
 Your program can call the following function.
 
@@ -150,17 +150,17 @@ X Y X Z
 
 </div>
 
-In these sample function calls, the 4 devices will be removed by the following way.
+In these sample function calls, the $4$ devices will be removed by the following way.
 
-1. In the beginning, the 4 devices are `X Y X Z`.
-2. Bruno removes the device 2. The devices become `X Y - Z`. Here `-` means the device in this position was already removed.
+1. In the beginning, the $4$ devices are `X Y X Z`.
+2. Bruno removes the device $2$. The devices become `X Y - Z`. Here `-` means the device in this position was already removed.
 3. Bruno removes the device $1$. The devices become `X - - Z`. Since $(x, y, z) = (0, 1, 3)$ satisfies the condition, it is a good removal.
-4. Bruno removes the device 0. The devices become `- - - Z`.
-5. Finally, Bruno removes the device 3. The devices become `- - - -`.
+4. Bruno removes the device $0$. The devices become `- - - Z`.
+5. Finally, Bruno removes the device $3$. The devices become `- - - -`.
 
-The number of good removals is 1.
+The number of good removals is $1$.
 
-In this sample input, the number of good removals cannot be greater than 1.
+In this sample input, the number of good removals cannot be greater than $1$.
 
 <style>
 .joisc2021-ancient-machine-en-table { position:relative;max-width:100%;overflow-x:auto;margin:1em 0; }

@@ -22,7 +22,7 @@ Read the following data from the standard input.
 
 - The first line of input contains two space separated integers $R, C$. This means the field is a rectangular grid with $R$ rows and $C$ columns.
 - The second line of input contains an integer $N$, the number of cells in the field which have JOI grasses in the spring of the first year of immigration.
-- The $i$-th line ($1 \le i \le N$) of the following $N$ lines contains two space separated integers $S_{i}, E_{i}$. This means the cell ($S_{i}, E_{i}$) has JOI grasses in the spring of the first year of immigration.
+- The $i$-th line ($1 \le i \le N$) of the following $N$ lines contains two space separated integers $S_{i}, E_{i}$. This means the cell $(S_{i}, E_{i})$ has JOI grasses in the spring of the first year of immigration.
 
 ### Output
 
@@ -42,7 +42,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-There are 6 subtasks. The score and additional constraints of each subtask are as follows:
+There are $6$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$5$ points]
 
@@ -94,7 +94,7 @@ In Sample Input 1, the following cells have JOI grasses in the spring of the fir
 
 The field in the new planet; cells with ‘0’ have JOI grasses in the spring of the first year of immigration.
 
-In this sample input, if we choose the directions of the wind for the first 3 years are west, south, south, then all the cells will have JOI grasses in the spring after 3 years. The numbers in the following table describe when each cell has JOI grasses in the spring. This is the minimum number of years.
+In this sample input, if we choose the directions of the wind for the first $3$ years are west, south, south, then all the cells will have JOI grasses in the spring after $3$ years. The numbers in the following table describe when each cell has JOI grasses in the spring. This is the minimum number of years.
 
 <div class="joisc2017-cultivation-en-table" markdown="1">
 <table>

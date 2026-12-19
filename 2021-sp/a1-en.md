@@ -75,7 +75,7 @@ In this task, you can use a library which contains a function calculating an ang
 
 For each output data, your score is calculated in the following way.
 
-If your output is incorrect, your score is $0$. For example, if the output sequence $P_{1}, P_{2}, \ldots, P_{N}$ is not permutation of $1$, $2$, $\ldots$, $N$ or the format of the output is incorrect, your score is $0$.
+If your output is incorrect, your score is $0$. For example, if the output sequence $P_{1}, P_{2}, \ldots, P_{N}$ is not permutation of $1, 2, \ldots, N$ or the format of the output is incorrect, your score is $0$.
 
 If your output is correct, your score is calculated as follows. Let $Z$ (degree) be the minimum angle of the polygonal line at the $N - 2$ checkpoints, except for the starting checkpoint and the last checkpoint. Then your score $S$ is calculated by the following formula.
 
@@ -86,7 +86,7 @@ Here the function $f(\alpha )$ ($0 \le \alpha \le1$) is defined by
 
 $f(\alpha) = 4\alpha^4 + \alpha$.
 
-Your score for this task is the sum of your scores for the 6 input data, rounded to the nearest integer.
+Your score for this task is the sum of your scores for the $6$ input data, rounded to the nearest integer.
 
 For each input data, the values of $N, Z_{0}$ and the score are given in the following table.
 

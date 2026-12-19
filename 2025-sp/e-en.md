@@ -4,18 +4,18 @@ Score: $100$ points
 
 JOI-kun lives in the country of IOI, which is famous for its large lake. Today, a stamp rally competition will be held around the lake.
 
-Around the lake, there are $2N$ evenly spaced locations, numbered from $1$ to $2N$ in a clockwise manner. Additionally, there are $2N$ one-way roads connecting adjacent locations. Road $i$ ($1 \le i \le 2N - 1$) goes from location $i$ to location $i+ 1$, and road $2N$ goes from location $2N$ to location 1. At the midpoint of each road, there is a stamp station.
+Around the lake, there are $2N$ evenly spaced locations, numbered from $1$ to $2N$ in a clockwise manner. Additionally, there are $2N$ one-way roads connecting adjacent locations. Road $i$ ($1 \le i \le 2N - 1$) goes from location $i$ to location $i+ 1$, and road $2N$ goes from location $2N$ to location $1$. At the midpoint of each road, there is a stamp station.
 
-There are $N$ colors of stamps numbered from 1 to $N$. The color of the stamp that can be obtained at the stamp station on road $i$ ($1 \le i \le 2N$) is given by $A_{i}$. For each color $j$ ($1 \le j \le N$), there are exactly 2 stamp stations where the stamp of that color can be obtained.
+There are $N$ colors of stamps numbered from $1$ to $N$. The color of the stamp that can be obtained at the stamp station on road $i$ ($1 \le i \le 2N$) is given by $A_{i}$. For each color $j$ ($1 \le j \le N$), there are exactly $2$ stamp stations where the stamp of that color can be obtained.
 
 JOI-kun, equipped with many stamp cards, participates in the stamp rally competition. Each stamp card has two spaces, left and right, where stamps can be pressed. At most one stamp can be placed in each space. Initially, all stamp cards are blank.
 
 The process of the stamp rally competition for JOI-kun is as follows:
 
 1. First, he selects one of the $2N$ locations as the starting point and moves there. If he selects location $i$ ($1 \le i \le 2N$), he must pay a participation cost of $C_{i}$.
-2. Next, he can instruct the event organizers to swap adjacent stamp stations. Specifically, he can swap the stamp stations on roads $2N$ and 1, or swap the stations on roads $i - 1$ and $i$ for any $i$ ($2 \le i \le 2N$).
+2. Next, he can instruct the event organizers to swap adjacent stamp stations. Specifically, he can swap the stamp stations on roads $2N$ and $1$, or swap the stations on roads $i - 1$ and $i$ for any $i$ ($2 \le i \le 2N$).
 
-    Each swap costs $X$, and JOI-kun can issue as many swap commands as he wants, possibly none. Swaps are executed immediately upon command. However, to prevent cheating, it is not allowed to exchange stamp stations that cross the starting location that JOI-kun has chosen. That is, if he starts at location 1, swapping the stations on roads $2N$ and 1 is forbidden. If he starts at location $i$ ($2 \le i \le 2N$), swapping the stations on roads $i - 1$ and $i$ is forbidden.
+    Each swap costs $X$, and JOI-kun can issue as many swap commands as he wants, possibly none. Swaps are executed immediately upon command. However, to prevent cheating, it is not allowed to exchange stamp stations that cross the starting location that JOI-kun has chosen. That is, if he starts at location $1$, swapping the stations on roads $2N$ and $1$ is forbidden. If he starts at location $i$ ($2 \le i \le 2N$), swapping the stations on roads $i - 1$ and $i$ is forbidden.
 
 3. After that, JOI-kun starts from his chosen location and moves clockwise, visiting each of the $2N$ stamp stations in sequence. When visiting a stamp station, he can press the stamp onto his stamp cards as many times as he likes. He can also stamp both the left and right spaces of a single card at the same station. However, for each stamp card, he must always stamp the left space before the right space; that is, he cannot stamp the right space if the left space of that stamp card is still empty.
 
@@ -83,22 +83,22 @@ Write $Q$ lines to the standard output, where the $q$-th line ($1 \le q \le Q$) 
 4
 ~~~
 
-Consider the case where JOI-kun selects location $2$ as the starting point and instructs the exchange of the stamp stations installed on road 3 and road 4.
+Consider the case where JOI-kun selects location $2$ as the starting point and instructs the exchange of the stamp stations installed on road $3$ and road $4$.
 
 In this case,
 
 - The total cost paid by JOI-kun is $C_{2} + X \times 1 = 3$.
 - JOI-kun visits the stamp stations in the order of roads $2, 3, 4, 5, 6, 1$, and the stamp colors available at each station in sequence are $2, 3, 2, 1, 3, 1$.
-- The number of types of stamp cards stamped on both spaces that JOI-kun can collect is 8.
+- The number of types of stamp cards stamped on both spaces that JOI-kun can collect is $8$.
 
-    - For example, to obtain a stamped card with a stamp of color 3 on the left and a stamp of color 1 on the right, JOI-kun can stamp the left side at road 3 and the right side at road 1.
-    - However, note that it is impossible to obtain a stamped card with a stamp of color 1 on the left and color 2 on the right.
+    - For example, to obtain a stamped card with a stamp of color $3$ on the left and a stamp of color $1$ on the right, JOI-kun can stamp the left side at road $3$ and the right side at road $1$.
+    - However, note that it is impossible to obtain a stamped card with a stamp of color $1$ on the left and color $2$ on the right.
 
-Since it is impossible to obtain 8 or more types of stamped cards with a cost of 2 or less, the first line of the output should be 3.
+Since it is impossible to obtain $8$ or more types of stamped cards with a cost of $2$ or less, the first line of the output should be $3$.
 
-Additionally, if JOI-kun selects location $3$ as the starting point and does not instruct any stamp station exchange, he can obtain 9 types of stamped cards.
+Additionally, if JOI-kun selects location $3$ as the starting point and does not instruct any stamp station exchange, he can obtain $9$ types of stamped cards.
 
-In this case, the total cost paid by JOI-kun is $C_{3} + X \times 0 = 4$. Since it is impossible to obtain 9 or more types of stamped cards with a cost of 3 or less, the second line of the output should be 4.
+In this case, the total cost paid by JOI-kun is $C_{3} + X \times 0 = 4$. Since it is impossible to obtain $9$ or more types of stamped cards with a cost of $3$ or less, the second line of the output should be $4$.
 
 This input example satisfies the constraints of subtasks $1, 4, 6$.
 
@@ -120,12 +120,12 @@ This input example satisfies the constraints of subtasks $1, 4, 6$.
 
 Consider the case where JOI-kun chooses location $10$ as the starting point and instructs the stamp station exchanges in the following order:
 
-- Exchange the stamp station installed on road 15 with the one on road 16.
-- Exchange the stamp station installed on road 2 with the one on road 3.
-- Exchange the stamp station installed on road 16 with the one on road 1.
-- Exchange the stamp station installed on road 1 with the one on road 2.
+- Exchange the stamp station installed on road $15$ with the one on road $16$.
+- Exchange the stamp station installed on road $2$ with the one on road $3$.
+- Exchange the stamp station installed on road $16$ with the one on road $1$.
+- Exchange the stamp station installed on road $1$ with the one on road $2$.
 
-In this case, JOI-kun can obtain 64 types of stamped cards, and the total cost paid is $C_{10} + X \times 4 = 7$.
+In this case, JOI-kun can obtain $64$ types of stamped cards, and the total cost paid is $C_{10} + X \times 4 = 7$.
 
 This input example satisfies the constraints of subtasks $2, 3, 4, 5, 6$.
 

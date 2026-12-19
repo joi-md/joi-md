@@ -79,7 +79,7 @@ $A_M$ $B_M$
 
 ### Output
 
-Write $Q + 1$ lines to the standard output. The $(k + 1)$-th line ($0 \le k \le Q$) of output should contain the minimum possible number of hired security guards if the number of newly introduced ships is $k$.
+Write $Q + 1$ lines to the standard output. The <span style="white-space: nowrap;">$(k + 1)$-th</span> line ($0 \le k \le Q$) of output should contain the minimum possible number of hired security guards if the number of newly introduced ships is $k$.
 
 ---
 

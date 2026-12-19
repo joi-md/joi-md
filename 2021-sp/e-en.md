@@ -60,17 +60,17 @@ Write $K$ lines to the standard output. In the $k$-th line ($1 \le k \le K$), ou
 2
 ~~~
 
-The coordinates of the town $1$ is $(-1, 0)$, the coordinates of the town $2$ is $(0, 2)$, and the coordinates of the town 3 is $(0, 0)$.
+The coordinates of the town $1$ is $(-1, 0)$, the coordinates of the town $2$ is $(0, 2)$, and the coordinates of the town $3$ is $(0, 0)$.
 
 There are $\dfrac{3\times2}{2}= 3$ pairs of towns.
 
-- It costs $|(-1) - 0| + |0 - 2| = 3$ yen to construct a road connecting the town 1 and the town 2.
-- It costs $|(-1) - 0| + |0 - 0| = 1$ yen to construct a road connecting the town 1 and the town 3.
-- It costs $|0 - 0| + |2 - 0| = 2$ yen to construct a road connecting the town 2 and the town 3.
+- It costs $|(-1) - 0| + |0 - 2| = 3$ yen to construct a road connecting the town $1$ and the town $2$.
+- It costs $|(-1) - 0| + |0 - 0| = 1$ yen to construct a road connecting the town $1$ and the town $3$.
+- It costs $|0 - 0| + |2 - 0| = 2$ yen to construct a road connecting the town $2$ and the town $3$.
 
-The costs of the roads are $1$, $2$, $3$ from the cheapest. Therefore, output 1 to the 1-st line, and output 2 to the 2-nd line.
+The costs of the roads are $1$, $2$, $3$ from the cheapest. Therefore, output $1$ to the 1-st line, and output $2$ to the 2-nd line.
 
-This sample input satisfies the constraints of Subtasks $1$, $4$, $5$, $6$.
+This sample input satisfies the constraints of Subtasks $1, 4, 5, 6$.
 
 ### Sample Input 2
 
@@ -96,7 +96,7 @@ Since $N = 5$, there are $\dfrac{5\times4}{2}= 10$ pairs of towns.
 
 The costs of the roads are $2, 2, 3, 3, 3, 3, 4, 4, 4, 4$ from the cheapest. Therefore, the costs of the $4$ cheapest roads are $2$, $2$, $3$, $3$.
 
-This sample input satisfies the constraints of Subtasks $1$, $4$, $5$, $6$.
+This sample input satisfies the constraints of Subtasks $1, 4, 5, 6$.
 
 ### Sample Input 3
 
@@ -119,7 +119,7 @@ This sample input satisfies the constraints of Subtasks $1$, $4$, $5$, $6$.
 4
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, $4$, $5$, $6$.
+This sample input satisfies the constraints of Subtasks $1, 2, 4, 5, 6$.
 
 ### Sample Input 4
 
@@ -152,4 +152,4 @@ This sample input satisfies the constraints of Subtasks $1$, $2$, $4$, $5$, $6$.
 7
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $4$, $5$, $6$.
+This sample input satisfies the constraints of Subtasks $1, 4, 5, 6$.

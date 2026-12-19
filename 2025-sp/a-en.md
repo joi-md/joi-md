@@ -41,7 +41,7 @@ Write $M$ lines to the standard output. The $j$-th line ($1 \le j \le M$) of the
 2. ($9$ points) $N \le 400$.
 3. ($19$ points) $A_{i} \le 5$ ($1 \le i \le N$).
 4. ($12$ points) $A_{i} = i$ ($1 \le i \le N$).
-5. ($17$ points) For each $k$ ($1 \le k \le N$), the number of $i$ ($1 \le i \le N$) satisfying $A_{i} = k$ is at most 5.
+5. ($17$ points) For each $k$ ($1 \le k \le N$), the number of $i$ ($1 \le i \le N$) satisfying $A_{i} = k$ is at most $5$.
 6. ($24$ points) No additional constraints.
 
 ### Sample Input 1
@@ -66,14 +66,14 @@ Write $M$ lines to the standard output. The $j$-th line ($1 \le j \le M$) of the
 
 When the paintings are arranged in the order $2, 3, 4, 1$ from left to right, the appeal of each magazine’s article are determined as follows:
 
-- Magazine 1: Covers painting 2. Since the beauty of this painting is 2, the appeal of the article is 2.
-- Magazine 2: Covers paintings 3 and 4. Since the beauty of these paintings are 1 and 2, respectively, the appeal of the article is 2.
-- Magazine 3: Covers painting 1. Since the beauty of this painting is 1, the appeal of the article is 1.
-- Magazine 4: Covers paintings 4 and 1. Since the beauty of these paintings are 2 and 1, respectively, the appeal of the article is 2.
+- Magazine $1$: Covers painting $2$. Since the beauty of this painting is $2$, the appeal of the article is $2$.
+- Magazine $2$: Covers paintings $3$ and $4$. Since the beauty of these paintings are $1$ and $2$, respectively, the appeal of the article is $2$.
+- Magazine $3$: Covers painting $1$. Since the beauty of this painting is $1$, the appeal of the article is $1$.
+- Magazine $4$: Covers paintings $4$ and $1$. Since the beauty of these paintings are $2$ and $1$, respectively, the appeal of the article is $2$.
 
-Thus, the sequence $b$ is $(2, 2, 1, 2)$. Since there is no arrangement of paintings that results in a lexicographically larger sequence than this, the output should be $2, 2, 1$, and 2 in this order, separated by new lines.
+Thus, the sequence $b$ is $(2, 2, 1, 2)$. Since there is no arrangement of paintings that results in a lexicographically larger sequence than this, the output should be $2, 2, 1$, and $2$ in this order, separated by new lines.
 
-This sample input satisfies the constraints of Subtasks $1, 2, 3, 5$, and 6.
+This sample input satisfies the constraints of Subtasks $1, 2, 3, 5, 6$.
 
 ### Sample Input 2
 
@@ -137,4 +137,4 @@ This sample input satisfies the constraints of all the subtasks.
 3
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1, 2$, and 6.
+This sample input satisfies the constraints of Subtasks $1, 2, 6$.

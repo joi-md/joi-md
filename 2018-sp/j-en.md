@@ -34,7 +34,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-There are 2 subtasks. The score and additional constraints of each subtask are as follows:
+There are $2$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$8$ points]
 
@@ -65,15 +65,15 @@ There are no additional constraints.
 10
 ~~~
 
-In Sample Input 1, there are 5 candies and their deliciousness are 3, 5, 1, 7, 6 from the left.
+In Sample Input 1, there are $5$ candies and their deliciousness are $3, 5, 1, 7, 6$ from the left.
 
 JOI-chan should eat candies as follows:
 
-- When she eats 1 candies, she eats fourth candy from the left (deliciousness 7).
-- When she eats 2 candies, she eats second and fourth candies from the left (deliciousness 5, 7).
-- When she eats 3 candies, she eats first and third and fifth candies from the left (deliciousness 3, 1, 6).
+- When she eats $1$ candies, she eats fourth candy from the left (deliciousness $7$).
+- When she eats $2$ candies, she eats second and fourth candies from the left (deliciousness $5, 7$).
+- When she eats $3$ candies, she eats first and third and fifth candies from the left (deliciousness $3, 1, 6$).
 
-Again, she cannot choose two consecutive candies simultaneously. For example, keep in mind that when she eats 2 candies, she cannot eat both fourth and fifth candies from the left (deliciousness 7, 6).
+Again, she cannot choose two consecutive candies simultaneously. For example, keep in mind that when she eats $2$ candies, she cannot eat both fourth and fifth candies from the left (deliciousness $7, 6$).
 
 ### Sample Input 2
 

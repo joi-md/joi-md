@@ -167,7 +167,7 @@ $A_{M-1}$ $B_{M-1}$
 <li> $0 \leqq A_i \leqq N - 1$ ($0 \leqq i \leqq M - 1$)．
 <li> $0 \leqq B_i \leqq N - 1$ ($0 \leqq i \leqq M - 1$)．
 <li> $A_i \neq B_i$ ($0 \leqq i \leqq M - 1$)．
-<li> ($A_i, B_i$) $\neq$ ($A_j, B_j$) かつ ($A_i, B_i$) $\neq$ ($B_j, A_j$) ($0 \leqq i &lt; j \leqq M - 1$)．
+<li> $(A_i, B_i) \neq (A_j, B_j)$ かつ $(A_i, B_i) \neq (B_j, A_j)$ ($0 \leqq i &lt; j \leqq M - 1$)．
 <li> $N, M, A_i, B_i$ は整数である ($0 \leqq i \leqq M - 1$)．
 </ul>
 

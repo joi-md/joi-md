@@ -14,21 +14,21 @@ Score: $100$ points
 
 There are many cities in the Kingdom of JOI. The road network satisfies the following conditions:
 
-- **(Condition 1)** The cities are numbered from 0 to $N - 1$. Here, $N$ is the number of cities in the Kingdom of JOI.
+- **(Condition 1)** The cities are numbered from $0$ to $N - 1$. Here, $N$ is the number of cities in the Kingdom of JOI.
 - **(Condition 2)** The cities are connected by $N - 1$ roads. We can pass each road in both directions. We can travel from every city to any other cities if we pass through several roads.
-- **(Condition 3)** We can travel from the city 0 to every city by passing at most 18 roads.
+- **(Condition 3)** We can travel from the city $0$ to every city by passing at most $18$ roads.
 
 Every day, in the Kingdom of JOI, many people depart from the city $0$ to other cities. Because many people have two destinations, they sometimes ask the following queries: for two different cities $X, Y$, which one of (0), (1), (2) is satisfied?
 
-- **(0)** We necessarily pass the city $Y$ when we travel from the city 0 to the city $X$.
-- **(1)** We necessarily pass the city $X$ when we travel from the city 0 to the city $Y$.
+- **(0)** We necessarily pass the city $Y$ when we travel from the city $0$ to the city $X$.
+- **(1)** We necessarily pass the city $X$ when we travel from the city $0$ to the city $Y$.
 - **(2)** Neither (0) nor (1).
 
 Note that, in the above situation, exactly one of (0), (1), (2) is satisfied. When $X = 0$, we consider (1) is satisfied regardless of the value of $Y$. Similarly, when $Y = 0$, we consider (0) is satisfied regardless of the value of $X$.
 
 It is known that, just like the road network in the Kingdom of JOI, the above Conditions 1–3 are satisfied in other countries as well. In the Kingdom of JOI, people plan to develop the following two machines so that they can be used also in other countries.
 
-- **(Machine 1)** Given the number of cities $N$ and information of the road network, this machine assigns a code to each city. A code is an integer between 0 and $2^{60} - 1$, inclusive.
+- **(Machine 1)** Given the number of cities $N$ and information of the road network, this machine assigns a code to each city. A code is an integer between $0$ and $2^{60} - 1$, inclusive.
 - **(Machine $2$)** Given the codes of two different cities $X, Y$ assigned by Machine $1$, this machine answers the query.
 
 If large integers are assigned as codes, it is difficult to treat them. We want to develop machines so that smaller values are assigned as codes.
@@ -56,7 +56,7 @@ You need to submit two files written by the same programming language. The first
     - `void Code(int city, long long code)`
         This function assigns codes to the cities.
         - The parameter `city` is the city to which a code is assigned. The parameter `city` should be an integer between $0$ and $N - 1$, inclusive. If the call to this function has parameters outside this range, your program is considered as Wrong Answer[1]. It should not be called twice with the same parameters. If it is called twice with the same parameters, your program is considered as Wrong Answer[2].
-        - The parameter `code` is the code assigned to the city whose number is `city`. The parameter `code` should be an integer between 0 and $2^{60} - 1$, inclusive. If the call to this function has parameters outside this range, your program is considered as Wrong Answer[3].
+        - The parameter `code` is the code assigned to the city whose number is `city`. The parameter `code` should be an integer between $0$ and $2^{60} - 1$, inclusive. If the call to this function has parameters outside this range, your program is considered as Wrong Answer[3].
 
     Your program should call the function `Code` exactly $N$ times. If the number of calls to `Code` is not $N$ when the function `Encode` is terminated, your program is considered as Wrong Answer[4].
 
@@ -70,8 +70,8 @@ The second file is either `Device.c` or `Device.cpp`. This file implements Machi
     This function answers each query. For each query, the function `Answer` is called once.
     - The parameters `S`, `T` are the codes assigned to two different cities $X, Y$ by the function `Encode`.
     - To answer the query, the return value of the function `Answer` should satisfy the following conditions:
-        - The return value should be `0` if we necessarily pass the city $Y$ when we travel from the city 0 to the city $X$.
-        - The return value should be `1` if we necessarily pass the city $X$ when we travel from the city 0 to the city $Y$.
+        - The return value should be `0` if we necessarily pass the city $Y$ when we travel from the city $0$ to the city $X$.
+        - The return value should be `1` if we necessarily pass the city $X$ when we travel from the city $0$ to the city $Y$.
         - Otherwise, the return value should be `2`.
 
     Hence the return value of the function `Answer` should be an integer between $0$ and $2$, inclusive. If the return value is outside this range, your program is considered as Wrong Answer[5]. If the return value is inside this range but it does not satisfy the above conditions, your program is considered as Wrong Answer[6].
@@ -140,14 +140,14 @@ All input data satisfy the following conditions. For the meaning of $N, Q, A_{i}
 - $0 \le A_{i} \le N - 1$ ($0 \le i \le N - 2$).
 - $0 \le B_{i} \le N - 1$ ($0 \le i \le N - 2$).
 - $A_{i} \ne B_{i}$ ($0 \le i \le N - 2$).
-- We can travel from the city 0 to every city by passing at most 18 roads.
+- We can travel from the city $0$ to every city by passing at most $18$ roads.
 - $0 \le X_{j} \le N - 1$ ($1 \le j \le Q$).
 - $0 \le Y_{j} \le N - 1$ ($1 \le j \le Q$).
 - $X_{j} \ne Y_{j}$ ($1 \le j \le Q$).
 
 ### Subtask
 
-There are 2 subtasks. The score and additional constraints of each subtask are as follows:
+There are $2$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$8$ points]
 

@@ -12,7 +12,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-There are $N$ cities in IOI kingdom, numbered from 1 to $N$. There are also $N - 1$ bidirectional roads, numbered from 1 to $N - 1$. The $i$-th road connects the $A_{i}$-th city and the $B_{i}$-th city. There exists a path between any pair of vertices.
+There are $N$ cities in IOI kingdom, numbered from $1$ to $N$. There are also $N - 1$ bidirectional roads, numbered from $1$ to $N - 1$. The $i$-th road connects the $A_{i}$-th city and the $B_{i}$-th city. There exists a path between any pair of vertices.
 
 The distance between two cities are defined as the smallest number of roads which connect the two cities. The total distance of IOI kingdom is defined as the sum of the distances between all pair of different cities.
 
@@ -26,7 +26,7 @@ Given the information of existing roads in IOI kingdom and the number of roads t
 
 ### Input
 
-There are 6 inputs for this task. Read the following data from each input.
+There are $6$ inputs for this task. Read the following data from each input.
 
 - The first line of input contains three space separated integers $N, K$ and $W_{0}$. These mean that IOI kingdom has $N$ cities and that the king plans to construct $K$ roads. $W_{0}$ is a parameter for scoring.
 - The $i$-th ($1 \le i \le N - 1$) line of the following $N - 1$ lines contains integers $A_{i}$ and $B_{i}$, the cities which the $i$-th road connects.
@@ -96,7 +96,7 @@ The values of $N, K, W_{0}, P$ on each input are as follows:
 1 4
 ~~~
 
-In addition to the existing roads, by constructing a road connecting the 1-st city and the 4-th city, the total distance becomes 8.
+In addition to the existing roads, by constructing a road connecting the 1-st city and the 4-th city, the total distance becomes $8$.
 
 Let $P = 10$ for this input. Here, $S = 0$, thus the score is $10$ points.
 
@@ -115,7 +115,7 @@ Let $P = 10$ for this input. Here, $S = 0$, thus the score is $10$ points.
 1 2
 ~~~
 
-In this case, the total distance is 10 after constrcting the road. Let $P = 10$ for this input. Here, $S = -0.25$, thus the score is $4.728 \cdots$ points.
+In this case, the total distance is $10$ after constrcting the road. Let $P = 10$ for this input. Here, $S = -0.25$, thus the score is $4.728 \cdots$ points.
 
 <style>
 .joisc2018-road-en-table { position:relative;max-width:100%;overflow-x:auto;margin:1em 0; }

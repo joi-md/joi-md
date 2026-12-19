@@ -2,7 +2,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-In EGOI Farm, the employees are receiving and shipping melons. This morning, $N$ melons are received. The melons are numbered from 1 to $N$. The weight of melon $i$ ($1 \le i \le N$) is $A_{i}$.
+In EGOI Farm, the employees are receiving and shipping melons. This morning, $N$ melons are received. The melons are numbered from $1$ to $N$. The weight of melon $i$ ($1 \le i \le N$) is $A_{i}$.
 
 Rie is working at EGOI Farm. Her job is packing melons into boxes. Now, an integer $x$ ($1 \le x \le N$) is determined in EGOI Farm. After that, she will receive the melons $x, x + 1, \ldots, N$, in this order. She will pack them into boxes by repeating the following process.
 
@@ -36,8 +36,8 @@ Write $N$ lines to the standard output. The $i$-th line ($1 \le i \le N$) of out
 
 1. ($6$ points) $A_{1} = A_{2} = \cdots = A_{N}$.
 2. ($21$ points) $N \le 1\,000$．
-3. ($29$ points) For every $x$, the number of boxes shipped by Rie will be less than or equal to 10.
-4. ($33$ points) For every $x$, Rie will put at most 10 melons into a box.
+3. ($29$ points) For every $x$, the number of boxes shipped by Rie will be less than or equal to $10$.
+4. ($33$ points) For every $x$, Rie will put at most $10$ melons into a box.
 5. ($11$ points) No additional constraints.
 
 ### Sample Input 1
@@ -67,16 +67,16 @@ Write $N$ lines to the standard output. The $i$-th line ($1 \le i \le N$) of out
 
 For example, if $x = 1$, Rie will pack melons into boxes as follows.
 
-1. Rie puts the melon 1 into a box. The total weight of the box is 20.
-2. Rie puts the melon 2 into the same box. The total weight of the box is 100.
-3. If Rie puts the melon 3 into the same box, the total weight of the box will be 150. Therefore, Rie ships the current box, and puts the melon 3 into a new box. The total weight of the new box is 50.
-4. Rie puts the melon 4 into the box. The total weight of the box is 90.
-5. If Rie puts the melon $5$ into the box, the total weight of the box will be $110$. Therefore, Rie ships the current box, and puts the melon 5 into a new box. The total weight of the new box is 20.
-6. Rie puts the melon 6 into the box. The total weight of the box is 100.
-7. If Rie puts the melon $7$ into the box, the total weight of the box will be $110$. Therefore, Rie ships the current box, and puts the melon 7 into a new box. The total weight of the new box is 10.
+1. Rie puts the melon $1$ into a box. The total weight of the box is $20$.
+2. Rie puts the melon $2$ into the same box. The total weight of the box is $100$.
+3. If Rie puts the melon $3$ into the same box, the total weight of the box will be $150$. Therefore, Rie ships the current box, and puts the melon $3$ into a new box. The total weight of the new box is $50$.
+4. Rie puts the melon $4$ into the box. The total weight of the box is $90$.
+5. If Rie puts the melon $5$ into the box, the total weight of the box will be $110$. Therefore, Rie ships the current box, and puts the melon $5$ into a new box. The total weight of the new box is $20$.
+6. Rie puts the melon $6$ into the box. The total weight of the box is $100$.
+7. If Rie puts the melon $7$ into the box, the total weight of the box will be $110$. Therefore, Rie ships the current box, and puts the melon $7$ into a new box. The total weight of the new box is $10$.
 8. Finally, Rie ships the current box.
 
-If $x = 1$, Rie ships 4 boxes, and the total weight of the melons in the last box is 10. Therefore, output 4 and 10 in this order. These two values should be separated by a space.
+If $x = 1$, Rie ships $4$ boxes, and the total weight of the melons in the last box is $10$. Therefore, output $4$ and $10$ in this order. These two values should be separated by a space.
 
 This sample input satisfies the constraints of Subtasks $2, 3, 4, 5$.
 
@@ -103,7 +103,7 @@ This sample input satisfies the constraints of Subtasks $2, 3, 4, 5$.
 1 63
 ~~~
 
-For example, if $x = 1$, Rie puts the melons $1, 2$ into the first box, the melons $3, 4$ into the second box, and the melons $5, 6$ into the third box. Rie ships 3 boxes, and the total weight of the melons in the last box is 126. Therefore, output 3 and 126 in the first line in this order. These two values should be separated by a space.
+For example, if $x = 1$, Rie puts the melons $1, 2$ into the first box, the melons $3, 4$ into the second box, and the melons $5, 6$ into the third box. Rie ships $3$ boxes, and the total weight of the melons in the last box is $126$. Therefore, output $3$ and $126$ in the first line in this order. These two values should be separated by a space.
 
 This sample input satisfies the constraints of all the subtasks.
 
@@ -128,6 +128,6 @@ This sample input satisfies the constraints of all the subtasks.
 1 8
 ~~~
 
-For example, if $x = 2$, Rie puts the melons $2, 3, 4$ into the first box. Rie puts only the melon 5 into the second box. Rie ships 2 boxes, and the total weight of the melons in the last box is 8. Therefore, output 2 and 8 in the second line in this order. These two values should be separated by a space.
+For example, if $x = 2$, Rie puts the melons $2, 3, 4$ into the first box. Rie puts only the melon $5$ into the second box. Rie ships $2$ boxes, and the total weight of the melons in the last box is $8$. Therefore, output $2$ and $8$ in the second line in this order. These two values should be separated by a space.
 
 This sample input satisfies the constraints of Subtasks $2, 3, 4, 5$.

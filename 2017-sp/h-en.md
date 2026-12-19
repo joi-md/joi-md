@@ -51,7 +51,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-This task has 4 subtasks in total. The score and the additional constraints of each subtask are as follows:
+This task has $4$ subtasks in total. The score and the additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$5$ points]
 
@@ -102,10 +102,10 @@ NO
 YES
 ~~~
 
-- In the first query, if JOI-kun visits the rooms $2$, $1$, $2$, $3$, $4$ in this order, he gets to the room 4.
-- In the second query, he can visit the rooms $3$, $4$ only. Since he can get keys of type $1$, $3$ only, he can not get to the room 2.
-- In the third query, he can not get a key of type 4 from the room 5 to the room 4. Hence he can not get to the room 5
-- In the fourth query, if he visits the rooms $5$, $4$, $3$ in this order, he gets to the room 3.
+- In the first query, if JOI-kun visits the rooms $2$, $1$, $2$, $3$, $4$ in this order, he gets to the room $4$.
+- In the second query, he can visit the rooms $3$, $4$ only. Since he can get keys of type $1$, $3$ only, he can not get to the room $2$.
+- In the third query, he can not get a key of type $4$ from the room $5$ to the room $4$. Hence he can not get to the room $5$
+- In the fourth query, if he visits the rooms $5$, $4$, $3$ in this order, he gets to the room $3$.
 
 ### Sample Input 2
 

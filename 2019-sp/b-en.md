@@ -23,7 +23,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-There are $N$ islands where beavers live, numbered from $0$ through $N - 1$. These islands are connected by $N - 1$ bidirectional bridges. It is possible to travel between any islands using some bridges. For each island, there are at most 18 bridges directly connected to it. Each island is inhabited by a beaver.
+There are $N$ islands where beavers live, numbered from $0$ through $N - 1$. These islands are connected by $N - 1$ bidirectional bridges. It is possible to travel between any islands using some bridges. For each island, there are at most $18$ bridges directly connected to it. Each island is inhabited by a beaver.
 
 Sometimes, some beavers gather at an island to hold a meeting. When exactly three beavers meet, they gather at the following island:
 
@@ -55,7 +55,7 @@ The name of the file is `meetings.cpp`. It should implement the following functi
     - `int Query(int u, int v, int w)`
         This function returns, for the indices of three islands you specify, the index of the island where the beavers living there gather for a meeting.
         - You specify the indices $u, v$ and $w$ of the three islands via parameters `u`, `v` and `w`, respectively. These must satisfy $0 \le u \le N - 1$, $0 \le v \le N - 1$, $0 \le w \le N - 1$, $u \ne v$, $u \ne w$ and $v \ne w$. Otherwise, your program is considered as Wrong Answer [1].
-        - The function `Query` must not be called more than 100 000 times. Otherwise, your program is considered as Wrong Answer [2].
+        - The function `Query` must not be called more than $100\,000$ times. Otherwise, your program is considered as Wrong Answer [2].
     - `void Bridge(int u, int v)`
         Using this function, you answer how the islands are connected by bridges.
         - The parameters `u` and `v` represent that the islands $u$ and $v$ are directly connected by a bridge.
@@ -112,7 +112,7 @@ Refer to the “Input for the Sample Grader” section for the definition of $A_
 - $3 \le N \le 2\,000$.
 - $0 \le A_{i} < B_{i} \le N - 1$ ($0 \le i \le N - 2$).
 - It is possible to travel between any islands using some bridges.
-- For each island, there are at most 18 bridges directly connected to it.
+- For each island, there are at most $18$ bridges directly connected to it.
 
 ### Subtasks
 
@@ -123,8 +123,8 @@ Refer to the “Input for the Sample Grader” section for the definition of $A_
 
 <!-- -->
 
-- For Subtasks 1, 2 and 3, if your program is correct for all test cases in a subtask, you are given the full score.
-- For Subtask 4, if your program is correct for all test cases, your score will be the following, where $X$ is the maximum number of calls to the function `Query` for a test case.
+- For Subtasks $1, 2, 3$, if your program is correct for all test cases in a subtask, you are given the full score.
+- For Subtask $4$, if your program is correct for all test cases, your score will be the following, where $X$ is the maximum number of calls to the function `Query` for a test case.
     - $49$ points if $40\,000 < X \le 100\,000$, and
     - $71$ points if $X \le 40\,000$.
 

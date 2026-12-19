@@ -2,9 +2,9 @@ Score: $100$ points
 
 ### Problem Statement
 
-There are $N$ cities numbered from 1 to $N$ and $N - 1$ highways numbered from 1 to $N - 1$ in the United States of JOI. The $i$-th highway ($1 \le i \le N - 1$) connects between the city $A_{i}$ and the city $B_{i}$ bidirectionally. One can travel between any two cities by using the highways.
+There are $N$ cities numbered from $1$ to $N$ and $N - 1$ highways numbered from $1$ to $N - 1$ in the United States of JOI. The $i$-th highway ($1 \le i \le N - 1$) connects between the city $A_{i}$ and the city $B_{i}$ bidirectionally. One can travel between any two cities by using the highways.
 
-Currently, the United States of JOI is constituted of $K$ states numbered from 1 to $K$. The city $j$ ($1 \le j \le N$) belongs to the state $S_{j}$. Any state has at least one city.
+Currently, the United States of JOI is constituted of $K$ states numbered from $1$ to $K$. The city $j$ ($1 \le j \le N$) belongs to the state $S_{j}$. Any state has at least one city.
 
 Mr. K, the president of the United States of JOI, is afraid of separation of this country. The United States of JOI is said to be separable if one can divide all cities into Group X and Group Y so that the following conditions are satisfied:
 
@@ -54,7 +54,7 @@ Write the minimum number of mergers to make the United States of JOI not separab
 1. ($10$ points) $N \le 100$, $K \le 7$.
 2. ($24$ points) $N \le 3\,000$.
 3. ($14$ points) $N \le 100\,000$, $K \le 50$.
-4. ($22$ points) $N \le 100\,000$. At the initial situation, one can travel between any two cities belonging to the same state by using at most 100 highways.
+4. ($22$ points) $N \le 100\,000$. At the initial situation, one can travel between any two cities belonging to the same state by using at most $100$ highways.
 5. ($30$ points) No additional constraints.
 
 ### Sample Input and Output
@@ -80,9 +80,9 @@ Write the minimum number of mergers to make the United States of JOI not separab
 1
 ~~~
 
-In this sample, at the initial situation, the United States of JOI is separable. For example, if one groups the cities 1, 2, 3 and 4 as Group X and the city 5 as Group Y, the conditions of separability are satisfied.
+In this sample, at the initial situation, the United States of JOI is separable. For example, if one groups the cities $1, 2, 3$ and $4$ as Group X and the city $5$ as Group Y, the conditions of separability are satisfied.
 
-If Mr. K merges the state 3 and the state 4, the United States of JOI becomes not separable. So the answer is $1$.
+If Mr. K merges the state $3$ and the state $4$, the United States of JOI becomes not separable. So the answer is $1$.
 
 ### Sample Input 2
 
@@ -105,7 +105,7 @@ If Mr. K merges the state 3 and the state 4, the United States of JOI becomes no
 0
 ~~~
 
-In this sample, at the initial situation, the United States of JOI is not separable. So the answer is 0.
+In this sample, at the initial situation, the United States of JOI is not separable. So the answer is $0$.
 
 ### Sample Input 3
 

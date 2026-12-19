@@ -12,11 +12,11 @@ Score: $100$ points
 
 ### Problem Statement
 
-JOI Store sells $N$ items, numbered from 0 through $N - 1$. The price of the item $i$ ($0 \le i \le N - 1$) is $P_{i}$. The prices of any two items are different.
+JOI Store sells $N$ items, numbered from $0$ through $N - 1$. The price of the item $i$ ($0 \le i \le N - 1$) is $P_{i}$. The prices of any two items are different.
 
 Anna comes to JOI Store for shopping. Among the items whose indices are between $L$ and $R$, inclusive, Anna wants to buy the cheapest one. Since Anna does not know the price of each item, she will communicate with Bruno, a clerk of JOI Store, to decide which item to buy. Bruno knows the price of every item, but he does not know the values of $L$ and $R$.
 
-Anna and Bruno will use a telecommunication device to send characters. Every character they will send is 0 or 1. Anna can send at most 18 characters to Bruno, and Bruno can send at most 10 000 characters to Anna. Bruno wants to send as few characters as possible.
+Anna and Bruno will use a telecommunication device to send characters. Every character they will send is $0$ or $1$. Anna can send at most $18$ characters to Bruno, and Bruno can send at most $10\,000$ characters to Anna. Bruno wants to send as few characters as possible.
 
 The values of $N, L$, and $R$ will be given to Anna, and the value of $N$ and the price of each item will be given to Bruno. Write program which implements Anna’s strategy and Bruno’s strategy so that Anna can decide which item to buy.
 
@@ -32,7 +32,7 @@ The first file is `Anna.cpp`. It should implement Anna’s strategy. It should i
     - The parameters `L` and `R` mean Anna wants to buy the cheapest item among the items whose indices are between $L$ and $R$, inclusive.
 - `void ReceiveA(bool x)`
     This function is called every time when Bruno sends a character to Anna.
-    - The parameter `x` denotes the character sent by Bruno to Anna. Here `true` denotes the character 1, and `false` denotes the character 0.
+    - The parameter `x` denotes the character sent by Bruno to Anna. Here `true` denotes the character $1$, and `false` denotes the character $0$.
 - `int Answer()`
     This function is called exactly once when all of the calls are finished. This function should return the index of the item Anna will buy.
     - The return value should be an integer between $L$ and $R$, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [1]. If the return value is different from the item Anna will buy, your program is judged as Wrong Answer [2].
@@ -41,7 +41,7 @@ In this file, your program can call the following function.
 
 - `void SendA(bool y)`
     Anna can send a character to Bruno by this function.
-    - The parameter `y` denotes the character sent by Anna to Bruno. Here `true` denotes the character 1, and `false` denotes the character 0.
+    - The parameter `y` denotes the character sent by Anna to Bruno. Here `true` denotes the character $1$, and `false` denotes the character $0$.
 
 The second file is `Bruno.cpp`. It should implement Bruno’s strategy. It should implement the following function. The program should include `Bruno.h` using the preprocessing directive `#include`.
 
@@ -51,13 +51,13 @@ The second file is `Bruno.cpp`. It should implement Bruno’s strategy. It shoul
     - The parameter `P` is an array of length $N$. It means `P[i]` is the price $P_{i}$ of the item $i$ ($0 \le i \le N - 1$).
 - `void ReceiveB(bool y)`
     This function is called every time when Anna sends a character to Bruno.
-    - The parameter `y` denotes the character sent by Anna to Bruno. Here `true` denotes the character 1, and `false` denotes the character 0
+    - The parameter `y` denotes the character sent by Anna to Bruno. Here `true` denotes the character $1$, and `false` denotes the character $0$
 
 In this file, your program can call the following function.
 
 - `void SendB(bool x)`
     Bruno can send a character to Anna by this function.
-    - The parameter `x` denotes the character sent by Bruno to Anna. Here `true` denotes the character 1, and `false` denotes the character 0
+    - The parameter `x` denotes the character sent by Bruno to Anna. Here `true` denotes the character $1$, and `false` denotes the character $0$
 
 You can assume the program will be executed as follows. For each test case, two queues are prepared: $Q_{Y}$ for characters sent by Anna and $Q_{X}$ for characters sent by Bruno. In the beginning, the functions `InitA` and `InitB` are called and characters sent by these functions are pushed to the corresponding queues. Then we will repeat the following processes.
 
@@ -66,7 +66,7 @@ You can assume the program will be executed as follows. For each test case, two 
 - Whenever `SendB` is called during executions of `ReceiveB`, the sent character is pushed to $Q_{X}$.
 - If both of the queues are empty, `Answer` is called, and the program will be terminated.
 
-Anna should not send more than $18$ characters to Bruno. If it exceeds, your program is judged as Wrong Answer [3]. Bruno should not send more than 10 000 characters to Anna. If it exceeds, your program is judged as Wrong Answer [4].
+Anna should not send more than $18$ characters to Bruno. If it exceeds, your program is judged as Wrong Answer [3]. Bruno should not send more than $10\,000$ characters to Anna. If it exceeds, your program is judged as Wrong Answer [4].
 
 ### Important Notices
 

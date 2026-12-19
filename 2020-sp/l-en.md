@@ -2,7 +2,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-There are $N$ houses in the JOI kingdom, numbered from 1 to $N$. The houses lie on a line in numerical order. A citizen lives in each house. The citizen living in the house $x$ ($1 \le x \le N$) is denoted by the citizen $x$.
+There are $N$ houses in the JOI kingdom, numbered from $1$ to $N$. The houses lie on a line in numerical order. A citizen lives in each house. The citizen living in the house $x$ ($1 \le x \le N$) is denoted by the citizen $x$.
 
 Recently, new virus appeared, and every citizen was infected with the virus. In order to deal with the problem, $M$ treatment projects are proposed. The cost of the project $i$ ($1 \le i \le M$) is $C_{i}$. If the project $i$ is performed, the following happens:
 
@@ -73,14 +73,14 @@ Write one line to the standard output. If the condition cannot be satisfied, out
 
 In Sample Input 1, you can perform the projects as follows.
 
-- In the evening of the second day, the project 1 is performed, and the citizens $5$, $6$, $7$, $8$, $9$, $10$ are treated. Now the citizens $1$, $2$, $3$, $4$ are infected with the virus.
-- At noon of the third day, the citizen 5 becomes infected with the virus. Now the citizens $1$, $2$, $3$, $4$, $5$ are infected with the virus.
-- At noon of the fourth day, the citizen 6 becomes infected with the virus. Now the citizens $1$, $2$, $3$, $4$, $5$, $6$ are infected with the virus.
-- In the evening of the fourth day, the project 5 is performed, and the citizens $1$, $2$, $3$ are treated. Now the citizens $4$, $5$, $6$ are infected with the virus.
-- At noon of the fifth day, the citizens 3 and 7 become infected with the virus. Now the citizens $3$, $4$, $5$, $6$, $7$ are infected with the virus.
-- In the evening of the fifth day, the project 3 is performed, and the citizens $3$, $4$, $5$, $6$, $7$ are treated. After that, no citizen is infected with the virus.
+- In the evening of the second day, the project $1$ is performed, and the citizens $5$, $6$, $7$, $8$, $9$, $10$ are treated. Now the citizens $1$, $2$, $3$, $4$ are infected with the virus.
+- At noon of the third day, the citizen $5$ becomes infected with the virus. Now the citizens $1$, $2$, $3$, $4$, $5$ are infected with the virus.
+- At noon of the fourth day, the citizen $6$ becomes infected with the virus. Now the citizens $1$, $2$, $3$, $4$, $5$, $6$ are infected with the virus.
+- In the evening of the fourth day, the project $5$ is performed, and the citizens $1$, $2$, $3$ are treated. Now the citizens $4$, $5$, $6$ are infected with the virus.
+- At noon of the fifth day, the citizens $3$ and $7$ become infected with the virus. Now the citizens $3$, $4$, $5$, $6$, $7$ are infected with the virus.
+- In the evening of the fifth day, the project $3$ is performed, and the citizens $3$, $4$, $5$, $6$, $7$ are treated. After that, no citizen is infected with the virus.
 
-The total cost to perform the projects $1, 3$ and $5$ is $7$. Since it is impossible to perform projects so that the condition is satisfied and the total cost is smaller than 7, output 7.
+The total cost to perform the projects $1, 3$ and $5$ is $7$. Since it is impossible to perform projects so that the condition is satisfied and the total cost is smaller than $7$, output $7$.
 
 ### Sample Input 2
 
@@ -118,4 +118,4 @@ In Sample Input 2, output $-1$ since the condition cannot be satisfied.
 7
 ~~~
 
-This sample input satisfies the constraints for Subtask 1.
+This sample input satisfies the constraints for Subtask $1$.

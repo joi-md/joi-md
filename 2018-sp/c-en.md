@@ -8,14 +8,14 @@ JOI-kun is going to put up some tents in some sections. Each tent must occupy ex
 
 Each tent has one entrance directed to one of the four directions: north, south, east or west. The directions of the entrances of the tents put up in the campsite must satisfy the following conditions.
 
-- If both of the two sections ($i_{1}, j$) and $(i_{2}, j)$ ($1 \le i_{1} < i_{2} \le H$, $1 \le j \le W$) are occupied by tents, then the entrance of the tent in the section ($i_{1}, j$) must be directed to south, and the entrance of the tent in the section $(i_{2}, j)$ must be directed to north.
-- If both of the two sections ($i, j_{1}$) and $(i, j_{2})$ ($1 \le i_{1} < i_{2} \le H$, $1 \le j \le W$) are occupied by tents, then the entrance of the tent in the section ($i, j_{1}$) must be directed to east, and the entrance of the tent in the section $(i, j_{2})$ must be directed to west.
+- If both of the two sections $(i_{1}, j)$ and $(i_{2}, j)$ ($1 \le i_{1} < i_{2} \le H$, $1 \le j \le W$) are occupied by tents, then the entrance of the tent in the section $(i_{1}, j)$ must be directed to south, and the entrance of the tent in the section $(i_{2}, j)$ must be directed to north.
+- If both of the two sections $(i, j_{1})$ and $(i, j_{2})$ ($1 \le i_{1} < i_{2} \le H$, $1 \le j \le W$) are occupied by tents, then the entrance of the tent in the section $(i, j_{1})$ must be directed to east, and the entrance of the tent in the section $(i, j_{2})$ must be directed to west.
 
 JOI-kun became curious about the number of ways to put up at least one tent in the campsite. Two ways to put up tents are distinguished when there exists a section such that the status of the tent in the section (existence of a tent, or the direction of the entrance of the tent) differs.
 
 ### Task
 
-Write a program which calculates the remainder of the number of ways to put up at least one tent satisfying the condition described in the problem statement, divided by 1 000 000 007.
+Write a program which calculates the remainder of the number of ways to put up at least one tent satisfying the condition described in the problem statement, divided by $1\,000\,000\,007$.
 
 ### Input
 
@@ -25,7 +25,7 @@ Read the following data from the standard input.
 
 ### Output
 
-Write one line to the standard output. The output should contain the remainder of the number of ways to put up at least one tent satisfying the condition described in the problem statement, divided by 1 000 000 007.
+Write one line to the standard output. The output should contain the remainder of the number of ways to put up at least one tent satisfying the condition described in the problem statement, divided by $1\,000\,000\,007$.
 
 ### Constraints
 
@@ -36,7 +36,7 @@ All input data satisfy the following conditions.
 
 ### Subtask
 
-There are 2 subtasks. The score and additional constraints of each subtask are as follows:
+There are $2$ subtasks. The score and additional constraints of each subtask are as follows:
 
 #### Subtask 1 [$48$ points]
 

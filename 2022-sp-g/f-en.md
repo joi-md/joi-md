@@ -4,14 +4,14 @@ Score: $100$ points
 
 In EGOI Airport, there are $N$ runways, numbered from $1$ to $N$. In this airport, for an airplane, it takes $K$ minutes to take off, and $L$ minutes to land. During a takeoff or landing of an airplane, a runway is occupied by the airplane for a duration of $K$ or $L$ minutes.
 
-JOI-kun is working at EGOI Airport. His job is to arrange the schedule of takeoffs and landings for a contiguous time slot of $T$ minutes. The beginning of the time slot is time 0. The time when $t$ minutes passed after the beginning of the time slot is time $t$. The end of the time slot is time $T$.
+JOI-kun is working at EGOI Airport. His job is to arrange the schedule of takeoffs and landings for a contiguous time slot of $T$ minutes. The beginning of the time slot is time $0$. The time when $t$ minutes passed after the beginning of the time slot is time $t$. The end of the time slot is time $T$.
 
-In the time slot, $M$ airplanes will arrive at EGOI Airport. They are numbered from 1 to $M$. The ($1 \le i \le M$) will start landing at time $A_{i}$. But the runway used by airplane $i$ is not yet fixed. It will be fixed by JOI-kun. The schedule for the takeoffs is not fixed at all. JOI-kun will decide the number of airplanes which will take off, the time of a takeoff of each airplane, and the runway used by it.
+In the time slot, $M$ airplanes will arrive at EGOI Airport. They are numbered from $1$ to $M$. The ($1 \le i \le M$) will start landing at time $A_{i}$. But the runway used by airplane $i$ is not yet fixed. It will be fixed by JOI-kun. The schedule for the takeoffs is not fixed at all. JOI-kun will decide the number of airplanes which will take off, the time of a takeoff of each airplane, and the runway used by it.
 
 In summary, the schedule has to obey the following rules.
 
 - It is not allowed that more than one airplane take off or land at the same time in the same runway. However, it is allowed that an airplane starts taking off or landing, just after another airplane finished taking off or landing in the same runway.
-- All takeoffs and landings should be finished in the time slot of $T$ minutes. Namely, it is not allowed for an airplane to start taking off or landing before time 0. It is not allowed for an airplane to finish taking off or landing after time $T$.
+- All takeoffs and landings should be finished in the time slot of $T$ minutes. Namely, it is not allowed for an airplane to start taking off or landing before time $0$. It is not allowed for an airplane to finish taking off or landing after time $T$.
 
 JOI-kun wants to arrange the schedule so that it obeys the above rules, and the number of airplanes which will take off is maximized.
 
@@ -61,21 +61,21 @@ Write one line to the standard output. The output should contain the maximum pos
 5
 ~~~
 
-For example, if JOI-kun arranges the schedule as follows, 5 airplanes will take off.
+For example, if JOI-kun arranges the schedule as follows, $5$ airplanes will take off.
 
-1. At time 0, an airplane will start taking off in the runway 1.
-2. At time 1, the airplane 2 will start landing in the runway 2.
-3. At time 4, the airplane 1 will start landing in the runway 2.
-4. At time 5, the airplane 3 will start landing in the runway 1.
-5. At time 6, an airplane will start taking off in the runway 2.
-6. At time 7, an airplane will start taking off in the runway 1.
-7. At time 9, an airplane will start taking off in the runway 2.
-8. At time 10, an airplane will start taking off in the runway 1.
-9. At time 12, the airplane 4 will start landing in the runway 2.
+1. At time $0$, an airplane will start taking off in the runway $1$.
+2. At time $1$, the airplane $2$ will start landing in the runway $2$.
+3. At time $4$, the airplane $1$ will start landing in the runway $2$.
+4. At time $5$, the airplane $3$ will start landing in the runway $1$.
+5. At time $6$, an airplane will start taking off in the runway $2$.
+6. At time $7$, an airplane will start taking off in the runway $1$.
+7. At time $9$, an airplane will start taking off in the runway $2$.
+8. At time $10$, an airplane will start taking off in the runway $1$.
+9. At time $12$, the airplane $4$ will start landing in the runway $2$.
 
-It is not possible to arrange the schedule so that it obeys the rules and more than $5$ airplanes will take off. Therefore, output 5.
+It is not possible to arrange the schedule so that it obeys the rules and more than $5$ airplanes will take off. Therefore, output $5$.
 
-This sample input satisfies the constraints of Subtasks $2$, $4$, $5$, $6$.
+This sample input satisfies the constraints of Subtasks $2, 4, 5, 6$.
 
 ### Sample Input 2
 
@@ -92,7 +92,7 @@ This sample input satisfies the constraints of Subtasks $2$, $4$, $5$, $6$.
 
 It is not possible to arrange the schedule so that it obeys the rules. Therefore, output `-1`.
 
-This sample input satisfies the constraints of Subtasks $2$, $4$, $5$, $6$.
+This sample input satisfies the constraints of Subtasks $2, 4, 5, 6$.
 
 ### Sample Input 3
 
@@ -107,7 +107,7 @@ This sample input satisfies the constraints of Subtasks $2$, $4$, $5$, $6$.
 7
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $5$, $6$.
+This sample input satisfies the constraints of Subtasks $1, 5, 6$.
 
 ### Sample Input 4
 
@@ -122,7 +122,7 @@ This sample input satisfies the constraints of Subtasks $1$, $5$, $6$.
 5
 ~~~
 
-This sample input satisfies the constraints of Subtasks $2$, $3$, $4$, $5$, $6$.
+This sample input satisfies the constraints of Subtasks $2, 3, 4, 5, 6$.
 
 ### Sample Input 5
 
@@ -137,7 +137,7 @@ This sample input satisfies the constraints of Subtasks $2$, $3$, $4$, $5$, $6$.
 21
 ~~~
 
-This sample input satisfies the constraints of Subtasks $5$, $6$.
+This sample input satisfies the constraints of Subtasks $5, 6$.
 
 ### Sample Input 6
 
@@ -152,4 +152,4 @@ This sample input satisfies the constraints of Subtasks $5$, $6$.
 170
 ~~~
 
-This sample input satisfies the constraints of Subtasks $5$, $6$.
+This sample input satisfies the constraints of Subtasks $5, 6$.

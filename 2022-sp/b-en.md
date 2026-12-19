@@ -15,7 +15,7 @@ In order not to destroy the beautiful landscape of Kyoto City, you are not allow
 
 Now you are in the crossing $(1, 1)$. You want to walk to the crossing $(H, W)$. Since you will be tired if you walk for long distance, you do not want to make a detour. You will not walk to the north or west direction. Under this condition, you want to arrive at the destination as early as possible.
 
-Write a program which, given information of the streets, calculates the minimum time to walk from the crossing $(1, 1)$ to the crossing ($H, W$) without making a detour.
+Write a program which, given information of the streets, calculates the minimum time to walk from the crossing $(1, 1)$ to the crossing $(H, W)$ without making a detour.
 
 ### Input
 
@@ -29,7 +29,7 @@ $B_{1}$ $B_{2}$ $\cdots$ $B_{W}$
 
 ### Output
 
-Write one line to the standard output. The output should contain the minimum time (seconds) to walk from the crossing $(1, 1)$ to the crossing ($H, W$) without making a detour.
+Write one line to the standard output. The output should contain the minimum time (seconds) to walk from the crossing $(1, 1)$ to the crossing $(H, W)$ without making a detour.
 
 ### Constraints
 
@@ -105,4 +105,4 @@ This sample input satisfies the constraints of all the subtasks.
 2737473954
 ~~~
 
-This sample input satisfies the constraints of Subtasks $1$, $3$.
+This sample input satisfies the constraints of Subtasks $1, 3$.

@@ -39,7 +39,7 @@ Score: $100$ points
 
 ### Problem Statement
 
-JOI-kun is a professional confectioner making dangos (Japanese dumplings). In JOI-kun’s shop, the colors of dangos are specified. There are $N$ colors of dangos, numbered from 1 to $N$.
+JOI-kun is a professional confectioner making dangos (Japanese dumplings). In JOI-kun’s shop, the colors of dangos are specified. There are $N$ colors of dangos, numbered from $1$ to $N$.
 
 A beautiful dango stick is a famous item in JOI-kun’s shop. A beautiful dango stick is made of $N$ dangos of different colors skewered with a stick.
 
@@ -49,9 +49,9 @@ To avoid a mistake about the colors of the dangos, JOI-kun will use a dango chec
 
 Using the dango checker several times, JOI-kun wants to divide the $N \times M$ dangos into $M$ groups. Every group should consist of $N$ dangos, and contain a dango of each color.
 
-JOI-kun wants to divide the $N \times M$ dangos into $M$ groups using the dango checker at most 50 000 times.
+JOI-kun wants to divide the $N \times M$ dangos into $M$ groups using the dango checker at most $50\,000$ times.
 
-Write a program which, given information of the dangos, implements JOI-kun’s strategy to divide the dangos into groups using the the dango checker at most 50 000 times.
+Write a program which, given information of the dangos, implements JOI-kun’s strategy to divide the dangos into groups using the the dango checker at most $50\,000$ times.
 
 ### Implementation Details
 
@@ -68,14 +68,14 @@ Your program may call the following functions.
     Using this function, your program asks questions to the dango checker.
     - The parameter `x` is the list of the indices of the dangos sent to the dango checker.
     - The return value is the maximum number of beautiful dango sticks JOI-kun can make using the dangos specified by the parameter `x` and sufficiently many sticks.
-    - Each element of the parameter `x` should be between 1 and $N \times M$, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [1].
+    - Each element of the parameter `x` should be between $1$ and $N \times M$, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [1].
     - The elements of the parameter `x` should be different from each other. If this condition is not satisfied, your program is judged as Wrong Answer [2].
-    - It is not allowed to call the function `Query` more than 50 000 times. If the function `Query` is called more than 50 000 times, your program is judged as Wrong Answer [3].
+    - It is not allowed to call the function `Query` more than $50\,000$ times. If the function `Query` is called more than $50\,000$ times, your program is judged as Wrong Answer [3].
 - `void Answer(const std::vector<int> &a)`
     Using this function, your program answers groups of dangos to make beautiful dango sticks.
     - The parameter `a` is the list of the indices of dangos for a beautiful dango stick.
     - The length of the parameter `a` should be $N$. If this condition is not satisfied, your program is judged as Wrong Answer [4].
-    - Every element of the parameter `a` should be between 1 and $N \times M$, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [5].
+    - Every element of the parameter `a` should be between $1$ and $N \times M$, inclusive. If this condition is not satisfied, your program is judged as Wrong Answer [5].
     - Throughout the process, no value should appear in a more than once. If this condition is not satisfied, your program is judged as Wrong Answer [6].
     - If it is impossible to make a beautiful dango stick using the dangos specified by `a` and a stick, your program is judged as Wrong Answer [7].
     - The function `Answer` should be called exactly $M$ times. If the number of function calls to `Answer` is different from $M$ when the function `Solve` terminates, your program is judged as Wrong Answer $[8]$.
@@ -108,7 +108,7 @@ $N$ $M$
 $C_{1}$ $C_{2}$ $\cdots$ $C_{N\times M}$
 ~~~
 
-Here $C_{i}$ ($1 \le i \le N \times M$) is the color of the dango $i$. It is an integer between 1 and $N$, inclusive.
+Here $C_{i}$ ($1 \le i \le N \times M$) is the color of the dango $i$. It is an integer between $1$ and $N$, inclusive.
 
 ### Output of the Sample Grader
 
@@ -165,7 +165,7 @@ Here is a sample input for the sample grader and corresponding function calls.
 
 Note that this sample input does not satisfy the constraints of any subtask.
 
-Among the files which can be downloaded from the contest webpage, `sample-02.txt` satisfies the constraints of Subtask 1.
+Among the files which can be downloaded from the contest webpage, `sample-02.txt` satisfies the constraints of Subtask $1$.
 
 <style>
 .joigsc2022-dango3-joig-en-table { position:relative; max-width:100%;overflow-x:auto;margin:1em 0; }

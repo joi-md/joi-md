@@ -8,12 +8,12 @@ Bitaro bought a long skewer of dumplings as a snack. This skewer can be represen
 <li> The skewer consists of $s_N$ dumplings arranged in a single column from top to bottom.
 <li> Each dumpling is either <strong>sweet</strong> or <strong>spicy</strong>. The taste of each dumpling can be described as follows.
 <ul>
-<li> If $i$ is an odd integer satisfying $1 \leq i \leq N$, then the dumplings from the $(s_{i-1} + 1)$-th to the $s_i$-th from the top are sweet.
-<li> If $i$ is an even integer satisfying $1 \leq i \leq N$, then the dumplings from the $(s_{i-1} + 1)$-th to the $s_i$-th from the top are spicy.
+<li> If $i$ is an odd integer satisfying $1 \leq i \leq N$, then the dumplings from the <span style="white-space: nowrap;">$(s_{i-1} + 1)$-th</span> to the $s_i$-th from the top are sweet.
+<li> If $i$ is an even integer satisfying $1 \leq i \leq N$, then the dumplings from the <span style="white-space: nowrap;">$(s_{i-1} + 1)$-th</span> to the $s_i$-th from the top are spicy.
 </ul>
 </ul>
 
-When eating this skewer of dumplings, Bitaro made $Q$ possible plans. The $j$-th plan ($1 \leq j \leq Q$) is represented by integers $L_j$ and $R_j$ satisfying $1 \leq L_j \leq R_j \leq N$, and in this plan he eats the dumplings from the $(s_{L_j-1}+1)$-th from the top through the $s_{R_j}$-th from the top.
+When eating this skewer of dumplings, Bitaro made $Q$ possible plans. The $j$-th plan ($1 \leq j \leq Q$) is represented by integers $L_j$ and $R_j$ satisfying $1 \leq L_j \leq R_j \leq N$, and in this plan he eats the dumplings from the <span style="white-space: nowrap;">$(s_{L_j-1}+1)$-th</span> from the top through the $s_{R_j}$-th from the top.
 
 Also, when eating this skewer, Bitaro decided to divide it into several bites in the following manner. Here, $K$ is a positive integer representing Bitaro's preference for sweetness.
 

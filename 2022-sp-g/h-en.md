@@ -4,7 +4,7 @@ Score: $100$ points
 
 JOI Town is an industrial area which had flourished some time ago. In order to transport products, many stations and railway tracks were constructed. Though it declined, there remain the stations and the railway tracks which are not used any more.
 
-There are $N$ stations in JOI Town, numbered from 1 to $N$. There remain $M$ railway tracks. The $i$-th railway track ($1 \le i \le M$) connects the station $A_{i}$ and the station $B_{i}$ bidirectionally. The width of the $i$-th railway track is $W_{i}$. It is possible to travel from any station to any other station using railway tracks.
+There are $N$ stations in JOI Town, numbered from $1$ to $N$. There remain $M$ railway tracks. The $i$-th railway track ($1 \le i \le M$) connects the station $A_{i}$ and the station $B_{i}$ bidirectionally. The width of the $i$-th railway track is $W_{i}$. It is possible to travel from any station to any other station using railway tracks.
 
 You are the mayor of JOI Town. You are planning to attract a railroad company using the remaining stations and railway tracks, and revive the JOI Town as the town of railway. Then, $Q$ railroad companies applied for this revival project. However, the width of the railway track for trains varies for different companies. It turns out that they need to reconstruct the railway tracks so that the width of the railway tracks of JOI Town matches the width of the railway tracks for the trains of a company.
 
@@ -14,7 +14,7 @@ The width of the railway tracks for the trains of the railroad company $j$ ($1 \
 
 In order to satisfy the above condition, you can reconstruct the railway tracks as many times as needed.
 
-- **Reconstruction** You choose a railway track. Then you reconstruct the chosen track so that its width will be increased or decreased by 1. The cost is 1. However, if the width of a railway track is 1, it is impossible to decrease the width further.
+- **Reconstruction** You choose a railway track. Then you reconstruct the chosen track so that its width will be increased or decreased by $1$. The cost is $1$. However, if the width of a railway track is $1$, it is impossible to decrease the width further.
 
 In order to decide on the company to be attracted, you want to estimate the minimum cost to attract each railroad company.
 
@@ -96,15 +96,15 @@ Write $Q$ lines to the standard output. The $j$-th line ($1 \le j \le Q$) of out
 21
 ~~~
 
-For example, to attract the railroad company 1, it will cost 8 if you reconstruct the railway tracks as follows.
+For example, to attract the railroad company $1$, it will cost $8$ if you reconstruct the railway tracks as follows.
 
-1. Decrease the width of the 6-th railway track by 4. The cost is 4.
-2. Decrease the width of the 9-th railway track by 3. The cost is 3.
-3. Increase the width of the 10-th railway track by 1. The cost is 1.
+1. Decrease the width of the 6-th railway track by $4$. The cost is $4$.
+2. Decrease the width of the 9-th railway track by $3$. The cost is $3$.
+3. Increase the width of the 10-th railway track by $1$. The cost is $1$.
 
-It is impossible to attract the railroad company 1 at cost less than 8. Therefore, output 8 in the first line.
+It is impossible to attract the railroad company $1$ at cost less than $8$. Therefore, output $8$ in the first line.
 
-This sample input satisfies the constraints of Subtasks $1$, $2$, $4$, $5$, $6$.
+This sample input satisfies the constraints of Subtasks $1, 2, 4, 5, 6$.
 
 ### Sample Input 2
 
@@ -184,4 +184,4 @@ This sample input satisfies the constraints of all the subtasks.
 1738749711
 ~~~
 
-This sample input satisfies the constraints of Subtasks $2$, $4$, $5$, $6$.
+This sample input satisfies the constraints of Subtasks $2, 4, 5, 6$.

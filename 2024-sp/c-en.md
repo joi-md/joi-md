@@ -142,7 +142,7 @@ Within `Bitaro.cpp`, your program can call the following function.
 
 - `void answer(const std::vector<int> &e)`
 
-    In the $(j + 1)$-th call ($0 \le j \le Q - 1$) to this function, you have to answer the shortest path from city $0$ to city $T_j$, which is the target of the $j$-th investigation plan.
+    In the <span style="white-space: nowrap;">$(j + 1)$-th</span> call ($0 \le j \le Q - 1$) to this function, you have to answer the shortest path from city $0$ to city $T_j$, which is the target of the $j$-th investigation plan.
 
     - The parameter `e` is an array that represents the shortest path from city $0$ to city $T_j$.
     - Let $n$ be the length of the array `e`. The elements `e[0], e[1], ..., e[n-1]` are the indices of roads in the shortest path from city $0$ to city $T_j$, in the order of traversal.
@@ -198,7 +198,7 @@ $X_0$ $X_1$ $\ldots$ $X_{K - 1}$
 The sample grader outputs the following information to the standard output and the standard error output (quotes for clarity).
 
 - If your program is judged as **Wrong Answer [1]**, **[2]**, **[3]**, **[4]**, or **[6]**, the sample grader writes its type as “`Wrong Answer [1]`” in the standard error output. Nothing will be output to the standard output.
-- If not, the length of the returned string $s$ from the function `aoi` will be output to the standard error output in the format “`Accepted: 2024`”. Additionally, the length of the path in the $(j + 1)$-th call ($0 \le j \le Q - 1$) to the `answer` function will be output to $(j + 1)$-th line of the standard output. The sample grading program does not check whether the path is the shortest.
+- If not, the length of the returned string $s$ from the function `aoi` will be output to the standard error output in the format “`Accepted: 2024`”. Additionally, the length of the path in the <span style="white-space: nowrap;">$(j + 1)$-th</span> call ($0 \le j \le Q - 1$) to the `answer` function will be output to <span style="white-space: nowrap;">$(j + 1)$-th</span> line of the standard output. The sample grading program does not check whether the path is the shortest.
 
 If your program meets the conditions of several types of Wrong Answer, the sample grader reports only one of them.
 
